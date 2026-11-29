@@ -21,108 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "flupa-nantes-atelier-du-prompt-au-prototype-avec-stitch-nantes-2026",
-    "title": "[FLUPA Nantes] Atelier Du prompt au prototype avec Stitch",
-    "date": "2026-11-25",
-    "city": "Nantes",
-    "venue": "Le Wagon Nantes - Formations aux métiers de la Tech, sur campus ou en ligne : Développement Web, Data Analytics, Data Science, 10 Passage de la Poule Noire",
-    "format": "Workshop",
-    "topics": [
-      "Generative AI",
-      "Prototyping"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/flupa-nantes-atelier-du-prompt-au-prototype-avec-stitch-tickets-2003287960216",
-    "source": "Eventbrite",
-    "blurb": "FLUPA Nantes 1h30 workshop at Le Wagon on going from prompt to prototype with Stitch to speed up ideation with AI.",
-    "blurb_en": "FLUPA Nantes 1h30 workshop at Le Wagon on going from prompt to prototype with Stitch to speed up ideation with AI.",
-    "blurb_fr": "Atelier FLUPA Nantes d'1h30 au Wagon : passer du prompt au prototype avec Stitch pour accélérer l'idéation grâce à l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "afterwork-it-possibilites-d-optimisation-du-ca-other-france-2026",
-    "title": "Afterwork IT : possibilités d'optimisation du CA",
-    "date": "2026-11-25",
-    "time": "18:30–20:00",
-    "city": "Other France",
-    "format": "Networking",
-    "topics": [
-      "IT consulting",
-      "Freelancing"
-    ],
-    "organiser": "IT Business Club - Data/cloud/dev",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/it-business-club-data-cloud-dev/events/317370269/",
-    "source": "Meetup",
-    "blurb": "IT Business Club afterwork for consultants on optimising revenue, whether in salary portage or as a SASU.",
-    "blurb_en": "IT Business Club afterwork for consultants on optimising revenue, whether in salary portage or as a SASU.",
-    "blurb_fr": "Afterwork de l'IT Business Club entre consultants sur l'optimisation des revenus, en portage salarial ou en SASU.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "build-with-ai-2-strasbourg-2026",
-    "title": "Build with AI #2",
-    "date": "2026-11-25",
-    "time": "19:00–22:00",
-    "city": "Strasbourg",
-    "venue": "La Plage Digitale, 13 Rue Jacques Peirotes",
-    "format": "Meetup",
-    "topics": [
-      "AI-assisted development",
-      "Generative AI"
-    ],
-    "organiser": "Build with AI - Strasbourg Dev with AI",
-    "cost": "Free",
-    "url": "https://www.meetup.com/strasbourg-dev/events/317313681/",
-    "source": "Meetup",
-    "blurb": "Dev With AI Strasbourg #2 where three speakers demo tools they built with AI and share lessons learned, 20 minutes each.",
-    "blurb_en": "Dev With AI Strasbourg #2 where three speakers demo tools they built with AI and share lessons learned, 20 minutes each.",
-    "blurb_fr": "Dev With AI Strasbourg #2 : trois intervenants présentent en démo un outil créé avec l'IA et leurs retours d'expérience, 20 minutes chacun.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "building-together-share-your-work-find-your-people-w-the-ai--paris-2026",
-    "title": "Building Together: Share Your Work, Find Your People (w/ The AI Collective)",
-    "date": "2026-11-25",
-    "time": "16:00–17:00",
-    "city": "Paris",
-    "format": "Networking",
-    "topics": [
-      "AI community",
-      "Networking"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-du-11-25",
-    "source": "Luma",
-    "blurb": "A Paris community event by The AI Collective for sharing your work and meeting other members of the group.",
-    "blurb_en": "A Paris community event by The AI Collective for sharing your work and meeting other members of the group.",
-    "blurb_fr": "Rencontre communautaire à Paris organisée par The AI Collective pour présenter ses travaux et rencontrer d'autres membres.",
-    "firstSeen": "2026-11-22"
-  },
-  {
-    "id": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026",
-    "title": "Claude pour dirigeants : venez vous former gratuitement",
-    "date": "2026-11-25",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "12 Rue Chabanais, Paris",
-    "format": "Workshop",
-    "topics": [
-      "LLM",
-      "AI for business"
-    ],
-    "organiser": "Personal",
-    "cost": "Free",
-    "url": "https://luma.com/xxi7xlfg",
-    "source": "Luma",
-    "blurb": "A free training session for business leaders on using Claude, at a venue in Paris.",
-    "blurb_en": "A free training session for business leaders on using Claude, at a venue in Paris.",
-    "blurb_fr": "Formation gratuite destinée aux dirigeants sur l'utilisation de Claude, dans un lieu situé à Paris.",
-    "firstSeen": "2026-11-24"
-  },
-  {
     "id": "compute-paris-2026-paris-2026",
     "title": "Compute! Paris 2026",
     "date": "2026-11-25",
@@ -144,90 +42,6 @@
     "blurb": "First Compute! Paris conference on open-source data science, AI/ML and scientific computing, held 25-26 November at Hotel du Port.",
     "blurb_en": "First Compute! Paris conference on open-source data science, AI/ML and scientific computing, held 25-26 November at Hotel du Port.",
     "blurb_fr": "Première édition de Compute! Paris, conférence sur la data science open source, l'IA/ML et le calcul scientifique, les 25 et 26 novembre à l'Hotel du Port.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "l-experience-mirokai-musee-robotique-et-ia-paris-2026",
-    "title": "L'expérience Mirokaï - Musée Robotique et IA",
-    "date": "2026-11-25",
-    "time": "10:00–11:00",
-    "city": "Paris",
-    "venue": "18 Rue de la Fontaine au Roi",
-    "format": "Conference",
-    "topics": [
-      "Robotics",
-      "AI"
-    ],
-    "organiser": "Enchanted Tools Paris",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/lexperience-mirokai-musee-robotique-et-ia-tickets-2000576224341",
-    "source": "Brief IA",
-    "blurb": "Mirokaï experience at Enchanted Tools in Paris, a museum visit about robotics and AI.",
-    "blurb_en": "Mirokaï experience at Enchanted Tools in Paris, a museum visit about robotics and AI.",
-    "blurb_fr": "Expérience Mirokaï chez Enchanted Tools à Paris : visite d'un musée consacré à la robotique et à l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "l-impact-reel-de-l-ia-sur-les-equipes-tech-online-fr-2026",
-    "title": "L’impact réel de l’IA sur les équipes Tech",
-    "date": "2026-11-25",
-    "time": "12:00–13:00",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "AI adoption",
-      "Tech teams",
-      "AI productivity"
-    ],
-    "organiser": "TPC",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/theproductcrew/events/317354468/",
-    "source": "Meetup",
-    "blurb": "Online session by TPC on how AI is used in tech teams, based on a survey of 1,713 product, engineering, design, data and people professionals.",
-    "blurb_en": "Online session by TPC on how AI is used in tech teams, based on a survey of 1,713 product, engineering, design, data and people professionals.",
-    "blurb_fr": "Séance en ligne organisée par TPC sur l'usage de l'IA dans les équipes tech, s'appuyant sur une enquête auprès de 1 713 professionnels du produit, de l'ingénierie, du design, de la data et des RH.",
-    "firstSeen": "2026-11-23"
-  },
-  {
-    "id": "meetup-27-snds-et-gastroenterologie-paris-2026",
-    "title": "Meetup #27 - SNDS et gastroentérologie",
-    "date": "2026-11-25",
-    "time": "17:30–19:30",
-    "city": "Paris",
-    "venue": "PariSanté Campus, 2 - 10 Rue d'Oradour-sur-Glane, 75015 Paris, France",
-    "format": "Meetup",
-    "topics": [
-      "Health data",
-      "SNDS",
-      "Data analytics"
-    ],
-    "organiser": "Plateforme des données de santé (Health Data Hub)",
-    "cost": "Free",
-    "url": "https://www.meetup.com/health-data-hub/events/316995374/",
-    "source": "Meetup",
-    "blurb": "Health Data Hub meetup #27 at PariSanté Campus or online, on uses of SNDS national health data in gastroenterology.",
-    "blurb_en": "Health Data Hub meetup #27 at PariSanté Campus or online, on uses of SNDS national health data in gastroenterology.",
-    "blurb_fr": "Meetup n°27 du Health Data Hub à PariSanté Campus ou en ligne, sur l'exploitation des données du SNDS en gastroentérologie.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "the-ai-collective-podcast-with-aj-catherine-wednesday-nov-25-paris-2026",
-    "title": "The AI Collective Podcast with AJ & Catherine: Wednesday, Nov 25",
-    "date": "2026-11-25",
-    "time": "18:00–19:30",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Community"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/genai-b9wy",
-    "source": "Luma",
-    "blurb": "The AI Collective podcast session with AJ and Catherine, listed for Paris on 25 November.",
-    "blurb_en": "The AI Collective podcast session with AJ and Catherine, listed for Paris on 25 November.",
-    "blurb_fr": "Session podcast de The AI Collective avec AJ et Catherine, annoncée à Paris le 25 novembre.",
     "firstSeen": "2026-11-21"
   },
   {
@@ -945,6 +759,28 @@
     "blurb_en": "Hi! PARIS AI seminar where Angela Yao presents research on exposure bias in visual autoregressive models for image and video generation.",
     "blurb_fr": "Séminaire IA de Hi! PARIS où Angela Yao présente ses travaux sur le biais d'exposition des modèles autorégressifs visuels pour la génération d'images et de vidéos.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ce-que-l-ia-pense-de-nous-repenser-le-commerce-a-travers-la--paris-2026",
+    "title": "Ce que l'IA pense de nous: repenser le commerce à travers la psychologie humaine - Tech for Retail Attitude x CNRS x L'Oréal",
+    "date": "2026-11-30",
+    "time": "12:00–13:00",
+    "city": "Paris",
+    "venue": "1 Pl. de la Prte de Versailles, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Retail",
+      "Consumer psychology"
+    ],
+    "organiser": "Attitude",
+    "cost": "Not listed",
+    "url": "https://luma.com/0q42mxlz",
+    "source": "Luma",
+    "blurb": "An event in Paris on how AI shapes our view of ourselves and what that means for retail, organised by Attitude with CNRS and L'Oréal.",
+    "blurb_en": "An event in Paris on how AI shapes our view of ourselves and what that means for retail, organised by Attitude with CNRS and L'Oréal.",
+    "blurb_fr": "Rencontre à Paris sur la façon dont l'IA nous renvoie une image de nous-mêmes et sur ses conséquences pour le commerce, organisée par Attitude avec le CNRS et L'Oréal.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "diner-machine-10-invite-special-ai-safety-paris-2026",
@@ -1889,6 +1725,27 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "creer-votre-assistant-ia-pour-booster-votre-recherche-d-empl-lille-2026",
+    "title": "Créer votre assistant IA pour booster votre recherche d’emploi !",
+    "date": "2026-12-03",
+    "time": "15:00–17:00",
+    "city": "Lille",
+    "venue": "55 Rue Jean Jaurès, 55 Rue Jean Jaurès, 59000 Lille",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Job search"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/billets-creer-votre-assistant-ia-pour-booster-votre-recherche-demploi-2005145626546",
+    "source": "Brainberg",
+    "blurb": "A workshop in Lille on using AI to build a personal assistant for job hunting, covering CVs, cover letters and interview preparation.",
+    "blurb_en": "A workshop in Lille on using AI to build a personal assistant for job hunting, covering CVs, cover letters and interview preparation.",
+    "blurb_fr": "Atelier à Lille pour créer un assistant IA d'aide à la recherche d'emploi, couvrant le CV, la lettre de motivation et la préparation aux entretiens.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "hi-paris-reading-groups-fairness-in-ai-session-2-online-fr-2026",
     "title": "Hi! PARIS Reading groups “Fairness in AI” – Session 2",
     "date": "2026-12-03",
@@ -2508,6 +2365,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "dev-with-ai-meetup-26-wescale-paris-paris-2026",
+    "title": "Dev With AI Meetup #26 @ WeScale [Paris]",
+    "date": "2026-12-08",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "venue": "34 Bd Haussmann, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI development",
+      "Developer community"
+    ],
+    "organiser": "Dev With AI",
+    "cost": "Not listed",
+    "url": "https://luma.com/dm26",
+    "source": "Luma",
+    "blurb": "Meetup number 26 of the Dev With AI community series, held in Paris at WeScale.",
+    "blurb_en": "Meetup number 26 of the Dev With AI community series, held in Paris at WeScale.",
+    "blurb_fr": "Rencontre communautaire à Paris, 26e édition de la série Dev With AI, accueillie chez WeScale.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "devfest-aix-26-une-nouvelle-edition-provencale-aix-en-provence-2026",
     "title": "DevFest Aix '26 : Une nouvelle édition provençale !",
     "date": "2026-12-08",
@@ -2548,6 +2426,28 @@
     "blurb_en": "One-day ELLIS gathering of the European machine learning community at the Palais des Congrès, with 20 community-led sessions and a poster session, just before NeurIPS.",
     "blurb_fr": "Journée de la communauté européenne du machine learning au Palais des Congrès de Paris : 20 sessions animées par les participants et une session de posters, avant NeurIPS.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "gagnez-3h-sur-vos-reportings-automatisez-avec-make-sql-lyon-2026",
+    "title": "Gagnez 3h sur vos reportings: automatisez avec Make & SQL",
+    "date": "2026-12-08",
+    "time": "13:00–15:00",
+    "city": "Lyon",
+    "venue": "Hiptown Part Dieu Britannia, 20 Boulevard Eugène Deruelle #Bâtiment C - 3ème étage, 69003 Lyon",
+    "format": "Workshop",
+    "topics": [
+      "Reporting automation",
+      "SQL",
+      "Make"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/gagnez-3h-sur-vos-reportings-automatisez-avec-make-sql-tickets-2004076753518",
+    "source": "Brainberg",
+    "blurb": "A one-and-a-half-hour hands-on workshop in Lyon on automating recurring reports with Make and SQL, led by Baptiste Schelle.",
+    "blurb_en": "A one-and-a-half-hour hands-on workshop in Lyon on automating recurring reports with Make and SQL, led by Baptiste Schelle.",
+    "blurb_fr": "Atelier pratique d'une heure et demie à Lyon pour automatiser des reportings récurrents avec Make et SQL, animé par Baptiste Schelle.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "is-your-product-agent-ready-second-opinion-x-agent-connect-paris-2026",
@@ -2985,6 +2885,26 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "mistral-mixer-neurips-paris-2026-paris-2026",
+    "title": "Mistral Mixer: NeurIPS Paris 2026",
+    "date": "2026-12-10",
+    "time": "19:00–23:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "Generative AI",
+      "AI research"
+    ],
+    "organiser": "Mistral Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/mistral-mixer-neurips-paris",
+    "source": "Luma",
+    "blurb": "A networking evening in Paris organised by Mistral Events around NeurIPS 2026, hosted by Mistral.",
+    "blurb_en": "A networking evening in Paris organised by Mistral Events around NeurIPS 2026, hosted by Mistral.",
+    "blurb_fr": "Soirée de réseautage à Paris organisée par Mistral Events autour de NeurIPS 2026, accueillie par Mistral.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "rencontre-club-data-nice-nice-2026-2026-12-10",
     "title": "Rencontre Club Data Nice",
     "date": "2026-12-10",
@@ -3292,6 +3212,28 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "atelier-introduction-au-harness-engineering-avec-aws-strands-lille-2026",
+    "title": "Atelier: Introduction au Harness Engineering avec AWS Strands Agents",
+    "date": "2026-12-15",
+    "time": "18:45–21:45",
+    "city": "Lille",
+    "venue": "SFEIR Lille, 74 Rue des Arts",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "AWS Strands",
+      "Harness engineering"
+    ],
+    "organiser": "Lille AWS (Amazon Web Services) User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/lille-aws-amazon-web-services-user-group/events/317584405/",
+    "source": "Meetup",
+    "blurb": "A hands-on workshop in Lille introducing harness engineering and building an AI agent with AWS Strands Agents, using an online-shop customer service case.",
+    "blurb_en": "A hands-on workshop in Lille introducing harness engineering and building an AI agent with AWS Strands Agents, using an online-shop customer service case.",
+    "blurb_fr": "Atelier pratique à Lille sur l'ingénierie de harnais pour agents IA : créer, déployer et évaluer un agent avec AWS Strands Agents, sur un cas de service client e-commerce.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "data-ia-a-lyon-projets-blocages-et-retours-terrain-table-ron-lyon-2026-2026-12-15",
     "title": "Data & IA à Lyon : projets, blocages et retours terrain — Table ronde",
     "date": "2026-12-15",
@@ -3311,6 +3253,27 @@
     "blurb_en": "Participatory round table by Lyon Data Science where attendees bring data and AI projects or blockers to discuss, with no formal talks.",
     "blurb_fr": "Table ronde participative de Lyon Data Science où chacun apporte ses projets ou blocages en data et IA, sans conférence formelle.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "exposer-son-application-aux-agents-ia-avec-mcp-panorama-des--paris-2026",
+    "title": "Exposer son application aux agents IA avec MCP : panorama des solutions",
+    "date": "2026-12-15",
+    "time": "14:30–16:30",
+    "city": "Paris",
+    "venue": "5 Parv. Alan Turing, Paris",
+    "format": "Meetup",
+    "topics": [
+      "MCP",
+      "AI agents"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/84juxj4i",
+    "source": "Luma",
+    "blurb": "A Paris talk giving an overview of the main ways to expose an application to AI agents through MCP, hosted by Antoine Buhl.",
+    "blurb_en": "A Paris talk giving an overview of the main ways to expose an application to AI agents through MCP, hosted by Antoine Buhl.",
+    "blurb_fr": "Présentation à Paris faisant le tour des solutions pour exposer une application aux agents IA via MCP, animée par Antoine Buhl.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "l-ia-generative-en-agriculture-de-l-objet-de-curiosite-a-la--bordeaux-2026",
@@ -3479,6 +3442,27 @@
     "blurb_en": "Three speakers share how they assembled open-source components into a data platform deployable locally or on several clouds, covering lakehouse formats and data contracts.",
     "blurb_fr": "Trois intervenants présentent comment ils ont assemblé des briques open source en une plateforme data déployable en local ou sur plusieurs clouds, avec formats lakehouse et data contracts.",
     "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "ai-and-audit-prospects-risks-and-what-comes-next-paris-2026",
+    "title": "AI and Audit: Prospects, Risks and What Comes Next",
+    "date": "2026-12-17",
+    "time": "16:00–18:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI audit",
+      "AI risk",
+      "AI governance"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aiaudit",
+    "source": "Luma",
+    "blurb": "A Paris event on the prospects and risks of AI in auditing and what may follow, organised by The AI Collective.",
+    "blurb_en": "A Paris event on the prospects and risks of AI in auditing and what may follow, organised by The AI Collective.",
+    "blurb_fr": "Événement à Paris sur les perspectives et les risques de l'IA dans l'audit, et sur les suites possibles, organisé par The AI Collective.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "ai-tech-startup-night-i-paris-paris-2026",

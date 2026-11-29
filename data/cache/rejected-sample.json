@@ -55,15 +55,6 @@
 			]
 		},
 		{
-			"kept": "Serverless & IA : Go vs Python et Helpdesk automatisé",
-			"merged": "Serverless & IA : Du code assisté aux APIs managées",
-			"date": "2026-12-15",
-			"sources": [
-				"meetup:aws-lyon-amazon-web-services-user-group",
-				"brainberg-fr"
-			]
-		},
-		{
 			"kept": "World AI Cannes Festival",
 			"merged": "World AI Cannes Festival 2027",
 			"date": "2027-02-10",

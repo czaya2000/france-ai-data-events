@@ -183,6 +183,46 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-11-27",
 			"trust": "noisy"
+		},
+		"cal-KKIuOnJM0JzdhFo": {
+			"name": "Attitude",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-11-29",
+			"trust": "noisy"
+		},
+		"cal-xsSZr6fvCbkVCrB": {
+			"name": "Corgi Paris",
+			"slug": "corgiparis",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-11-29",
+			"trust": "noisy"
+		},
+		"cal-u4dF8StpoiLLUuF": {
+			"name": "Exapto",
+			"slug": "exapto",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-11-29",
+			"trust": "noisy"
+		},
+		"cal-mmnYmrfNgxGdvQb": {
+			"name": "Mistral Events",
+			"slug": "mistral.ai",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-11-29",
+			"trust": "noisy"
+		},
+		"cal-SAUG6EzjYA1R4M7": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-11-29",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -280,6 +320,16 @@
 		"aic-at-12-8": "cal-E74MDlDKBaeAwXK",
 		"aic-toledo-holiday-mixer": "cal-E74MDlDKBaeAwXK",
 		"aic-in-12-9": "cal-E74MDlDKBaeAwXK",
-		"aic-sl-12-9": "cal-E74MDlDKBaeAwXK"
+		"aic-sl-12-9": "cal-E74MDlDKBaeAwXK",
+		"0q42mxlz": "cal-KKIuOnJM0JzdhFo",
+		"3br4reod": "cal-xsSZr6fvCbkVCrB",
+		"9tm5u763": "cal-u4dF8StpoiLLUuF",
+		"mistral-mixer-neurips-paris": "cal-mmnYmrfNgxGdvQb",
+		"84juxj4i": "cal-SAUG6EzjYA1R4M7",
+		"aic-gtm-rewind-2": "cal-E74MDlDKBaeAwXK",
+		"dec9thaixbiopitch": "cal-E74MDlDKBaeAwXK",
+		"aic-gl-12": "cal-E74MDlDKBaeAwXK",
+		"b2b-founders-poker": "cal-E74MDlDKBaeAwXK",
+		"aic-la-12-12": "cal-E74MDlDKBaeAwXK"
 	}
 }

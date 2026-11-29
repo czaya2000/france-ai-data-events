@@ -300,6 +300,20 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-11-27"
+		},
+		"lille-aws-amazon-web-services-user-group": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"alpescraft-grenoble-meetup": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
 		}
 	}
 }

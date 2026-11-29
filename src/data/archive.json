@@ -872,5 +872,191 @@
     "blurb_en": "Ch'ti JUG session at Exotec in Wasquehal on adapting existing APIs to a world of AI agents, with Horacio Gonzales.",
     "blurb_fr": "Session du Ch'ti JUG chez Exotec à Wasquehal : adapter des APIs existantes à un monde d'agents IA, avec Horacio Gonzales.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "afterwork-it-possibilites-d-optimisation-du-ca-other-france-2026",
+    "title": "Afterwork IT : possibilités d'optimisation du CA",
+    "date": "2026-11-25",
+    "time": "18:30–20:00",
+    "city": "Other France",
+    "format": "Networking",
+    "topics": [
+      "IT consulting",
+      "Freelancing"
+    ],
+    "organiser": "IT Business Club - Data/cloud/dev",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/it-business-club-data-cloud-dev/events/317370269/",
+    "source": "Meetup",
+    "blurb": "IT Business Club afterwork for consultants on optimising revenue, whether in salary portage or as a SASU.",
+    "blurb_en": "IT Business Club afterwork for consultants on optimising revenue, whether in salary portage or as a SASU.",
+    "blurb_fr": "Afterwork de l'IT Business Club entre consultants sur l'optimisation des revenus, en portage salarial ou en SASU.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "build-with-ai-2-strasbourg-2026",
+    "title": "Build with AI #2",
+    "date": "2026-11-25",
+    "time": "19:00–22:00",
+    "city": "Strasbourg",
+    "venue": "La Plage Digitale, 13 Rue Jacques Peirotes",
+    "format": "Meetup",
+    "topics": [
+      "AI-assisted development",
+      "Generative AI"
+    ],
+    "organiser": "Build with AI - Strasbourg Dev with AI",
+    "cost": "Free",
+    "url": "https://www.meetup.com/strasbourg-dev/events/317313681/",
+    "source": "Meetup",
+    "blurb": "Dev With AI Strasbourg #2 where three speakers demo tools they built with AI and share lessons learned, 20 minutes each.",
+    "blurb_en": "Dev With AI Strasbourg #2 where three speakers demo tools they built with AI and share lessons learned, 20 minutes each.",
+    "blurb_fr": "Dev With AI Strasbourg #2 : trois intervenants présentent en démo un outil créé avec l'IA et leurs retours d'expérience, 20 minutes chacun.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "building-together-share-your-work-find-your-people-w-the-ai--paris-2026",
+    "title": "Building Together: Share Your Work, Find Your People (w/ The AI Collective)",
+    "date": "2026-11-25",
+    "time": "16:00–17:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-du-11-25",
+    "source": "Luma",
+    "blurb": "A Paris community event by The AI Collective for sharing your work and meeting other members of the group.",
+    "blurb_en": "A Paris community event by The AI Collective for sharing your work and meeting other members of the group.",
+    "blurb_fr": "Rencontre communautaire à Paris organisée par The AI Collective pour présenter ses travaux et rencontrer d'autres membres.",
+    "firstSeen": "2026-11-22"
+  },
+  {
+    "id": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026",
+    "title": "Claude pour dirigeants : venez vous former gratuitement",
+    "date": "2026-11-25",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "12 Rue Chabanais, Paris",
+    "format": "Workshop",
+    "topics": [
+      "LLM",
+      "AI for business"
+    ],
+    "organiser": "Personal",
+    "cost": "Free",
+    "url": "https://luma.com/xxi7xlfg",
+    "source": "Luma",
+    "blurb": "A free training session for business leaders on using Claude, at a venue in Paris.",
+    "blurb_en": "A free training session for business leaders on using Claude, at a venue in Paris.",
+    "blurb_fr": "Formation gratuite destinée aux dirigeants sur l'utilisation de Claude, dans un lieu situé à Paris.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "flupa-nantes-atelier-du-prompt-au-prototype-avec-stitch-nantes-2026",
+    "title": "[FLUPA Nantes] Atelier Du prompt au prototype avec Stitch",
+    "date": "2026-11-25",
+    "city": "Nantes",
+    "venue": "Le Wagon Nantes - Formations aux métiers de la Tech, sur campus ou en ligne : Développement Web, Data Analytics, Data Science, 10 Passage de la Poule Noire",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Prototyping"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/flupa-nantes-atelier-du-prompt-au-prototype-avec-stitch-tickets-2003287960216",
+    "source": "Eventbrite",
+    "blurb": "FLUPA Nantes 1h30 workshop at Le Wagon on going from prompt to prototype with Stitch to speed up ideation with AI.",
+    "blurb_en": "FLUPA Nantes 1h30 workshop at Le Wagon on going from prompt to prototype with Stitch to speed up ideation with AI.",
+    "blurb_fr": "Atelier FLUPA Nantes d'1h30 au Wagon : passer du prompt au prototype avec Stitch pour accélérer l'idéation grâce à l'IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "l-experience-mirokai-musee-robotique-et-ia-paris-2026",
+    "title": "L'expérience Mirokaï - Musée Robotique et IA",
+    "date": "2026-11-25",
+    "time": "10:00–11:00",
+    "city": "Paris",
+    "venue": "18 Rue de la Fontaine au Roi",
+    "format": "Conference",
+    "topics": [
+      "Robotics",
+      "AI"
+    ],
+    "organiser": "Enchanted Tools Paris",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/lexperience-mirokai-musee-robotique-et-ia-tickets-2000576224341",
+    "source": "Brief IA",
+    "blurb": "Mirokaï experience at Enchanted Tools in Paris, a museum visit about robotics and AI.",
+    "blurb_en": "Mirokaï experience at Enchanted Tools in Paris, a museum visit about robotics and AI.",
+    "blurb_fr": "Expérience Mirokaï chez Enchanted Tools à Paris : visite d'un musée consacré à la robotique et à l'IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "l-impact-reel-de-l-ia-sur-les-equipes-tech-online-fr-2026",
+    "title": "L’impact réel de l’IA sur les équipes Tech",
+    "date": "2026-11-25",
+    "time": "12:00–13:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI adoption",
+      "Tech teams",
+      "AI productivity"
+    ],
+    "organiser": "TPC",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/theproductcrew/events/317354468/",
+    "source": "Meetup",
+    "blurb": "Online session by TPC on how AI is used in tech teams, based on a survey of 1,713 product, engineering, design, data and people professionals.",
+    "blurb_en": "Online session by TPC on how AI is used in tech teams, based on a survey of 1,713 product, engineering, design, data and people professionals.",
+    "blurb_fr": "Séance en ligne organisée par TPC sur l'usage de l'IA dans les équipes tech, s'appuyant sur une enquête auprès de 1 713 professionnels du produit, de l'ingénierie, du design, de la data et des RH.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "meetup-27-snds-et-gastroenterologie-paris-2026",
+    "title": "Meetup #27 - SNDS et gastroentérologie",
+    "date": "2026-11-25",
+    "time": "17:30–19:30",
+    "city": "Paris",
+    "venue": "PariSanté Campus, 2 - 10 Rue d'Oradour-sur-Glane, 75015 Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "Health data",
+      "SNDS",
+      "Data analytics"
+    ],
+    "organiser": "Plateforme des données de santé (Health Data Hub)",
+    "cost": "Free",
+    "url": "https://www.meetup.com/health-data-hub/events/316995374/",
+    "source": "Meetup",
+    "blurb": "Health Data Hub meetup #27 at PariSanté Campus or online, on uses of SNDS national health data in gastroenterology.",
+    "blurb_en": "Health Data Hub meetup #27 at PariSanté Campus or online, on uses of SNDS national health data in gastroenterology.",
+    "blurb_fr": "Meetup n°27 du Health Data Hub à PariSanté Campus ou en ligne, sur l'exploitation des données du SNDS en gastroentérologie.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "the-ai-collective-podcast-with-aj-catherine-wednesday-nov-25-paris-2026",
+    "title": "The AI Collective Podcast with AJ & Catherine: Wednesday, Nov 25",
+    "date": "2026-11-25",
+    "time": "18:00–19:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/genai-b9wy",
+    "source": "Luma",
+    "blurb": "The AI Collective podcast session with AJ and Catherine, listed for Paris on 25 November.",
+    "blurb_en": "The AI Collective podcast session with AJ and Catherine, listed for Paris on 25 November.",
+    "blurb_fr": "Session podcast de The AI Collective avec AJ et Catherine, annoncée à Paris le 25 novembre.",
+    "firstSeen": "2026-11-21"
   }
 ]
