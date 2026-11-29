@@ -14219,6 +14219,72 @@
 				"brainberg-fr"
 			],
 			"missingDays": 0
+		},
+		"u:luma.com/adopt-ai-afterwork-paris": {
+			"decision": "accepted",
+			"eventId": "adopt-ai-afterwork-with-alpic-entire-paris-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-03",
+			"sources": [
+				"luma-cal:alpic"
+			],
+			"missingDays": 0
+		},
+		"t:adopt ai alpic entire|2026-12-03": {
+			"decision": "accepted",
+			"eventId": "adopt-ai-afterwork-with-alpic-entire-paris-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-03",
+			"sources": [
+				"luma-cal:alpic"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/claude-f7bl": {
+			"decision": "accepted",
+			"eventId": "ai-in-production-2026-in-review-2027-ahead-paris-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-07",
+			"sources": [
+				"luma-cal:claudecommunity"
+			],
+			"missingDays": 0
+		},
+		"t:ai production review ahead|2026-12-07": {
+			"decision": "accepted",
+			"eventId": "ai-in-production-2026-in-review-2027-ahead-paris-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-07",
+			"sources": [
+				"luma-cal:claudecommunity"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/n8n-mumbai-agents-edition": {
+			"decision": "rejected",
+			"reason": "abroad",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-19",
+			"sources": [
+				"luma-cal:n8n-events"
+			],
+			"missingDays": 0
+		},
+		"t:n8n mumbai community agents agent builder nod|2026-12-19": {
+			"decision": "rejected",
+			"reason": "abroad",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-19",
+			"sources": [
+				"luma-cal:n8n-events"
+			],
+			"missingDays": 0
 		}
 	}
 }

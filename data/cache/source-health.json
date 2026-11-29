@@ -744,7 +744,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-11-29"
 		},
 		"meetup:generative-ai-rennes": {
@@ -965,7 +965,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 35,
+			"lastCount": 37,
 			"lastCountDate": "2026-11-29"
 		},
 		"luma-cal:datacraft": {
@@ -1016,7 +1016,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 53,
+			"lastCount": 52,
 			"lastCountDate": "2026-11-29"
 		},
 		"luma-cal:airstreet": {
@@ -1254,7 +1254,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 49,
+			"lastCount": 50,
 			"lastCountDate": "2026-11-29"
 		},
 		"luma-cal:neo4j": {
@@ -1271,7 +1271,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 5,
+			"lastCount": 4,
 			"lastCountDate": "2026-11-29"
 		},
 		"luma-cal:ai-automations-make-global-calendar": {
@@ -1440,7 +1440,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 204,
+			"lastCount": 203,
 			"lastCountDate": "2026-11-29"
 		},
 		"aieventlist-paris": {
@@ -2376,7 +2376,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 95,
+			"lastCount": 96,
 			"lastCountDate": "2026-11-29"
 		},
 		"luma-cal:softr-events": {
@@ -2705,7 +2705,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-11-29",
-			"lastCount": 3,
+			"lastCount": 4,
 			"lastCountDate": "2026-11-29"
 		},
 		"meetup:agile-testing-paris": {
@@ -2835,47 +2835,47 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://www.briefia.fr/meetups": {
-			"etag": "W/\"c9pzr8dmgz98v7\""
+			"etag": "W/\"10wsvtu2ags98v7\""
 		},
 		"https://toulouse-tech-hub.fr/": {
-			"etag": "W/\"6b0b0f60-ac7b8\"",
-			"lastModified": "Sat, 28 Nov 2026 17:29:04 GMT"
+			"etag": "W/\"6b0c61ba-ac7b8\"",
+			"lastModified": "Sun, 29 Nov 2026 17:32:42 GMT"
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/paris/events/": {
-			"etag": "W/\"s3oxC-9Q08MJaGF4X4w-FlLzCJFqYrJG\""
+			"etag": "W/\"_oZYbj8PCsM3mPE4dGr8fuB5GXtYkLGQ\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lyon/events/": {
-			"etag": "W/\"xYo83zs5ju6H-pVsss1Jd_jLHwO6WFry\""
+			"etag": "W/\"5sxEHZcpPXJP0X8KRR4uPRcKnF2zc7uY\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/toulouse/events/": {
-			"etag": "W/\"ja_3bILAogukCMvMaNR0Co6zLf-TjElm\""
+			"etag": "W/\"XzCdzE7_faEcKav1g3wRlfN0RmT62akx\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/marseille/events/": {
-			"etag": "W/\"KUhXkZiuAdVWbDNSa-0nBnMz6SEF1LxY\""
+			"etag": "W/\"Ly-Ire1SQjtXwaAW5JT-z5zSrCg04eXM\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nice/events/": {
-			"etag": "W/\"mG17jIAg45zH6SqmpU5s9vjAIWc8d4ks\""
+			"etag": "W/\"KJxTMENkD2aDEJuzt0-hEoMkOglYazbl\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/bordeaux/events/": {
-			"etag": "W/\"02U4tSJ0oQhUNHKWTIU-58INNaYoZFkE\""
+			"etag": "W/\"_tQcGcpeNX-vh6i-V_iUJ4jpa7OuMLbM\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lille/events/": {
-			"etag": "W/\"3jqInsAvVDpB0svmGHYp-TdvwKyLjNsW\""
+			"etag": "W/\"XmFTRTc3eIqz7xMnoi8ZIV00w64Ved4H\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nantes/events/": {
-			"etag": "W/\"Updhr4ofnv1JowZBrEC6ha4aX9HMzRNV\""
+			"etag": "W/\"-Ex7ke6SAjhwCB-fLb0l-sMoPvqhJuDu\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/rennes/events/": {
-			"etag": "W/\"2TdS2IDdfGkDYzWIWCyeu_NA1UiApZHg\""
+			"etag": "W/\"vQnaFeuWgBrs80RfcQL2i-xx4d2pbBta\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/grenoble/events/": {
-			"etag": "W/\"R8K3dxepu64j1uIatr5aeyJqAGogd-5a\""
+			"etag": "W/\"bEVBrRg4N9wvyrvWzn9x9EPJE_juRUxA\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/strasbourg/events/": {
-			"etag": "W/\"l48f7JQlVOQPS8aHX5KocnckN9pTHuzp\""
+			"etag": "W/\"YJTa3UwpUHh013uASeGHHFmoZ_95U4Zj\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/montpellier/events/": {
-			"etag": "W/\"itcoccdeCzhPaHBUxI0AKouGLpa8wd-9\""
+			"etag": "W/\"Iv5g8qQOXYiqpSvryThXZ4XMja1STV4u\""
 		}
 	},
 	"pageHashes": {
