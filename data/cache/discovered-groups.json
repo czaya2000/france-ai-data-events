@@ -314,6 +314,20 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-11-29"
+		},
+		"aumos-paris-ai-builders-open-source": {
+			"firstSeen": "2026-11-30",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-30"
+		},
+		"nomad-founders-investorsamsterdam": {
+			"firstSeen": "2026-11-30",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-30"
 		}
 	}
 }

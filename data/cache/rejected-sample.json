@@ -1,6 +1,24 @@
 {
 	"dedupeMerges": [
 		{
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night - Zurich",
+			"date": "2026-12-01",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"meetup:nomad-founders-investorsamsterdam"
+			]
+		},
+		{
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night - Paris",
+			"date": "2026-12-16",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"meetup:nomad-founders-investorsamsterdam"
+			]
+		},
+		{
 			"kept": "The AI Collective Podcast with AJ & Catherine: Tuesday, Dec 1",
 			"merged": "The AI Collective Podcast with AJ & Catherine: Wednesday, Dec 2",
 			"date": "2026-12-01",
@@ -100,6 +118,15 @@
 			]
 		},
 		{
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night I Paris",
+			"date": "2026-12-16",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"brainberg-fr"
+			]
+		},
+		{
 			"kept": "Build It Summit 2026",
 			"merged": "Build It Summit",
 			"date": "2026-12-01",
@@ -127,11 +154,20 @@
 			]
 		},
 		{
-			"kept": "World AI Cannes Festival",
-			"merged": "World AI Cannes Festival 2027",
-			"date": "2027-02-10",
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night - Paris",
+			"date": "2026-12-16",
 			"sources": [
-				"agentconfs",
+				"meetup:nomad-founders-investorsamsterdam",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night I Paris",
+			"date": "2026-12-16",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
 				"briefia-meetups"
 			]
 		},
