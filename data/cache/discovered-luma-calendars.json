@@ -255,6 +255,22 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-11-30",
 			"trust": "noisy"
+		},
+		"cal-mHkxI954cF36TVI": {
+			"name": "Generathon - The future of content creation",
+			"slug": "generathon",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-02",
+			"trust": "noisy"
+		},
+		"cal-ocCTLpjc0hTkDfS": {
+			"name": "BLACKBOX AI",
+			"slug": "blackboxai",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-02",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -382,6 +398,16 @@
 		"2ygoyqnw": "cal-qFg6R8OBKsMjMhr",
 		"zgiisvv1": "cal-rbLFY5RPeY737h0",
 		"78_657": "cal-E74MDlDKBaeAwXK",
-		"aic-kul-20270320": "cal-E74MDlDKBaeAwXK"
+		"aic-kul-20270320": "cal-E74MDlDKBaeAwXK",
+		"c9pqew7k": "cal-mHkxI954cF36TVI",
+		"hoh8567q": "cal-ocCTLpjc0hTkDfS",
+		"the-townhall-experience": "cal-E74MDlDKBaeAwXK",
+		"0kss1ddq": "cal-E74MDlDKBaeAwXK",
+		"stripe-community": "cal-E74MDlDKBaeAwXK",
+		"aic-st-12-16": "cal-E74MDlDKBaeAwXK",
+		"q3gotfpy": "cal-E74MDlDKBaeAwXK",
+		"munichai": "cal-zUWmkxeBGlQQenp",
+		"zurichai": "cal-zUWmkxeBGlQQenp",
+		"https": null
 	}
 }

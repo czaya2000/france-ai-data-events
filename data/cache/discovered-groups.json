@@ -328,6 +328,41 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-11-30"
+		},
+		"nocode-france": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"groupe-dutilisateurs-python-grenoble": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"paris-ai-machine-learning-and-computer-vision-meetup": {
+			"firstSeen": "2026-12-02",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"ai-growth-circle": {
+			"firstSeen": "2026-12-02",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"data-science-strasbourg": {
+			"firstSeen": "2026-12-02",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
 		}
 	}
 }

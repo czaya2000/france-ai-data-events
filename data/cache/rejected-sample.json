@@ -1,57 +1,21 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
-			"merged": "AI Tech & Startup Night - Zurich",
-			"date": "2026-12-01",
+			"kept": "AI Tech & Startup Night - Zurich",
+			"merged": "AI Tech & Startup Night - Amsterdam",
+			"date": "2026-12-15",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"meetup:nomad-founders-investorsamsterdam"
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
-			"merged": "AI Tech & Startup Night - Paris",
-			"date": "2026-12-16",
-			"sources": [
-				"meetup:nomad-founders-investorsamsterdam",
-				"meetup:nomad-founders-investorsamsterdam"
-			]
-		},
-		{
-			"kept": "The AI Collective Podcast with AJ & Catherine: Tuesday, Dec 1",
-			"merged": "The AI Collective Podcast with AJ & Catherine: Wednesday, Dec 2",
-			"date": "2026-12-01",
-			"sources": [
-				"luma-cal:genai-collective",
-				"luma-cal:genai-collective"
-			]
-		},
-		{
-			"kept": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
-			"merged": "The AI Collective Podcast with AJ & Catherine: Friday, Dec 4",
-			"date": "2026-12-03",
-			"sources": [
-				"luma-cal:genai-collective",
-				"luma-cal:genai-collective"
-			]
-		},
-		{
-			"kept": "AI Tinkerers Paris: PAIR(ED) Builder Summit — Physical AI, Robotics, Edge and Drones",
-			"merged": "PAIR(ED) Builder Summit — Physical AI, Robotics, Edge and Drones",
-			"date": "2026-12-01",
-			"sources": [
-				"agentconfs",
-				"aitinkerers-paris"
-			]
-		},
-		{
-			"kept": "AI Tinkerers Paris: Physical AI — Builders Day",
-			"merged": "Physical AI — Builders Day",
+			"kept": "The AI Collective Podcast with AJ & Catherine: Wednesday, Dec 2",
+			"merged": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
 			"date": "2026-12-02",
 			"sources": [
-				"agentconfs",
-				"aitinkerers-paris"
+				"luma-cal:genai-collective",
+				"luma-cal:genai-collective"
 			]
 		},
 		{
@@ -64,12 +28,12 @@
 			]
 		},
 		{
-			"kept": "AI Tinkerers Paris: Physical AI — Builders Day",
-			"merged": "Physical AI — Builders Day",
-			"date": "2026-12-02",
+			"kept": "Demo Night · Generathon #4 powered by Arcads AI · Make The Gift Viral",
+			"merged": "Generathon #4 powered by Arcads AI · Make The Gift Viral",
+			"date": "2026-12-06",
 			"sources": [
-				"agentconfs",
-				"luma-cal:bond-paris"
+				"luma-paris",
+				"luma-cal:generathon"
 			]
 		},
 		{
@@ -118,29 +82,11 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
+			"kept": "AI Tech & Startup Night - Paris",
 			"merged": "AI Tech & Startup Night I Paris",
-			"date": "2026-12-16",
+			"date": "2026-12-17",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
-				"brainberg-fr"
-			]
-		},
-		{
-			"kept": "Build It Summit 2026",
-			"merged": "Build It Summit",
-			"date": "2026-12-01",
-			"sources": [
-				"aieventlist-paris",
-				"brainberg-fr"
-			]
-		},
-		{
-			"kept": "Cloud Native AI Summit Europe",
-			"merged": "Cloud Native AI Summit - EUROPE 2026",
-			"date": "2026-12-01",
-			"sources": [
-				"agentconfs",
 				"brainberg-fr"
 			]
 		},
@@ -154,20 +100,20 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
-			"merged": "AI Tech & Startup Night - Paris",
-			"date": "2026-12-16",
+			"kept": "AI Tech & Startup Night - Paris",
+			"merged": "AI Tech & Startup Night I Paris",
+			"date": "2026-12-17",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"briefia-meetups"
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
-			"merged": "AI Tech & Startup Night I Paris",
-			"date": "2026-12-16",
+			"kept": "World AI Cannes Festival",
+			"merged": "World AI Cannes Festival 2027",
+			"date": "2027-02-10",
 			"sources": [
-				"meetup:nomad-founders-investorsamsterdam",
+				"agentconfs",
 				"briefia-meetups"
 			]
 		},

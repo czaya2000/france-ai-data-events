@@ -1586,5 +1586,90 @@
     "blurb_en": "A workshop in Paris on an AI-native software development lifecycle, drawing on Anthropic's playbook.",
     "blurb_fr": "Atelier à Paris sur un cycle de développement logiciel conçu autour de l'IA, à partir du guide d'Anthropic.",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "faites-pas-de-l-ia-faites-de-la-pub-creaitive-day-2-paris-2026",
+    "title": "Faites pas de l’IA. Faites de la pub. — créAItive Day #2",
+    "date": "2026-11-27",
+    "time": "09:00",
+    "city": "Paris",
+    "venue": "Théâtre de l’IA — 10 rue la Vacquerie, 75011 Paris",
+    "format": "Conference",
+    "topics": [
+      "Generative AI",
+      "Advertising"
+    ],
+    "organiser": "BrainShift AI",
+    "cost": "Not listed",
+    "url": "https://www.briefia.fr/meetups/faites-pas-de-l-ia-faites-de-la-pub-creaitive-day-2-paris-2026-11-27",
+    "source": "Brief IA",
+    "blurb": "Second créAItive Day by BrainShift AI at the Théâtre de l'IA in Paris, on AI applied to advertising.",
+    "blurb_en": "Second créAItive Day by BrainShift AI at the Théâtre de l'IA in Paris, on AI applied to advertising.",
+    "blurb_fr": "Deuxième créAItive Day de BrainShift AI au Théâtre de l'IA à Paris, consacré à l'IA appliquée à la publicité.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "journee-portes-ouvertes-au-wagon-bordeaux-bordeaux-2026",
+    "title": "Journée Portes Ouvertes au Wagon Bordeaux",
+    "date": "2026-11-27",
+    "time": "16:45–18:45",
+    "city": "Bordeaux",
+    "venue": "Le Wagon, 107 Cr Balguerie Stuttenberg, 33300 Bordeaux, France",
+    "format": "Networking",
+    "topics": [
+      "AI training",
+      "Data training",
+      "Career change"
+    ],
+    "organiser": "Le Wagon Bordeaux | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-bordeaux-coding-station-bootcamp/events/317312936/",
+    "source": "Meetup",
+    "blurb": "Open evening at Le Wagon Bordeaux to discover its tech, AI and data bootcamps, with a campus tour and a sample day of class.",
+    "blurb_en": "Open evening at Le Wagon Bordeaux to discover its tech, AI and data bootcamps, with a campus tour and a sample day of class.",
+    "blurb_fr": "Soirée portes ouvertes au Wagon Bordeaux pour découvrir ses formations tech, IA et data, avec visite du campus et extrait d'une journée de cours.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "l-ia-au-quotidien-des-outils-utiles-expliques-simplement-briouze-2026",
+    "title": "L’IA au quotidien : des outils utiles, expliqués simplement",
+    "date": "2026-11-27",
+    "time": "09:00–11:00",
+    "city": "Briouze",
+    "venue": "Familles Rurales de Briouze, Gare de Briouze, 61220 Briouze",
+    "format": "Workshop",
+    "topics": [
+      "AI tools",
+      "AI literacy"
+    ],
+    "organiser": "Ambassadeurs IA",
+    "cost": "Free",
+    "url": "https://openagenda.com/francenum/events/lia-au-quotidien-des-outils-utiles-expliques-simplement-2446701",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "Free two-hour workshop in Briouze introducing useful AI tools to beginners, run by Ambassadeurs IA.",
+    "blurb_en": "Free two-hour workshop in Briouze introducing useful AI tools to beginners, run by Ambassadeurs IA.",
+    "blurb_fr": "Atelier gratuit de deux heures à Briouze pour s'initier à des outils d'IA utiles, animé par Ambassadeurs IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "le-code-cache-nantes-2026",
+    "title": "Le Code Caché",
+    "date": "2026-11-27",
+    "time": "14:15–17:00",
+    "city": "Nantes",
+    "venue": "Open Lande, 10 Rue de l'Ile Mabon , Nantes",
+    "format": "Workshop",
+    "topics": [
+      "AI ethics",
+      "Bias"
+    ],
+    "organiser": "Égalité",
+    "cost": "Not listed",
+    "url": "https://openagenda.com/nantesmetropole/events/le-code-cache-7695433",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "Collective-intelligence workshop in Nantes on identifying and deconstructing bias in AI, for a more ethical AI.",
+    "blurb_en": "Collective-intelligence workshop in Nantes on identifying and deconstructing bias in AI, for a more ethical AI.",
+    "blurb_fr": "Atelier d'intelligence collective à Nantes pour repérer et déconstruire les biais de l'IA, en vue d'une IA plus éthique.",
+    "firstSeen": "2026-11-21"
   }
 ]
