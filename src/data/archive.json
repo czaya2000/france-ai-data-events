@@ -1671,5 +1671,90 @@
     "blurb_en": "Collective-intelligence workshop in Nantes on identifying and deconstructing bias in AI, for a more ethical AI.",
     "blurb_fr": "Atelier d'intelligence collective à Nantes pour repérer et déconstruire les biais de l'IA, en vue d'une IA plus éthique.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "alan-x-qovery-x-aws-ai-health-hack-2-paris-2026",
+    "title": "Alan x Qovery x AWS: AI Health Hack 2",
+    "date": "2026-11-28",
+    "time": "09:00–22:30",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Health",
+      "Hackathon"
+    ],
+    "organiser": "Alan",
+    "cost": "Not listed",
+    "url": "https://luma.com/o1eopuwy",
+    "source": "Luma",
+    "blurb": "Second AI Health Hack organised by Alan with Qovery and AWS in Paris.",
+    "blurb_en": "Second AI Health Hack organised by Alan with Qovery and AWS in Paris.",
+    "blurb_fr": "Deuxième AI Health Hack organisé à Paris par Alan, avec Qovery et AWS.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "hackathon-build-ai-on-kaspa-le-kremlin-bicetre-2026",
+    "title": "HACKATHON: Build AI on KASPA",
+    "date": "2026-11-28",
+    "time": "09:00–18:00",
+    "city": "Le Kremlin-Bicêtre",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Blockchain"
+    ],
+    "organiser": "Google Developer Group Epita",
+    "cost": "Not listed",
+    "url": "https://luma.com/8dl5fglx",
+    "source": "Luma",
+    "blurb": "A hackathon in Le Kremlin-Bicêtre, organised by GDG EPITA, to build AI applications on the Kaspa blockchain.",
+    "blurb_en": "A hackathon in Le Kremlin-Bicêtre, organised by GDG EPITA, to build AI applications on the Kaspa blockchain.",
+    "blurb_fr": "Hackathon au Kremlin-Bicêtre, organisé par GDG EPITA, pour construire des applications d'IA sur la blockchain Kaspa.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "ia-agentique-et-droit-europeen-strasbourg-2026",
+    "title": "IA agentique et droit européen",
+    "date": "2026-11-28",
+    "time": "10:00–12:00",
+    "city": "Strasbourg",
+    "venue": "Digital Village Strasbourg, 7 Cr des Cigarières, 67000 Strasbourg, France",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "EU AI Act",
+      "AI agents"
+    ],
+    "organiser": "IA Strasbourg (ex Deep Learning)",
+    "cost": "Free",
+    "url": "https://www.meetup.com/strasbourg-deep-learning-meetup/events/317451177/",
+    "source": "Meetup",
+    "blurb": "IA Strasbourg talk by AI governance adviser Aleksandr Tiulkanov on the EU AI Act and the obligations that apply to AI agents.",
+    "blurb_en": "IA Strasbourg talk by AI governance adviser Aleksandr Tiulkanov on the EU AI Act and the obligations that apply to AI agents.",
+    "blurb_fr": "Intervention d'Aleksandr Tiulkanov, spécialiste de la gouvernance de l'IA, à IA Strasbourg sur le règlement européen sur l'IA et les obligations liées aux agents.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "first-batch-nice-2026-2026-11-29",
+    "title": "First batch",
+    "date": "2026-11-29",
+    "time": "16:00–18:00",
+    "city": "Nice",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "NLP",
+      "Reinforcement learning",
+      "CUDA"
+    ],
+    "organiser": "Gradient Ascent Promenade (GAP) - Nice AI & ML",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/nice-natural-language-processing-meetup-group/events/317610124/",
+    "source": "Meetup",
+    "blurb": "A Nice community of machine learning researchers and engineers that discusses deep technical topics while walking, from NLP and RL to CUDA and inference optimisation.",
+    "blurb_en": "A Nice community of machine learning researchers and engineers that discusses deep technical topics while walking, from NLP and RL to CUDA and inference optimisation.",
+    "blurb_fr": "Communauté niçoise de chercheurs et ingénieurs en apprentissage automatique qui discutent de sujets techniques en marchant sur la Promenade des Anglais, du TAL à l'optimisation de l'inférence.",
+    "firstSeen": "2026-11-28"
   }
 ]

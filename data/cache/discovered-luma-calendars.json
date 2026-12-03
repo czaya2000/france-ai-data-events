@@ -271,6 +271,46 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-12-02",
 			"trust": "noisy"
+		},
+		"cal-REHoVKcirC6ap3b": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-03",
+			"trust": "noisy"
+		},
+		"cal-2RFnNXsSmBv6jxb": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-03",
+			"trust": "noisy"
+		},
+		"cal-qudVygmQRdEbrKC": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-03",
+			"trust": "noisy"
+		},
+		"cal-86QyQxZQjtGaq0H": {
+			"name": "Complex Intelligence",
+			"slug": "complexintelligence",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-03",
+			"trust": "noisy"
+		},
+		"cal-LHm11nj8Y2O8efn": {
+			"name": "WiMLDS Paris events",
+			"slug": "wimlds_paris",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-03",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -408,6 +448,16 @@
 		"q3gotfpy": "cal-E74MDlDKBaeAwXK",
 		"munichai": "cal-zUWmkxeBGlQQenp",
 		"zurichai": "cal-zUWmkxeBGlQQenp",
-		"https": null
+		"https": null,
+		"mistral-paris-applied-ai-lunch": "cal-mmnYmrfNgxGdvQb",
+		"adopt-ai-afterwork-paris": "cal-73DrqykM2XUzHje",
+		"lbnm872o": "cal-REHoVKcirC6ap3b",
+		"eyj910qs": "cal-2RFnNXsSmBv6jxb",
+		"34597rqz": "cal-qudVygmQRdEbrKC",
+		"t2d8nz9l": "cal-86QyQxZQjtGaq0H",
+		"yo5l9kgs": "cal-LHm11nj8Y2O8efn",
+		"aic-kul-20261208": "cal-E74MDlDKBaeAwXK",
+		"1bhgtplz": "cal-E74MDlDKBaeAwXK",
+		"aic-at-12-15": "cal-E74MDlDKBaeAwXK"
 	}
 }

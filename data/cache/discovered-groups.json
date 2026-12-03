@@ -363,6 +363,34 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-02"
+		},
+		"grenoble-open-artificial-intelligence-meetup-group": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"postgresql-user-group-paris": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"nantes-java-user-group": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"aws-sbg-at-polytechnic-institute-of-paris": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
 		}
 	}
 }

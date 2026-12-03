@@ -10,9 +10,18 @@
 			]
 		},
 		{
-			"kept": "The AI Collective Podcast with AJ & Catherine: Wednesday, Dec 2",
-			"merged": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
-			"date": "2026-12-02",
+			"kept": "Apéro de l'IA",
+			"merged": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
+			"date": "2026-12-10",
+			"sources": [
+				"meetup:l-apero-de-l-ia",
+				"meetup:nantes-java-user-group"
+			]
+		},
+		{
+			"kept": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
+			"merged": "The AI Collective Podcast with AJ & Catherine: Friday, Dec 4",
+			"date": "2026-12-03",
 			"sources": [
 				"luma-cal:genai-collective",
 				"luma-cal:genai-collective"
@@ -34,6 +43,15 @@
 			"sources": [
 				"luma-paris",
 				"luma-cal:generathon"
+			]
+		},
+		{
+			"kept": "Apéro de l'IA",
+			"merged": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
+			"date": "2026-12-10",
+			"sources": [
+				"meetup:l-apero-de-l-ia",
+				"brainberg-fr"
 			]
 		},
 		{
@@ -79,6 +97,15 @@
 			"sources": [
 				"agentconfs",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "Future Intelligence - L'IA au service de l'environnement",
+			"merged": "Future Intelligence",
+			"date": "2026-12-10",
+			"sources": [
+				"eventbrite-toulouse",
+				"brainberg-fr"
 			]
 		},
 		{
@@ -118,9 +145,9 @@
 			]
 		},
 		{
-			"kept": "Cloud Native AI Summit Europe",
-			"merged": "Cloud Native AI Summit Paris 2026 — European Edition",
-			"date": "2026-12-01",
+			"kept": "AI Tinkerers Paris: Data Analytics",
+			"merged": "Data Analytics — AI Tinkerers Paris",
+			"date": "2026-12-07",
 			"sources": [
 				"agentconfs",
 				"createwith-paris"
@@ -132,6 +159,24 @@
 			"date": "2026-12-12",
 			"sources": [
 				"agentconfs",
+				"createwith-paris"
+			]
+		},
+		{
+			"kept": "Paris AI Hackathon",
+			"merged": "Paris AI Hackathon - Cybersecurity Edition",
+			"date": "2026-12-12",
+			"sources": [
+				"luma-paris",
+				"createwith-paris"
+			]
+		},
+		{
+			"kept": "Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en production",
+			"merged": "AI Agents Meetup #2: What Works (and What Breaks) in Production",
+			"date": "2027-01-14",
+			"sources": [
+				"luma-cal:datacraft",
 				"createwith-paris"
 			]
 		}
