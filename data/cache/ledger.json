@@ -1,13 +1,13 @@
 {
 	"version": 1,
-	"lastMissingCheck": "2026-12-03",
+	"lastMissingCheck": "2026-12-04",
 	"entries": {
 		"u:openagenda.com/printemps-numerique-2026/events/pme-comment-exploiter-la-richesse-de-vos-donnees-1018778": {
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
-			"end": "2026-12-03",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
 			],
@@ -17,7 +17,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-20",
 			"sources": [
 				"briefia-meetups"
@@ -32,628 +32,6 @@
 			"end": "2026-12-20",
 			"sources": [
 				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/compute-paris/events/316082313": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:pydata-paris",
-				"meetup:compute-paris",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:compute|2026-11-25": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:pydata-paris",
-				"meetup:compute-paris",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:dev.events/conferences/compute-paris-2026-kym7lhlv": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:pydata-paris",
-				"meetup:compute-paris",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/aic-la-og-pitch-night": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:genai-collective"
-			],
-			"missingDays": 0
-		},
-		"t:latechweek ai collective pitch night ai collective|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:genai-collective"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/strasbourg-aws-user-group/events/317410992": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:strasbourg-aws-user-group",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/strasbourg-aws-user-group/events/317313163": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:strasbourg-aws-user-group",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:decouvrez nouvelle ere agentic coding|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:strasbourg-aws-user-group",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:agentic football cup vos agents ia jouent foot est vous coach|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:strasbourg-aws-user-group",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francenum/events/adoptton-ia-experimentez-lia-pour-votre-entreprise": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:adopt ton ia experimentez ia votre entreprise|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/adopt-ton-ia-paris-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:adopt ton ia|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/ac-cdg/events/317048390": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:paris-big-data",
-				"meetup:ac-cdg"
-			],
-			"missingDays": 0
-		},
-		"t:aidatatech connect global virtual networking ai data tech pros|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:paris-big-data",
-				"meetup:ac-cdg"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2003763265868": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-montpellier"
-			],
-			"missingDays": 0
-		},
-		"t:cafe ia chatgpt claude gemini lequel choisir|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-montpellier"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/comment-faire-avancer-une-pme-avec-l-ia-sans-perdre-la-realite-terrain-en-ligne-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2004280584181": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:comment faire avancer pme ia sans perdre realite terrain|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2004759640050": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:comment ia fait emerger nouvelle generation fonds investissement|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/comment-l-ia-fait-emerger-une-nouvelle-generation-de-fonds-d-investissement-paris-2026-11-": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/1994148238061": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:intelligence artificielle|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/journee-de-l-entrepreneur-intelligence-artificielle-generative-en-ligne-2026-11-25": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/1999278983258": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:journee entrepreneur intelligence artificielle generative|2026-11-25": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/conference-intelligence-artificielle-les-sables-d-olonne-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/ia-innovateurs/events/317236364": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:ia-innovateurs",
-				"toulouse-tech-hub",
-				"brainberg-fr",
-				"meetup:l-apero-de-l-ia"
-			],
-			"missingDays": 0
-		},
-		"t:ia apero 10e|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:ia-innovateurs",
-				"toulouse-tech-hub",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2003049418732": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:ia rejoint equipe integrer tester developper|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2003596679604": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:intelligence artificielle service ma recherche emploi|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/l-intelligence-artificielle-au-service-de-ma-recherche-d-emploi-paris-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/vie-associative-nantes-ville-et-metropole/events/lintelligence-artificielle-et-les-donnees-de-sante-en-debat": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:intelligence artificielle donnees sante debat|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/masterclass-chatgpt-booster-votre-developpement-d-activite-en-ligne-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/1990000371681": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:masterclass chatgpt booster votre developpement activite|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/meetup-agents-ia-choix-d-architecture-et-retours-d": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-paris",
-				"luma-cal:datacraft",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:agents ia choix architecture retours prod entre pairs|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-paris",
-				"luma-cal:datacraft",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:briefia.fr/meetups/meetup-agents-ia-choix-d-architecture-et-retours-de-prod-entre-pairs-paris-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-paris",
-				"luma-cal:datacraft",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/aic-ad-11-12": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-23",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:genai-collective"
-			],
-			"missingDays": 0
-		},
-		"t:network ai collective|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:genai-collective"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/groupe-meetup-nice-data/events/317315968": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:groupe-meetup-nice-data",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:club data|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:groupe-meetup-nice-data",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/semweb-pro/events/314758433": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:semweb-pro"
-			],
-			"missingDays": 0
-		},
-		"t:semweb pro|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:semweb-pro"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2004477858233": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"t:table ronde ia revolution productivite nouvelle usine gaz|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr"
 			],
 			"missingDays": 0
 		},
@@ -1313,7 +691,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -1740,7 +1118,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -1888,7 +1266,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"agentconfs",
@@ -2197,7 +1575,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -2246,7 +1624,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"meetup:paris-big-data",
@@ -2270,7 +1648,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -2292,7 +1670,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"meetup:meetup-harrycow-coworking-toulouse",
@@ -2316,7 +1694,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"hi-paris-ics"
@@ -2338,7 +1716,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"luma-paris",
@@ -2364,7 +1742,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"meetup:strasbourg-deep-learning-meetup",
@@ -2388,7 +1766,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"agentconfs"
@@ -2410,7 +1788,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"meetup:lyon-data-science",
@@ -2461,7 +1839,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"eventbrite-online",
@@ -2473,7 +1851,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"agentconfs",
@@ -2534,7 +1912,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:aificionados",
@@ -2583,7 +1961,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"eventbrite-online",
@@ -2595,7 +1973,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
@@ -2634,7 +2012,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:google-developer-group-aix-en-provence",
@@ -2658,7 +2036,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"hi-paris-ics",
@@ -2694,7 +2072,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"agentconfs"
@@ -2716,7 +2094,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:paris-dbt-meetup",
@@ -2740,7 +2118,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:strasbourg-net-group",
@@ -2764,7 +2142,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:paris-big-data",
@@ -2788,7 +2166,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"briefia-meetups"
@@ -2845,7 +2223,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"eventbrite-rennes",
@@ -2881,7 +2259,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
@@ -2930,7 +2308,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"eventbrite-online",
@@ -2942,7 +2320,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -2964,7 +2342,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"eventbrite-online",
@@ -2991,7 +2369,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"eventbrite-online",
@@ -3030,7 +2408,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:generative-ai-rennes",
@@ -3054,7 +2432,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:strasbourg-deep-learning-meetup",
@@ -3078,7 +2456,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"briefia-meetups"
@@ -3111,7 +2489,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:les-meetups-de-l-ia",
@@ -3168,7 +2546,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:groupe-meetup-nice-data",
@@ -3191,7 +2569,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"briefia-meetups"
@@ -3224,7 +2602,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
@@ -3248,7 +2626,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:le-wagon-lille-coding-station",
@@ -3271,7 +2649,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-12",
 			"sources": [
 				"agentconfs",
@@ -3323,7 +2701,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -3345,7 +2723,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"openagenda"
@@ -3367,11 +2745,12 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"meetup:ai-first",
-				"brainberg-fr"
+				"brainberg-fr",
+				"createwith-paris"
 			],
 			"missingDays": 0
 		},
@@ -3391,7 +2770,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"agentconfs"
@@ -3413,7 +2792,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:lyon-data-science",
@@ -3438,7 +2817,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"openagenda"
@@ -3460,7 +2839,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:paris-big-data",
@@ -3484,7 +2863,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"briefia-meetups"
@@ -3517,7 +2896,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"briefia-meetups"
@@ -3550,7 +2929,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:aws-lyon-amazon-web-services-user-group",
@@ -3612,7 +2991,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"luma-cal:datacraft"
@@ -3634,7 +3013,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"briefia-meetups"
@@ -3667,7 +3046,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-24",
 			"sources": [
 				"meetup:paris-big-data",
@@ -3691,7 +3070,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-24",
 			"sources": [
 				"meetup:groupe-meetup-nice-data"
@@ -3713,7 +3092,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-12",
 			"sources": [
 				"briefia-meetups"
@@ -3771,11 +3150,12 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-12",
 			"sources": [
 				"eventbrite-online",
-				"briefia-meetups"
+				"briefia-meetups",
+				"createwith-paris"
 			],
 			"missingDays": 0
 		},
@@ -3808,7 +3188,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"brainberg-fr"
@@ -3830,7 +3210,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"openagenda"
@@ -3852,7 +3232,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"luma-cal:hub-france-ia"
@@ -3874,7 +3254,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:les-meetups-de-l-ia"
@@ -3896,7 +3276,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"luma-cal:datacraft",
@@ -3920,7 +3300,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-18",
 			"sources": [
 				"luma-cal:datacraft"
@@ -3942,7 +3322,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-20",
 			"sources": [
 				"openagenda"
@@ -3988,7 +3368,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"openagenda"
@@ -4010,7 +3390,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-02",
 			"sources": [
 				"openagenda"
@@ -4032,7 +3412,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-04",
 			"sources": [
 				"openagenda"
@@ -4054,7 +3434,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-06",
 			"sources": [
 				"openagenda"
@@ -4076,7 +3456,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-09",
 			"sources": [
 				"openagenda"
@@ -4098,7 +3478,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-11",
 			"sources": [
 				"brainberg-fr"
@@ -4120,7 +3500,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-11",
 			"sources": [
 				"agentconfs",
@@ -4157,7 +3537,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-11",
 			"sources": [
 				"openagenda"
@@ -4179,7 +3559,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-13",
 			"sources": [
 				"openagenda"
@@ -4201,7 +3581,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-18",
 			"sources": [
 				"openagenda"
@@ -4223,7 +3603,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-25",
 			"sources": [
 				"luma-cal:womenincode"
@@ -4245,12 +3625,13 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-02",
 			"sources": [
 				"eventbrite-online",
 				"brainberg-fr",
-				"eventbrite-paris"
+				"eventbrite-paris",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -4295,7 +3676,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-11",
 			"sources": [
 				"openagenda"
@@ -4317,7 +3698,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-17",
 			"sources": [
 				"agentconfs",
@@ -4356,7 +3737,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-19",
 			"sources": [
 				"agentconfs"
@@ -4378,8 +3759,8 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
-			"end": "2026-12-03",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
 			],
@@ -4389,8 +3770,8 @@
 			"decision": "rejected",
 			"reason": "exhibition",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
-			"end": "2026-12-03",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
 			],
@@ -4400,8 +3781,8 @@
 			"decision": "rejected",
 			"reason": "exhibition",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
-			"end": "2026-12-03",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
 			],
@@ -4411,19 +3792,8 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-06",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/a-la-decouverte-des-metiers-de-la-cybersecurite-avec-ibm-2503648": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
 			"sources": [
 				"openagenda"
 			],
@@ -4453,344 +3823,6 @@
 			],
 			"missingDays": 0
 		},
-		"u:meetup.com/solutiontech/events/317347758": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:solutiontech",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:apero php|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:solutiontech",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/atelier-numerique-orange-decouvrir-lintelligence-artificielle-decouvrir-les-reseaux-sociaux": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:atelier numerique orange decouvrir intelligence artificielle decouvrir reseaux sociaux|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/xey84lw8": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:cal-R4V662MAZSQBUp5"
-			],
-			"missingDays": 0
-		},
-		"t:future talk planifier son budget communication marketing ere ia|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:cal-R4V662MAZSQBUp5"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/035d2mhr": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:cal-R4V662MAZSQBUp5"
-			],
-			"missingDays": 0
-		},
-		"t:future talk planifier son budget marketing communication ere ia|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:cal-R4V662MAZSQBUp5"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/gdg-rennes/events/317466460": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:gdg-rennes",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:gdg mobile pwa flutter dora check mobile|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:gdg-rennes",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/google-ateliers-numeriques-je-prepare-mon-entretien-avec-lia-pour-convaincre-les-recruteurs-7040341": {
-			"decision": "rejected",
-			"reason": "jobs",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:google ateliers numeriques je prepare mon entretien ia convaincre recruteurs|2026-11-26": {
-			"decision": "rejected",
-			"reason": "jobs",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/l-ia-au-service-de-la-recherche-demploi-6434501": {
-			"decision": "rejected",
-			"reason": "jobs",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:ia service recherche emploi|2026-11-26": {
-			"decision": "rejected",
-			"reason": "jobs",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/lia-intelligence-artificielle-dans-votre-recherche-demploi-6357997": {
-			"decision": "rejected",
-			"reason": "jobs",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:ia intelligence artificielle votre recherche emploi|2026-11-26": {
-			"decision": "rejected",
-			"reason": "jobs",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/la-source-roncq/events/lia-et-la-famille-quels-risques-quels-comportements-quelles-avancees-conference": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:ia famille quels risques quels comportements quelles avancees|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/semaine-industrie-2026/events/la-robotique-au-service-de-la-fabrication-additive-metallique": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:robotique service fabrication additive metallique|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/1993329930481": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online"
-			],
-			"missingDays": 0
-		},
-		"t:humanites formes|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/les-jeudis-de-lia-info-ou-intox-apprenez-a-demasquer-lia": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:jeudis ia info intox apprenez demasquer ia|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/android-paris/events/317468387": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:android-paris",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:november swile|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:android-paris",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2003453211487": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online"
-			],
-			"missingDays": 0
-		},
-		"t:pas besoin faire dessin|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/semaine-industrie-2026/events/salon-robotik-forum-du-numerique-et-de-lindustrie-du-futur": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:salon robotik forum numerique industrie futur|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
 		"u:openagenda.com/semaine-industrie-2026/events/salon-robotik-forum-du-numerique-et-de-lindustrie-du-futur-1214402": {
 			"decision": "rejected",
 			"reason": "offtopic",
@@ -4802,192 +3834,12 @@
 			],
 			"missingDays": 0
 		},
-		"t:salon robotik forum numerique industrie futur|2026-11-27": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/semaine-industrie-2026/events/salon-robotik-journee-entreprises": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:salon robotik journee entreprises|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2004544776387": {
-			"decision": "rejected",
-			"reason": "sales",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-nice"
-			],
-			"missingDays": 0
-		},
-		"t:exclusive ia decouvrez ecosysteme travaille vous|2026-11-26": {
-			"decision": "rejected",
-			"reason": "sales",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-nice"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/finistdevs/events/317457701": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:finistdevs",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:finistdev novembre|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:finistdevs",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/proxiadnord/events/317366248": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:proxiadnord",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:networking it demasquez agent double|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:proxiadnord",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/semaine-industrie-2026/events/visite-de-verescence-orne-des-opportunites-de-carriere-a-decouvrir": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:visite verescence orne opportunites carriere decouvrir|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/semaine-industrie-2026/events/visite-de-verescence-somme-avec-une-classe-de-seconde-professionnelle-tne-du-lycee-boucher-de-perthes-dabbeville": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:visite verescence somme classe seconde professionnelle tne lycee boucher perthes abbeville|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/semaine-industrie-2026/events/visite-du-site-verescence-somme-avec-les-eleves-du-college-millevoye-dabbeville-3531236": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:visite site verescence somme eleves college millevoye abbeville|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
 		"u:openagenda.com/semaine-industrie-2026/events/visite-du-site-verescence-somme-avec-les-eleves-du-college-ponthieu-dabbeville-4854726": {
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
 			"lastSeen": "2026-11-27",
 			"end": "2026-11-27",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:visite site verescence somme eleves college ponthieu abbeville|2026-11-27": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
 			"sources": [
 				"openagenda"
 			],
@@ -5109,7 +3961,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-12",
 			"sources": [
 				"luma-cal:n8n-events"
@@ -5942,7 +4794,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
@@ -5986,7 +4838,7 @@
 			"decision": "rejected",
 			"reason": "sales",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"brainberg-fr"
@@ -6008,7 +4860,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"meetup:maxsessions",
@@ -6032,7 +4884,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
@@ -6054,7 +4906,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
@@ -6076,7 +4928,7 @@
 			"decision": "rejected",
 			"reason": "sales",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"brainberg-fr",
@@ -6099,7 +4951,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"openagenda"
@@ -6121,7 +4973,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"openagenda"
@@ -6165,7 +5017,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-06",
 			"sources": [
 				"openagenda"
@@ -6187,7 +5039,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-06",
 			"sources": [
 				"openagenda"
@@ -6231,7 +5083,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"openagenda"
@@ -6253,7 +5105,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"meetup:cara-grenoble",
@@ -6301,7 +5153,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"openagenda"
@@ -6323,7 +5175,7 @@
 			"decision": "rejected",
 			"reason": "consumer",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"openagenda"
@@ -6369,7 +5221,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"toulouse-tech-hub",
@@ -6393,7 +5245,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"openagenda"
@@ -6415,7 +5267,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:lyondigitalhub",
@@ -6439,7 +5291,7 @@
 			"decision": "rejected",
 			"reason": "consumer",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"openagenda"
@@ -6461,7 +5313,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"openagenda"
@@ -6483,7 +5335,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"openagenda"
@@ -6505,7 +5357,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-cal:clickhouse-events"
@@ -6527,7 +5379,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"openagenda"
@@ -6549,7 +5401,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"openagenda"
@@ -6571,7 +5423,7 @@
 			"decision": "rejected",
 			"reason": "unclear",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:ai-automations-make-global-calendar"
@@ -6593,7 +5445,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:meetup-programmez",
@@ -6710,7 +5562,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"openagenda"
@@ -6732,7 +5584,7 @@
 			"decision": "rejected",
 			"reason": "consumer",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"openagenda"
@@ -6754,7 +5606,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-12",
 			"sources": [
 				"luma-cal:neo4j"
@@ -6776,7 +5628,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"openagenda"
@@ -6798,7 +5650,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"openagenda"
@@ -6820,7 +5672,7 @@
 			"decision": "rejected",
 			"reason": "lowquality",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-13",
 			"sources": [
 				"eventbrite-online",
@@ -6844,7 +5696,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-12",
 			"sources": [
 				"openagenda"
@@ -6888,7 +5740,7 @@
 			"decision": "rejected",
 			"reason": "consumer",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"openagenda"
@@ -6910,7 +5762,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"openagenda"
@@ -6932,7 +5784,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"openagenda"
@@ -6954,7 +5806,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"openagenda"
@@ -6976,7 +5828,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"openagenda"
@@ -7009,7 +5861,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"openagenda"
@@ -7042,7 +5894,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"openagenda"
@@ -7064,7 +5916,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"openagenda"
@@ -7086,7 +5938,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"openagenda"
@@ -7130,7 +5982,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"eventbrite-online",
@@ -7176,7 +6028,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"openagenda"
@@ -7198,7 +6050,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"openagenda"
@@ -7220,7 +6072,7 @@
 			"decision": "rejected",
 			"reason": "sales",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"brainberg-fr"
@@ -7242,7 +6094,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"openagenda"
@@ -7288,7 +6140,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"luma-cal:clickhouse-events"
@@ -7310,7 +6162,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-19",
 			"sources": [
 				"meetup:ksug-in"
@@ -7332,7 +6184,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-19",
 			"sources": [
 				"openagenda"
@@ -7354,7 +6206,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-23",
 			"sources": [
 				"openagenda"
@@ -7423,7 +6275,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-29",
 			"sources": [
 				"openagenda"
@@ -7445,7 +6297,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-31",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -7467,7 +6319,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-05",
 			"sources": [
 				"openagenda"
@@ -7489,7 +6341,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-08",
 			"sources": [
 				"openagenda"
@@ -7511,7 +6363,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-08",
 			"sources": [
 				"openagenda"
@@ -7533,7 +6385,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"meetup:lyondigitalhub"
@@ -7555,7 +6407,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"openagenda"
@@ -7577,7 +6429,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"openagenda"
@@ -7621,7 +6473,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-17",
 			"sources": [
 				"openagenda"
@@ -7643,7 +6495,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-17",
 			"sources": [
 				"openagenda"
@@ -7665,7 +6517,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-20",
 			"sources": [
 				"brainberg-fr"
@@ -7709,7 +6561,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -7731,7 +6583,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"meetup:solutiontech"
@@ -7753,7 +6605,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"luma-cal:womenincode"
@@ -7775,7 +6627,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-10",
 			"sources": [
 				"meetup:lyondigitalhub"
@@ -7797,7 +6649,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-11",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -7819,7 +6671,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-13",
 			"sources": [
 				"openagenda"
@@ -7841,7 +6693,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-25",
 			"sources": [
 				"openagenda"
@@ -7863,7 +6715,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-25",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -7908,7 +6760,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-01",
 			"sources": [
 				"brainberg-fr"
@@ -7930,7 +6782,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-01",
 			"sources": [
 				"brainberg-fr"
@@ -7952,7 +6804,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-06",
 			"sources": [
 				"openagenda"
@@ -7974,7 +6826,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-10",
 			"sources": [
 				"meetup:lyondigitalhub"
@@ -7996,7 +6848,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-11",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -8018,7 +6870,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-11",
 			"sources": [
 				"openagenda"
@@ -8040,7 +6892,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-11",
 			"sources": [
 				"brainberg-fr"
@@ -8062,78 +6914,10 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:openagenda.com/francetravail/events/lia-cest-aussi-pour-vous-1028341": {
-			"decision": "deferred",
-			"reason": "low-confidence",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:ia est aussi vous|2026-11-26": {
-			"decision": "deferred",
-			"reason": "low-confidence",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2004893751180": {
-			"decision": "deferred",
-			"reason": "low-confidence",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online"
-			],
-			"missingDays": 0
-		},
-		"t:cafe debat iag enseignement superieur|2026-11-26": {
-			"decision": "deferred",
-			"reason": "low-confidence",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/staff42/events/317395259": {
-			"decision": "deferred",
-			"reason": "low-confidence",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:staff42",
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:staff42 betclic staff engs ia|2026-11-26": {
-			"decision": "deferred",
-			"reason": "low-confidence",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:staff42",
-				"brainberg-fr"
 			],
 			"missingDays": 0
 		},
@@ -8163,7 +6947,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-19",
 			"sources": [
 				"openagenda"
@@ -8385,7 +7169,7 @@
 			"decision": "deferred",
 			"reason": "no-url",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"numerique-gouv"
@@ -8550,7 +7334,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"openagenda"
@@ -8594,7 +7378,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"meetup:rladies-limoges",
@@ -8642,7 +7426,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"openagenda"
@@ -8664,7 +7448,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"openagenda"
@@ -8708,7 +7492,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"toulouse-tech-hub",
@@ -8732,7 +7516,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"eventbrite-rennes",
@@ -8756,7 +7540,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:software-craftsmanship-lille",
@@ -8803,7 +7587,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"openagenda"
@@ -8825,7 +7609,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-paris",
@@ -8849,7 +7633,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"eventbrite-rennes",
@@ -8873,7 +7657,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-13",
 			"sources": [
 				"luma-cal:womenincode"
@@ -8895,7 +7679,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"brainberg-fr",
@@ -8918,7 +7702,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-23",
 			"sources": [
 				"brainberg-fr",
@@ -8952,7 +7736,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"openagenda"
@@ -8974,7 +7758,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-22",
 			"sources": [
 				"luma-cal:clickhouse-events"
@@ -8996,7 +7780,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-22",
 			"sources": [
 				"openagenda"
@@ -9018,7 +7802,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"eventbrite-online",
@@ -9043,7 +7827,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"openagenda"
@@ -9065,7 +7849,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-22",
 			"sources": [
 				"openagenda"
@@ -9152,34 +7936,6 @@
 			],
 			"missingDays": 0
 		},
-		"u:meetup.com/l-apero-de-l-ia/events/316006581": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-22",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:ia-innovateurs",
-				"toulouse-tech-hub",
-				"brainberg-fr",
-				"meetup:l-apero-de-l-ia"
-			],
-			"missingDays": 0
-		},
-		"t:apero ia|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-22",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:ia-innovateurs",
-				"toulouse-tech-hub",
-				"brainberg-fr",
-				"meetup:l-apero-de-l-ia"
-			],
-			"missingDays": 0
-		},
 		"t:ai marketing night ia localisation|2026-12-03": {
 			"decision": "rejected",
 			"reason": "duplicate",
@@ -9224,31 +7980,6 @@
 			"sources": [
 				"eventbrite-online",
 				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/Sorbonne-Claude": {
-			"decision": "accepted",
-			"eventId": "paris-claude-for-finance-paris-2026",
-			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-paris",
-				"luma-cal:claudecommunity",
-				"luma-cal:bond-paris"
-			],
-			"missingDays": 0
-		},
-		"t:claude finance|2026-11-26": {
-			"decision": "accepted",
-			"eventId": "paris-claude-for-finance-paris-2026",
-			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-11-22",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-paris",
-				"luma-cal:claudecommunity"
 			],
 			"missingDays": 0
 		},
@@ -9302,7 +8033,7 @@
 			"decision": "accepted",
 			"eventId": "masterclass-intelligence-artificielle-pour-le-droit-online-fr-2027",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"briefia-meetups"
@@ -9359,7 +8090,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-24",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9381,7 +8112,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-07",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9403,7 +8134,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-21",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9425,7 +8156,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-04",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9447,7 +8178,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-18",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9469,7 +8200,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-04",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9491,7 +8222,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-18",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -9571,24 +8302,11 @@
 			],
 			"missingDays": 0
 		},
-		"u:briefia.fr/meetups/table-ronde-ia-revolution-de-la-productivite-ou-nouvelle-usine-a-gaz-paris-2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-23",
-			"end": "2026-11-26",
-			"sources": [
-				"eventbrite-online",
-				"brainberg-fr",
-				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
 		"u:briefia.fr/meetups/piscine-discovery-ia-decouvre-le-code-a-42-paris-reserve-aux-femmes-paris-2026-12-07": {
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"eventbrite-online",
@@ -9611,7 +8329,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"eventbrite-online",
@@ -9668,7 +8386,7 @@
 			"decision": "accepted",
 			"eventId": "automatic-lunch-webinar-ep-0-let-s-lunch-with-nod-oss-person-paris-2026",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"luma-cal:n8n-events"
@@ -9690,7 +8408,7 @@
 			"decision": "accepted",
 			"eventId": "bonifiez-votre-conformite-douaniere-grace-a-l-intelligence-a-online-fr-2026",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"briefia-meetups"
@@ -9723,7 +8441,7 @@
 			"decision": "accepted",
 			"eventId": "retour-d-experience-comment-une-entreprise-deeptech-de-la-cy-paris-2027",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"luma-cal:datacraft",
@@ -9746,7 +8464,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"luma-cal:n8n-events"
@@ -9768,8 +8486,8 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-03",
-			"end": "2026-12-15",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-16",
 			"sources": [
 				"brainberg-fr",
 				"eventbrite-paris"
@@ -9791,7 +8509,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-25",
 			"sources": [
 				"brainberg-fr"
@@ -9806,28 +8524,6 @@
 			"end": "2027-03-25",
 			"sources": [
 				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/theproductcrew/events/317393787": {
-			"decision": "deferred",
-			"reason": "no-city",
-			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:theproductcrew"
-			],
-			"missingDays": 0
-		},
-		"t:transfo ia treezor separer hype realite|2026-11-26": {
-			"decision": "deferred",
-			"reason": "no-city",
-			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-11-23",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:theproductcrew"
 			],
 			"missingDays": 0
 		},
@@ -9903,83 +8599,11 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"brainberg-fr",
 				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/y1uanlsj": {
-			"decision": "accepted",
-			"eventId": "databricks-i-shane-beyond-the-prompt-control-context-paris-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:cal-5a2J8U3e8jKPu3W"
-			],
-			"missingDays": 0
-		},
-		"t:databricks shane beyond prompt control context|2026-11-26": {
-			"decision": "accepted",
-			"eventId": "databricks-i-shane-beyond-the-prompt-control-context-paris-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:cal-5a2J8U3e8jKPu3W"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/iq-bdem": {
-			"decision": "accepted",
-			"eventId": "demo-night-agentiq-iq-project-1re-promotion-paris-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:iq-project-ai"
-			],
-			"missingDays": 0
-		},
-		"t:demo night agentiq iq project 1re promotion|2026-11-26": {
-			"decision": "accepted",
-			"eventId": "demo-night-agentiq-iq-project-1re-promotion-paris-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:iq-project-ai"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/augmented-aflo": {
-			"decision": "accepted",
-			"eventId": "workshop-ai-native-sdlc-le-playbook-anthropic-from-the-trenc-paris-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:augmented-thiga"
-			],
-			"missingDays": 0
-		},
-		"t:workshop ai native sdlc playbook anthropic from trenches|2026-11-26": {
-			"decision": "accepted",
-			"eventId": "workshop-ai-native-sdlc-le-playbook-anthropic-from-the-trenc-paris-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:augmented-thiga"
 			],
 			"missingDays": 0
 		},
@@ -10083,7 +8707,7 @@
 			"decision": "accepted",
 			"eventId": "ai-product-sprint-toulouse-du-pitch-au-lancement-toulouse-2026",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:softr-events"
@@ -10105,7 +8729,7 @@
 			"decision": "accepted",
 			"eventId": "is-your-product-agent-ready-second-opinion-x-agent-connect-paris-2026",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:alan.eu",
@@ -10131,7 +8755,7 @@
 			"decision": "accepted",
 			"eventId": "rex-voice-ai-architecture-temps-reel-et-passage-a-l-echelle--paris-2026",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:datacraft",
@@ -10154,7 +8778,7 @@
 			"decision": "accepted",
 			"eventId": "data-party-festival-bordeaux-2026",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"openagenda"
@@ -10176,7 +8800,7 @@
 			"decision": "accepted",
 			"eventId": "quelle-place-pour-l-ia-dans-la-litterature-et-nos-vies-paris-2026",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"briefia-meetups"
@@ -10210,7 +8834,7 @@
 			"decision": "accepted",
 			"eventId": "les-cafes-ia-a-l-universite-de-rennes-rennes-2027-2027-03-24",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-24",
 			"sources": [
 				"openagenda"
@@ -10225,30 +8849,6 @@
 			"end": "2027-03-24",
 			"sources": [
 				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/m6exfysj": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:cal-zEeI5VCF8jeLwjB"
-			],
-			"missingDays": 0
-		},
-		"t:rh freelance ere ia gagner temps sans perdre sa valeur|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-26",
-			"sources": [
-				"luma-cal:bond-paris",
-				"luma-cal:cal-zEeI5VCF8jeLwjB"
 			],
 			"missingDays": 0
 		},
@@ -10279,7 +8879,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-24",
 			"sources": [
 				"eventbrite-online",
@@ -10291,7 +8891,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-28",
 			"sources": [
 				"eventbrite-online",
@@ -10303,55 +8903,11 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-13",
 			"sources": [
 				"eventbrite-online",
 				"briefia-meetups"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/afterwork/events/317567602": {
-			"decision": "accepted",
-			"eventId": "apero-partage-autour-de-l-ia-marseille-2026",
-			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:afterwork"
-			],
-			"missingDays": 0
-		},
-		"t:apero partage autour ia|2026-11-26": {
-			"decision": "accepted",
-			"eventId": "apero-partage-autour-de-l-ia-marseille-2026",
-			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"meetup:afterwork"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/1988980049871": {
-			"decision": "accepted",
-			"eventId": "grafton-ia-atelier-ia-pratique-paris-2026-2026-11-26",
-			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"brainberg-fr"
-			],
-			"missingDays": 0
-		},
-		"t:grafton ia atelier ia pratique|2026-11-26": {
-			"decision": "accepted",
-			"eventId": "grafton-ia-atelier-ia-pratique-paris-2026-2026-11-26",
-			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-11-25",
-			"end": "2026-11-26",
-			"sources": [
-				"brainberg-fr"
 			],
 			"missingDays": 0
 		},
@@ -10404,7 +8960,7 @@
 			"decision": "accepted",
 			"eventId": "ai-tinkerers-neo4j-context-connected-paris-2026",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"aitinkerers-paris",
@@ -10427,7 +8983,7 @@
 			"decision": "accepted",
 			"eventId": "mindstone-lyon-december-ai-meetup-lyon-2026",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:mindstone-lyon-ai-meetup",
@@ -10451,7 +9007,7 @@
 			"decision": "accepted",
 			"eventId": "alice-x-ai-circle-neurips-paris-private-dinner-expert-panel--paris-2026",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"luma-cal:bond-paris",
@@ -10475,7 +9031,7 @@
 			"decision": "accepted",
 			"eventId": "paris-ai-hackathon-paris-2026",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-12",
 			"sources": [
 				"luma-paris",
@@ -10500,7 +9056,7 @@
 			"decision": "accepted",
 			"eventId": "une-data-plateforme-cloud-agnostique-c-est-possible-paris-2026",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:data-cloud-paris",
@@ -10524,7 +9080,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:theproductcrew"
@@ -10546,7 +9102,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"brainberg-fr"
@@ -10568,7 +9124,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:code-is-art",
@@ -10592,7 +9148,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-25",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -10647,55 +9203,11 @@
 			],
 			"missingDays": 0
 		},
-		"t:pme comment exploiter richesse vos donnees|2026-11-26": {
-			"decision": "rejected",
-			"reason": "duplicate",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:exposition qu est ce qu ia|2026-11-26": {
-			"decision": "rejected",
-			"reason": "exhibition",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:lab espace jeu video|2026-11-26": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
-		"t:intelligence artificielle droits devant|2026-11-26": {
-			"decision": "rejected",
-			"reason": "exhibition",
-			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-26",
-			"end": "2026-11-26",
-			"sources": [
-				"openagenda"
-			],
-			"missingDays": 0
-		},
 		"u:briefia.fr/meetups/quand-l-ia-touche-terre-specificites-de-l-ia-physique-paris-2027-01-21": {
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-21",
 			"sources": [
 				"eventbrite-online",
@@ -10707,12 +9219,13 @@
 			"decision": "accepted",
 			"eventId": "let-s-talk-tech-building-and-managing-multi-agent-systems-paris-2026",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:paris-dataops",
 				"meetup:ai-agent-builders-paris-by-dataiku",
-				"brainberg-fr"
+				"brainberg-fr",
+				"createwith-paris"
 			],
 			"missingDays": 0
 		},
@@ -10732,7 +9245,7 @@
 			"decision": "accepted",
 			"eventId": "ai-day-2027-paris-2027",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-02",
 			"sources": [
 				"briefia-meetups"
@@ -10765,7 +9278,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-26",
 			"sources": [
 				"openagenda"
@@ -10787,7 +9300,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:theproductcrew"
@@ -10846,7 +9359,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-10",
 			"sources": [
 				"aieventlist-paris",
@@ -10972,7 +9485,7 @@
 			"decision": "accepted",
 			"eventId": "chatgpt-perplexity-claude-quel-outil-ia-choisir-et-quand-online-fr-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:le-wagon-bordeaux-coding-station-bootcamp"
@@ -10994,7 +9507,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:le-wagon-lille-coding-station"
@@ -11005,7 +9518,7 @@
 			"decision": "accepted",
 			"eventId": "les-opportunites-entrepreneuriales-de-demain-grace-a-l-ia-paris-2026-2026-12-10",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:agile-testing-paris"
@@ -11027,7 +9540,7 @@
 			"decision": "accepted",
 			"eventId": "cafe-ia-l-ia-et-la-consommation-energetique-bordeaux-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-12",
 			"sources": [
 				"brainberg-fr"
@@ -11049,7 +9562,7 @@
 			"decision": "accepted",
 			"eventId": "neurips-2026-workshop-foundations-of-llm-post-training-in-ch-paris-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-13",
 			"sources": [
 				"agentconfs"
@@ -11071,7 +9584,7 @@
 			"decision": "accepted",
 			"eventId": "l-ia-code-vite-mais-code-t-elle-pour-tout-le-monde-nancy-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:afup-lorraine-php",
@@ -11100,7 +9613,7 @@
 			"sources": [
 				"meetup:agile-testing-paris"
 			],
-			"missingDays": 5
+			"missingDays": 6
 		},
 		"t:opportunites entrepreneuriales demain grace ia|2026-12-17": {
 			"decision": "accepted",
@@ -11117,7 +9630,7 @@
 			"decision": "accepted",
 			"eventId": "la-transformation-numerique-et-l-ia-pour-les-entreprises-online-fr-2027",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-17",
 			"sources": [
 				"briefia-meetups"
@@ -11172,7 +9685,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"brainberg-fr"
@@ -11194,7 +9707,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-19",
 			"sources": [
 				"luma-cal:n8n-events"
@@ -11216,7 +9729,7 @@
 			"decision": "accepted",
 			"eventId": "les-opportunites-entrepreneuriales-de-demain-grace-a-l-ia-paris-2026-2026-12-17",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:agile-testing-paris"
@@ -11227,7 +9740,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -11327,7 +9840,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-28",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-04-02",
 			"sources": [
 				"agentconfs"
@@ -11485,7 +9998,7 @@
 			"decision": "accepted",
 			"eventId": "dev-with-ai-meetup-26-wescale-paris-paris-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-paris",
@@ -11508,7 +10021,7 @@
 			"decision": "accepted",
 			"eventId": "gagnez-3h-sur-vos-reportings-automatisez-avec-make-sql-lyon-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"brainberg-fr",
@@ -11531,7 +10044,7 @@
 			"decision": "accepted",
 			"eventId": "mistral-mixer-neurips-paris-2026-paris-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-paris",
@@ -11556,7 +10069,7 @@
 			"decision": "accepted",
 			"eventId": "atelier-introduction-au-harness-engineering-avec-aws-strands-lille-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:lille-aws-amazon-web-services-user-group",
@@ -11580,7 +10093,7 @@
 			"decision": "accepted",
 			"eventId": "exposer-son-application-aux-agents-ia-avec-mcp-panorama-des--paris-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"luma-paris",
@@ -11604,7 +10117,7 @@
 			"decision": "accepted",
 			"eventId": "ai-and-audit-prospects-risks-and-what-comes-next-paris-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -11650,7 +10163,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:alpescraft-grenoble-meetup",
@@ -11697,7 +10210,7 @@
 			"decision": "accepted",
 			"eventId": "ai-in-production-2026-in-review-2027-ahead-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"luma-cal:claudecommunity",
@@ -11721,7 +10234,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-19",
 			"sources": [
 				"luma-cal:n8n-events"
@@ -11782,12 +10295,13 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"brainberg-fr",
 				"briefia-meetups",
-				"meetup:nomad-founders-investorsamsterdam"
+				"meetup:nomad-founders-investorsamsterdam",
+				"createwith-paris"
 			],
 			"missingDays": 0
 		},
@@ -12148,7 +10662,7 @@
 			"decision": "accepted",
 			"eventId": "frontier-ai-live-what-changed-this-month-and-what-holds-up-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-05",
 			"sources": [
 				"meetup:aumos-paris-ai-builders-open-source"
@@ -12170,7 +10684,7 @@
 			"decision": "accepted",
 			"eventId": "ai-tinkerers-paris-builders-day-neo4j-mini-hackathon-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:bond-paris",
@@ -12194,7 +10708,7 @@
 			"decision": "accepted",
 			"eventId": "data-ai-world-tour-databricks-nanterre-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:cal-VZFH4S41YBw5OUR"
@@ -12216,7 +10730,7 @@
 			"decision": "accepted",
 			"eventId": "neurips-ai-research-dinner-hosted-by-balderton-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-cal:bond-paris",
@@ -12240,7 +10754,7 @@
 			"decision": "accepted",
 			"eventId": "mistral-women-in-applied-ai-lunch-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:mistral.ai",
@@ -12263,7 +10777,7 @@
 			"decision": "accepted",
 			"eventId": "neo4j-live-undo-for-ai-agents-what-happens-when-the-approval-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:neo4j"
@@ -12285,7 +10799,7 @@
 			"decision": "accepted",
 			"eventId": "make-an-agent-safer-to-operate-permissions-tests-and-traces-online-fr-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-13",
 			"sources": [
 				"meetup:aumos-paris-ai-builders-open-source"
@@ -12307,7 +10821,7 @@
 			"decision": "accepted",
 			"eventId": "comment-integrer-mon-1er-agent-ia-ateliers-a-caen-15-et-16-d-caen-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"briefia-meetups"
@@ -12340,7 +10854,7 @@
 			"decision": "accepted",
 			"eventId": "ia-allons-nous-devenir-des-esclaves-heureux-paris-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"briefia-meetups"
@@ -12374,7 +10888,7 @@
 			"decision": "accepted",
 			"eventId": "open-source-ai-contribution-clinic-reproduce-review-and-impr-online-fr-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-20",
 			"sources": [
 				"meetup:aumos-paris-ai-builders-open-source"
@@ -12396,7 +10910,7 @@
 			"decision": "accepted",
 			"eventId": "ai-tinkerers-paris-demo-night-jan-18-2027-paris-2027",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
@@ -12477,7 +10991,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam"
@@ -12499,7 +11013,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam"
@@ -12609,7 +11123,7 @@
 			"decision": "accepted",
 			"eventId": "demo-night-generathon-4-powered-by-arcads-ai-make-the-gift-v-paris-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-06",
 			"sources": [
 				"luma-paris",
@@ -12657,7 +11171,7 @@
 			"decision": "accepted",
 			"eventId": "diner-machine-11-special-fetes-ai-safety-paris-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"luma-cal:nouvellemachine"
@@ -12679,7 +11193,7 @@
 			"decision": "accepted",
 			"eventId": "dec-10-ai-ml-and-computer-vision-meetup-online-fr-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -12701,7 +11215,7 @@
 			"decision": "accepted",
 			"eventId": "vibin-out-mornin-ai-collective-stamford-w-the-ai-collective-paris-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -12723,7 +11237,7 @@
 			"decision": "accepted",
 			"eventId": "sols-et-sons-science-des-donnees-pour-l-agriculture-et-l-aco-strasbourg-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:data-science-strasbourg",
@@ -12746,7 +11260,7 @@
 			"decision": "accepted",
 			"eventId": "building-with-ai-december-16-w-the-ai-collective-paris-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -12768,7 +11282,7 @@
 			"decision": "accepted",
 			"eventId": "diner-machine-13-bye-bye-2026-ai-safety-paris-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-21",
 			"sources": [
 				"luma-cal:nouvellemachine"
@@ -12790,7 +11304,7 @@
 			"decision": "accepted",
 			"eventId": "jan-14-mcp-agents-and-skills-meetup-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -12812,7 +11326,7 @@
 			"decision": "accepted",
 			"eventId": "les-diners-claudette-1-les-bases-de-l-ia-sans-les-geeks-paris-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"brainberg-fr",
@@ -12835,7 +11349,7 @@
 			"decision": "accepted",
 			"eventId": "vibin-out-mornin-ai-collective-stamford-w-the-ai-collective-paris-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -12857,7 +11371,7 @@
 			"decision": "accepted",
 			"eventId": "applied-ai-hackathon-paris-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-16",
 			"sources": [
 				"luma-cal:mistral.ai"
@@ -12879,7 +11393,7 @@
 			"decision": "accepted",
 			"eventId": "jan-21-ai-ml-and-computer-vision-meetup-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-21",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -12901,7 +11415,7 @@
 			"decision": "accepted",
 			"eventId": "jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-bui-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-27",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
@@ -12960,10 +11474,11 @@
 			"decision": "accepted",
 			"eventId": "free-remote-ai-growth-circle-2027-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-02",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-29",
 			"sources": [
-				"briefia-meetups"
+				"briefia-meetups",
+				"meetup:ai-growth-circle"
 			],
 			"missingDays": 0
 		},
@@ -12982,7 +11497,7 @@
 			"decision": "accepted",
 			"eventId": "feb-9-mcp-agents-and-skills-meetup-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-09",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -13004,7 +11519,7 @@
 			"decision": "accepted",
 			"eventId": "feb-10-physical-ai-meetup-robot-brains-and-models-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-10",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
@@ -13052,7 +11567,7 @@
 			"decision": "accepted",
 			"eventId": "feb-24-physical-ai-meetup-robotic-data-collection-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-24",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -13074,7 +11589,7 @@
 			"decision": "accepted",
 			"eventId": "feb-25-mcp-agents-and-skills-meetup-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-02-25",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -13096,7 +11611,7 @@
 			"decision": "accepted",
 			"eventId": "march-10-physical-ai-meetup-robotic-data-quality-and-evaluat-online-fr-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-03-10",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
@@ -13118,7 +11633,7 @@
 			"decision": "accepted",
 			"eventId": "formation-aux-associations-decouvrir-et-integrer-l-intellige-toulouse-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-04-01",
 			"sources": [
 				"openagenda"
@@ -13184,7 +11699,7 @@
 			"decision": "rejected",
 			"reason": "sales",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-04",
 			"sources": [
 				"luma-cal:bond-paris",
@@ -13230,7 +11745,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -13252,7 +11767,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:nocode-france",
@@ -13276,7 +11791,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:groupe-dutilisateurs-python-grenoble",
@@ -13300,7 +11815,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -13322,7 +11837,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-18",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -13344,7 +11859,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-23",
 			"sources": [
 				"openagenda"
@@ -13366,7 +11881,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-30",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -13388,7 +11903,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-06",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -13432,7 +11947,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-15",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -13454,7 +11969,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-04-01",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
@@ -13476,8 +11991,8 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-03",
-			"end": "2026-12-10",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-11",
 			"sources": [
 				"meetup:l-apero-de-l-ia",
 				"meetup:nantes-java-user-group",
@@ -13502,7 +12017,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:digital-nomads-remote-workers-montpellier"
@@ -13732,11 +12247,12 @@
 			"decision": "accepted",
 			"eventId": "42ai-fireside-chat-2-inside-the-launchpad-yc-speedrun-paris-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-cal:bond-paris",
-				"luma-cal:cal-qudVygmQRdEbrKC"
+				"luma-cal:cal-qudVygmQRdEbrKC",
+				"luma-paris"
 			],
 			"missingDays": 0
 		},
@@ -13778,7 +12294,7 @@
 			"decision": "accepted",
 			"eventId": "formation-gratuite-a-l-escape-game-face-a-l-ia-toulouse-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"eventbrite-toulouse",
@@ -13802,7 +12318,7 @@
 			"decision": "accepted",
 			"eventId": "ia-en-societes-qu-avons-nous-besoin-d-apprendre-ensemble-paris-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-08",
 			"sources": [
 				"brainberg-fr"
@@ -13824,7 +12340,7 @@
 			"decision": "accepted",
 			"eventId": "grenoble-intelligence-artificielle-actu-et-trend-2027-grenoble-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:grenoble-open-artificial-intelligence-meetup-group",
@@ -13848,7 +12364,7 @@
 			"decision": "accepted",
 			"eventId": "complex-intelligence-happy-hour-neurips-paris-paris-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-cal:bond-paris",
@@ -13872,7 +12388,7 @@
 			"decision": "accepted",
 			"eventId": "meetup-postgresql-paris-paris-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:postgresql-user-group-paris",
@@ -13896,7 +12412,7 @@
 			"decision": "accepted",
 			"eventId": "61-paris-women-in-machine-learning-data-science-helsing-paris-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-14",
 			"sources": [
 				"luma-cal:bond-paris",
@@ -13964,7 +12480,7 @@
 			"decision": "accepted",
 			"eventId": "souverain-ou-dependant-l-europe-a-l-heure-de-l-ia-paris-2027",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-14",
 			"sources": [
 				"brainberg-fr"
@@ -13986,7 +12502,7 @@
 			"decision": "accepted",
 			"eventId": "who-gets-included-a-community-conversation-on-ai-and-disabil-paris-2027",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-17",
 			"sources": [
 				"luma-cal:genai-collective"
@@ -14030,7 +12546,7 @@
 			"decision": "accepted",
 			"eventId": "ai-tech-networking-event-in-paris-by-ascent-valley-paris-2027",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"brainberg-fr"
@@ -14228,11 +12744,12 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-07",
 			"sources": [
 				"luma-cal:bond-paris",
-				"luma-cal:cal-2RFnNXsSmBv6jxb"
+				"luma-cal:cal-2RFnNXsSmBv6jxb",
+				"luma-paris"
 			],
 			"missingDays": 0
 		},
@@ -14296,7 +12813,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:aws-sbg-at-polytechnic-institute-of-paris",
@@ -14320,7 +12837,7 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:theproductcrew"
@@ -14408,7 +12925,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-20",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -14430,7 +12947,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-27",
 			"sources": [
 				"meetup:ai-growth-circle"
@@ -14452,7 +12969,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-04",
 			"end": "2027-01-28",
 			"sources": [
 				"eventbrite-paris",
@@ -14469,6 +12986,267 @@
 			"sources": [
 				"eventbrite-paris",
 				"brainberg-fr"
+			],
+			"missingDays": 0
+		},
+		"u:createwith.com/event/paris-let-s-talk-tech-building-and-managing-multi-agent-systems-dec-2026": {
+			"decision": "accepted",
+			"eventId": "let-s-talk-tech-building-and-managing-multi-agent-systems-paris-2026",
+			"firstSeen": "2026-11-26",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-15",
+			"sources": [
+				"meetup:paris-dataops",
+				"meetup:ai-agent-builders-paris-by-dataiku",
+				"brainberg-fr",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"u:createwith.com/event/paris-le-rendez-vous-des-ai-builders-14-hosted-by-ever-t-groupe-wo-dec-2026": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-14",
+			"sources": [
+				"meetup:ai-first",
+				"brainberg-fr",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"u:createwith.com/event/paris-ai-tech-startup-night-paris-dec-2026": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-17",
+			"sources": [
+				"brainberg-fr",
+				"briefia-meetups",
+				"meetup:nomad-founders-investorsamsterdam",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"t:pme comment exploiter richesse vos donnees|2026-12-04": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
+			"sources": [
+				"openagenda"
+			],
+			"missingDays": 0
+		},
+		"t:exposition qu est ce qu ia|2026-12-04": {
+			"decision": "rejected",
+			"reason": "exhibition",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
+			"sources": [
+				"openagenda"
+			],
+			"missingDays": 0
+		},
+		"t:lab espace jeu video|2026-12-04": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
+			"sources": [
+				"openagenda"
+			],
+			"missingDays": 0
+		},
+		"t:intelligence artificielle droits devant|2026-12-04": {
+			"decision": "rejected",
+			"reason": "exhibition",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-04",
+			"sources": [
+				"openagenda"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/transmission-apprentissage-machine-et-humain-dans-un-monde-d-ia-paris-2027-03-02": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2027-03-02",
+			"sources": [
+				"eventbrite-online",
+				"brainberg-fr",
+				"eventbrite-paris",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:createwith.com/event/paris-dinner-with-ville-satop-collective-intelligence-and-ai-jan-2027": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-04",
+			"end": "2027-01-12",
+			"sources": [
+				"eventbrite-online",
+				"briefia-meetups",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/paris-ai-tech-talk/events/317683726": {
+			"decision": "accepted",
+			"eventId": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"meetup:paris-ai-tech-talk",
+				"meetup:paris-ai",
+				"meetup:artificial-intelligence-meetup-paris"
+			],
+			"missingDays": 0
+		},
+		"t:ai webinar diagrid aws durable execution agents|2026-12-09": {
+			"decision": "accepted",
+			"eventId": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"meetup:paris-ai-tech-talk",
+				"meetup:paris-ai",
+				"meetup:artificial-intelligence-meetup-paris"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/paris-ai/events/317683691": {
+			"decision": "accepted",
+			"eventId": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"meetup:paris-ai-tech-talk",
+				"meetup:paris-ai",
+				"meetup:artificial-intelligence-meetup-paris"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/qpfv3vwq": {
+			"decision": "accepted",
+			"eventId": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026-2026-12-09",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"luma-cal:cal-5QALGbpeLcvA6dg"
+			],
+			"missingDays": 0
+		},
+		"t:claude dirigeants venez vous former gratuitement|2026-12-09": {
+			"decision": "accepted",
+			"eventId": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026-2026-12-09",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"luma-cal:cal-5QALGbpeLcvA6dg"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/generative-ai-paris/events/317686390": {
+			"decision": "accepted",
+			"eventId": "generative-ai-paris-9-decembre-2026-le-wagon-paris-2026",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"meetup:generative-ai-paris"
+			],
+			"missingDays": 0
+		},
+		"t:generative ai decembre wagon|2026-12-09": {
+			"decision": "accepted",
+			"eventId": "generative-ai-paris-9-decembre-2026-le-wagon-paris-2026",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2026-12-09",
+			"sources": [
+				"meetup:generative-ai-paris"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/aic-in-1-20": {
+			"decision": "accepted",
+			"eventId": "ai-and-education-w-the-ai-collective-paris-2027",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2027-01-21",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"t:ai education ai collective|2027-01-21": {
+			"decision": "accepted",
+			"eventId": "ai-and-education-w-the-ai-collective-paris-2027",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2027-01-21",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/Barcelona_Community_27": {
+			"decision": "accepted",
+			"eventId": "ai-barcelona-community-virtual-gathering-2027-w-the-ai-colle-online-fr-2027",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2027-01-27",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"t:ai barcelona community virtual gathering ai collective|2027-01-27": {
+			"decision": "accepted",
+			"eventId": "ai-barcelona-community-virtual-gathering-2027-w-the-ai-colle-online-fr-2027",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2027-01-27",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"u:dev.events/conferences/pg-day-paris-2027-jezlpbaa": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2027-03-18",
+			"sources": [
+				"devevents"
+			],
+			"missingDays": 0
+		},
+		"t:pgday|2027-03-18": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-04",
+			"end": "2027-03-18",
+			"sources": [
+				"devevents"
 			],
 			"missingDays": 0
 		}

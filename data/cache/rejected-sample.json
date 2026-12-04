@@ -10,21 +10,12 @@
 			]
 		},
 		{
-			"kept": "Apéro de l'IA",
-			"merged": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
+			"kept": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
+			"merged": "Apéro de l'IA",
 			"date": "2026-12-10",
 			"sources": [
-				"meetup:l-apero-de-l-ia",
-				"meetup:nantes-java-user-group"
-			]
-		},
-		{
-			"kept": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
-			"merged": "The AI Collective Podcast with AJ & Catherine: Friday, Dec 4",
-			"date": "2026-12-03",
-			"sources": [
-				"luma-cal:genai-collective",
-				"luma-cal:genai-collective"
+				"meetup:nantes-java-user-group",
+				"meetup:l-apero-de-l-ia"
 			]
 		},
 		{
@@ -46,11 +37,11 @@
 			]
 		},
 		{
-			"kept": "Apéro de l'IA",
-			"merged": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
+			"kept": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
+			"merged": "Apéro de l'IA",
 			"date": "2026-12-10",
 			"sources": [
-				"meetup:l-apero-de-l-ia",
+				"meetup:nantes-java-user-group",
 				"brainberg-fr"
 			]
 		},
@@ -64,15 +55,6 @@
 			]
 		},
 		{
-			"kept": "Cloud Native AI Summit Europe",
-			"merged": "Cloud Native AI Summit Europe 2026",
-			"date": "2026-12-01",
-			"sources": [
-				"agentconfs",
-				"aieventlist-paris"
-			]
-		},
-		{
 			"kept": "Adopt AI Grand Palais",
 			"merged": "Adopt AI 2026 — Grand Palais Paris",
 			"date": "2026-12-03",
@@ -88,24 +70,6 @@
 			"sources": [
 				"agentconfs",
 				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "Cloud Native AI Summit Europe",
-			"merged": "Cloud Native AI Summit Europe 2026",
-			"date": "2026-12-01",
-			"sources": [
-				"agentconfs",
-				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "Future Intelligence - L'IA au service de l'environnement",
-			"merged": "Future Intelligence",
-			"date": "2026-12-10",
-			"sources": [
-				"eventbrite-toulouse",
-				"brainberg-fr"
 			]
 		},
 		{
@@ -172,11 +136,20 @@
 			]
 		},
 		{
-			"kept": "Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en production",
-			"merged": "AI Agents Meetup #2: What Works (and What Breaks) in Production",
-			"date": "2027-01-14",
+			"kept": "Le rendez-vous des AI Builders #14 - Hosted by « ever-T | Groupe Wold »",
+			"merged": "Le rendez-vous des AI Builders #14 — hosted by ever-T | Groupe Wold",
+			"date": "2026-12-14",
 			"sources": [
-				"luma-cal:datacraft",
+				"meetup:ai-first",
+				"createwith-paris"
+			]
+		},
+		{
+			"kept": "AI Tech & Startup Night - Paris",
+			"merged": "AI Tech & Startup Night | Paris",
+			"date": "2026-12-17",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
 				"createwith-paris"
 			]
 		}

@@ -21,90 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "hi-ckathon-2026-the-hi-paris-ai-data-science-challenge-palaiseau-2026",
-    "title": "Hi!ckathon 2026 | The Hi! PARIS AI & Data Science Challenge",
-    "date": "2026-11-27",
-    "endDate": "2026-11-30",
-    "city": "Palaiseau",
-    "venue": "Institut Polytechnique de Paris (IP Paris), Route de Saclay, Palaiseau, 91120, France",
-    "format": "Workshop",
-    "topics": [
-      "AI",
-      "Data science",
-      "Hackathon"
-    ],
-    "organiser": "hi-paris.fr",
-    "cost": "Not listed",
-    "url": "https://hi-paris.fr/event/hickathon-2026-the-hi-paris-ai-data-science-challenge/",
-    "source": "Hi! PARIS",
-    "blurb": "Hi!ckathon 2026, an AI and data science challenge by Hi! PARIS for students, with teams working on a real-world problem at Institut Polytechnique de Paris.",
-    "blurb_en": "Hi!ckathon 2026, an AI and data science challenge by Hi! PARIS for students, with teams working on a real-world problem at Institut Polytechnique de Paris.",
-    "blurb_fr": "Hi!ckathon 2026, défi d'IA et de data science organisé par Hi! PARIS pour des étudiants, où des équipes travaillent sur un cas réel à l'Institut Polytechnique de Paris.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "ai-seminar-cycle-when-generators-condition-on-themselves-exp-paris-2026",
-    "title": "AI Seminar Cycle: When Generators Condition on Themselves - Exposure Bias in Visual Autoregressive Models",
-    "date": "2026-11-30",
-    "time": "11:00–12:00",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "Generative models",
-      "Computer vision"
-    ],
-    "organiser": "hi-paris.fr",
-    "cost": "Not listed",
-    "url": "https://hi-paris.fr/event/ai-seminar-cycle-when-generators-condition-on-themselves-exposure-bias-in-visual-autoregressive-models/",
-    "source": "Hi! PARIS",
-    "blurb": "Hi! PARIS AI seminar where Angela Yao presents research on exposure bias in visual autoregressive models for image and video generation.",
-    "blurb_en": "Hi! PARIS AI seminar where Angela Yao presents research on exposure bias in visual autoregressive models for image and video generation.",
-    "blurb_fr": "Séminaire IA de Hi! PARIS où Angela Yao présente ses travaux sur le biais d'exposition des modèles autorégressifs visuels pour la génération d'images et de vidéos.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "ce-que-l-ia-pense-de-nous-repenser-le-commerce-a-travers-la--paris-2026",
-    "title": "Ce que l'IA pense de nous: repenser le commerce à travers la psychologie humaine - Tech for Retail Attitude x CNRS x L'Oréal",
-    "date": "2026-11-30",
-    "time": "12:00–13:00",
-    "city": "Paris",
-    "venue": "1 Pl. de la Prte de Versailles, Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Retail",
-      "Consumer psychology"
-    ],
-    "organiser": "Attitude",
-    "cost": "Not listed",
-    "url": "https://luma.com/0q42mxlz",
-    "source": "Luma",
-    "blurb": "An event in Paris on how AI shapes our view of ourselves and what that means for retail, organised by Attitude with CNRS and L'Oréal.",
-    "blurb_en": "An event in Paris on how AI shapes our view of ourselves and what that means for retail, organised by Attitude with CNRS and L'Oréal.",
-    "blurb_fr": "Rencontre à Paris sur la façon dont l'IA nous renvoie une image de nous-mêmes et sur ses conséquences pour le commerce, organisée par Attitude avec le CNRS et L'Oréal.",
-    "firstSeen": "2026-11-29"
-  },
-  {
-    "id": "diner-machine-10-invite-special-ai-safety-paris-2026",
-    "title": "Dîner Machine, #10: Invité spécial (AI Safety)",
-    "date": "2026-11-30",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "77 Rue Saint-Martin, Paris",
-    "format": "Networking",
-    "topics": [
-      "AI safety"
-    ],
-    "organiser": "Nouvelle Machine",
-    "cost": "Not listed",
-    "url": "https://luma.com/k7ed7f1j",
-    "source": "Luma",
-    "blurb": "Tenth Dîner Machine by Nouvelle Machine in Paris, with a special guest on AI safety.",
-    "blurb_en": "Tenth Dîner Machine by Nouvelle Machine in Paris, with a special guest on AI safety.",
-    "blurb_fr": "Dixième Dîner Machine de Nouvelle Machine à Paris, avec un invité spécial sur la sécurité de l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
     "id": "innovation-mission-to-france-artificial-intelligence-ai-paris-2026",
     "title": "Innovation Mission to France: Artificial Intelligence (AI)",
     "date": "2026-11-30",
@@ -123,47 +39,6 @@
     "blurb": "Dutch innovation mission to Paris on artificial intelligence, organised by Netherlands Enterprise Agency and partners.",
     "blurb_en": "Dutch innovation mission to Paris on artificial intelligence, organised by Netherlands Enterprise Agency and partners.",
     "blurb_fr": "Mission d'innovation néerlandaise à Paris consacrée à l'intelligence artificielle, organisée par l'agence néerlandaise Netherlands Enterprise Agency et ses partenaires.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "le-rendez-vous-des-ai-builders-13-hosted-by-lenstra-paris-2026",
-    "title": "Le rendez-vous des AI Builders #13 - Hosted by « Lenstra »",
-    "date": "2026-11-30",
-    "time": "19:00–21:30",
-    "city": "Paris",
-    "venue": "Lenstra, 34 Av. des Champs-Élysées, 75008 Paris, France",
-    "format": "Meetup",
-    "topics": [
-      "Agentic AI",
-      "Generative AI"
-    ],
-    "organiser": "AI FIRST",
-    "cost": "Free",
-    "url": "https://www.meetup.com/ai-first/events/317091185/",
-    "source": "Meetup",
-    "blurb": "13th AI Builders meetup hosted by the consultancy Lenstra, an Anthropic partner, on its agentic AI work.",
-    "blurb_en": "13th AI Builders meetup hosted by the consultancy Lenstra, an Anthropic partner, on its agentic AI work.",
-    "blurb_fr": "13e rendez-vous des AI Builders, accueilli chez le cabinet de conseil Lenstra, partenaire d'Anthropic, autour de l'IA agentique.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "the-ai-collective-podcast-with-aj-catherine-monday-nov-30-paris-2026",
-    "title": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 30",
-    "date": "2026-11-30",
-    "time": "18:00–19:30",
-    "city": "Paris",
-    "format": "Webinar",
-    "topics": [
-      "AI community",
-      "Podcast"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/genai-2c9z",
-    "source": "Luma",
-    "blurb": "Podcast session hosted by The AI Collective with AJ and Catherine, on Monday 30 November.",
-    "blurb_en": "Podcast session hosted by The AI Collective with AJ and Catherine, on Monday 30 November.",
-    "blurb_fr": "Session de podcast de The AI Collective animée par AJ et Catherine, le lundi 30 novembre.",
     "firstSeen": "2026-11-21"
   },
   {
@@ -2294,6 +2169,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
+    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
+    "date": "2026-12-09",
+    "time": "19:00–20:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Agentic AI",
+      "LLM",
+      "Durable execution"
+    ],
+    "organiser": "Paris AI Developers Group",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/paris-ai-tech-talk/events/317683726/",
+    "source": "Meetup",
+    "blurb": "Online deep-dive tech talks on AI, LLMs and agentic AI, with hands-on code labs, run by the Paris AI Developers Group with Diagrid and AWS.",
+    "blurb_en": "Online deep-dive tech talks on AI, LLMs and agentic AI, with hands-on code labs, run by the Paris AI Developers Group with Diagrid and AWS.",
+    "blurb_fr": "Présentations techniques en ligne sur l'IA, les LLM et les agents, avec ateliers de code pratiques, organisées par le Paris AI Developers Group avec Diagrid et AWS.",
+    "firstSeen": "2026-12-04"
+  },
+  {
     "id": "applied-ai-ethics-monthlymixer-where-innovation-meets-respon-online-fr-2026",
     "title": "Applied AI Ethics MonthlyMixer - Where Innovation Meets Responsibility",
     "date": "2026-12-09",
@@ -2332,6 +2228,48 @@
     "blurb_en": "Online session organised by Rémy Franzoni on using artificial intelligence to improve customs compliance.",
     "blurb_fr": "Séance en ligne organisée par Rémy Franzoni sur l'usage de l'intelligence artificielle pour améliorer la conformité douanière.",
     "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026-2026-12-09",
+    "title": "Claude pour dirigeants : venez vous former gratuitement",
+    "date": "2026-12-09",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "12 Rue Chabanais, Paris",
+    "format": "Workshop",
+    "topics": [
+      "Claude",
+      "Generative AI",
+      "Executive training"
+    ],
+    "organiser": "Personal",
+    "cost": "Free",
+    "url": "https://luma.com/qpfv3vwq",
+    "source": "Luma",
+    "blurb": "Free training session on using Claude, aimed at company managers, in Paris.",
+    "blurb_en": "Free training session on using Claude, aimed at company managers, in Paris.",
+    "blurb_fr": "Session de formation gratuite à l'utilisation de Claude, destinée aux dirigeants, à Paris.",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "generative-ai-paris-9-decembre-2026-le-wagon-paris-2026",
+    "title": "Generative AI Paris - 9 décembre 2026 @Le Wagon",
+    "date": "2026-12-09",
+    "time": "18:30–22:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Generative AI"
+    ],
+    "organiser": "Generative AI Paris",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/generative-ai-paris/events/317686390/",
+    "source": "Meetup",
+    "blurb": "Monthly Generative AI Paris evening at Le Wagon in Paris, with talks on AI agents and a short news segment on generative AI.",
+    "blurb_en": "Monthly Generative AI Paris evening at Le Wagon in Paris, with talks on AI agents and a short news segment on generative AI.",
+    "blurb_fr": "Soirée mensuelle de Generative AI Paris au Wagon, à Paris, avec des interventions sur les agents IA et un point d'actualité sur l'IA générative.",
+    "firstSeen": "2026-12-04"
   },
   {
     "id": "grenoble-intelligence-artificielle-actu-et-trend-2027-grenoble-2026",
@@ -4108,6 +4046,26 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "ai-and-education-w-the-ai-collective-paris-2027",
+    "title": "AI and Education (w/ The AI Collective)",
+    "date": "2027-01-21",
+    "time": "00:00–02:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Education"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-in-1-20",
+    "source": "Luma",
+    "blurb": "Community event by The AI Collective in Paris on artificial intelligence and education.",
+    "blurb_en": "Community event by The AI Collective in Paris on artificial intelligence and education.",
+    "blurb_fr": "Rencontre communautaire organisée par The AI Collective à Paris, consacrée à l'intelligence artificielle dans l'éducation.",
+    "firstSeen": "2026-12-04"
+  },
+  {
     "id": "jan-21-ai-ml-and-computer-vision-meetup-online-fr-2027",
     "title": "Jan 21 - AI, ML and Computer Vision Meetup",
     "date": "2027-01-21",
@@ -4166,6 +4124,26 @@
     "blurb_en": "Evening at Leonard:Paris on the specifics of physical AI, part of a series with the Réseau Université de la Pluralité.",
     "blurb_fr": "Rencontre à Leonard:Paris sur les spécificités de l'IA physique, dans un cycle avec le Réseau Université de la Pluralité.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ai-barcelona-community-virtual-gathering-2027-w-the-ai-colle-online-fr-2027",
+    "title": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)",
+    "date": "2027-01-27",
+    "time": "19:00–20:30",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/Barcelona_Community_27",
+    "source": "Luma",
+    "blurb": "Virtual community gathering on AI organised by The AI Collective, listed with a Paris organiser.",
+    "blurb_en": "Virtual community gathering on AI organised by The AI Collective, listed with a Paris organiser.",
+    "blurb_fr": "Rencontre communautaire en ligne sur l'IA, organisée par The AI Collective, avec un organisateur parisien.",
+    "firstSeen": "2026-12-04"
   },
   {
     "id": "jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-bui-online-fr-2027",

@@ -1609,6 +1609,28 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "hi-ckathon-2026-the-hi-paris-ai-data-science-challenge-palaiseau-2026",
+    "title": "Hi!ckathon 2026 | The Hi! PARIS AI & Data Science Challenge",
+    "date": "2026-11-27",
+    "endDate": "2026-11-30",
+    "city": "Palaiseau",
+    "venue": "Institut Polytechnique de Paris (IP Paris), Route de Saclay, Palaiseau, 91120, France",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Data science",
+      "Hackathon"
+    ],
+    "organiser": "hi-paris.fr",
+    "cost": "Not listed",
+    "url": "https://hi-paris.fr/event/hickathon-2026-the-hi-paris-ai-data-science-challenge/",
+    "source": "Hi! PARIS",
+    "blurb": "Hi!ckathon 2026, an AI and data science challenge by Hi! PARIS for students, with teams working on a real-world problem at Institut Polytechnique de Paris.",
+    "blurb_en": "Hi!ckathon 2026, an AI and data science challenge by Hi! PARIS for students, with teams working on a real-world problem at Institut Polytechnique de Paris.",
+    "blurb_fr": "Hi!ckathon 2026, défi d'IA et de data science organisé par Hi! PARIS pour des étudiants, où des équipes travaillent sur un cas réel à l'Institut Polytechnique de Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "journee-portes-ouvertes-au-wagon-bordeaux-bordeaux-2026",
     "title": "Journée Portes Ouvertes au Wagon Bordeaux",
     "date": "2026-11-27",
@@ -1756,5 +1778,108 @@
     "blurb_en": "A Nice community of machine learning researchers and engineers that discusses deep technical topics while walking, from NLP and RL to CUDA and inference optimisation.",
     "blurb_fr": "Communauté niçoise de chercheurs et ingénieurs en apprentissage automatique qui discutent de sujets techniques en marchant sur la Promenade des Anglais, du TAL à l'optimisation de l'inférence.",
     "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "ai-seminar-cycle-when-generators-condition-on-themselves-exp-paris-2026",
+    "title": "AI Seminar Cycle: When Generators Condition on Themselves - Exposure Bias in Visual Autoregressive Models",
+    "date": "2026-11-30",
+    "time": "11:00–12:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Generative models",
+      "Computer vision"
+    ],
+    "organiser": "hi-paris.fr",
+    "cost": "Not listed",
+    "url": "https://hi-paris.fr/event/ai-seminar-cycle-when-generators-condition-on-themselves-exposure-bias-in-visual-autoregressive-models/",
+    "source": "Hi! PARIS",
+    "blurb": "Hi! PARIS AI seminar where Angela Yao presents research on exposure bias in visual autoregressive models for image and video generation.",
+    "blurb_en": "Hi! PARIS AI seminar where Angela Yao presents research on exposure bias in visual autoregressive models for image and video generation.",
+    "blurb_fr": "Séminaire IA de Hi! PARIS où Angela Yao présente ses travaux sur le biais d'exposition des modèles autorégressifs visuels pour la génération d'images et de vidéos.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ce-que-l-ia-pense-de-nous-repenser-le-commerce-a-travers-la--paris-2026",
+    "title": "Ce que l'IA pense de nous: repenser le commerce à travers la psychologie humaine - Tech for Retail Attitude x CNRS x L'Oréal",
+    "date": "2026-11-30",
+    "time": "12:00–13:00",
+    "city": "Paris",
+    "venue": "1 Pl. de la Prte de Versailles, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Retail",
+      "Consumer psychology"
+    ],
+    "organiser": "Attitude",
+    "cost": "Not listed",
+    "url": "https://luma.com/0q42mxlz",
+    "source": "Luma",
+    "blurb": "An event in Paris on how AI shapes our view of ourselves and what that means for retail, organised by Attitude with CNRS and L'Oréal.",
+    "blurb_en": "An event in Paris on how AI shapes our view of ourselves and what that means for retail, organised by Attitude with CNRS and L'Oréal.",
+    "blurb_fr": "Rencontre à Paris sur la façon dont l'IA nous renvoie une image de nous-mêmes et sur ses conséquences pour le commerce, organisée par Attitude avec le CNRS et L'Oréal.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "diner-machine-10-invite-special-ai-safety-paris-2026",
+    "title": "Dîner Machine, #10: Invité spécial (AI Safety)",
+    "date": "2026-11-30",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "77 Rue Saint-Martin, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI safety"
+    ],
+    "organiser": "Nouvelle Machine",
+    "cost": "Not listed",
+    "url": "https://luma.com/k7ed7f1j",
+    "source": "Luma",
+    "blurb": "Tenth Dîner Machine by Nouvelle Machine in Paris, with a special guest on AI safety.",
+    "blurb_en": "Tenth Dîner Machine by Nouvelle Machine in Paris, with a special guest on AI safety.",
+    "blurb_fr": "Dixième Dîner Machine de Nouvelle Machine à Paris, avec un invité spécial sur la sécurité de l'IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "le-rendez-vous-des-ai-builders-13-hosted-by-lenstra-paris-2026",
+    "title": "Le rendez-vous des AI Builders #13 - Hosted by « Lenstra »",
+    "date": "2026-11-30",
+    "time": "19:00–21:30",
+    "city": "Paris",
+    "venue": "Lenstra, 34 Av. des Champs-Élysées, 75008 Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "Generative AI"
+    ],
+    "organiser": "AI FIRST",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-first/events/317091185/",
+    "source": "Meetup",
+    "blurb": "13th AI Builders meetup hosted by the consultancy Lenstra, an Anthropic partner, on its agentic AI work.",
+    "blurb_en": "13th AI Builders meetup hosted by the consultancy Lenstra, an Anthropic partner, on its agentic AI work.",
+    "blurb_fr": "13e rendez-vous des AI Builders, accueilli chez le cabinet de conseil Lenstra, partenaire d'Anthropic, autour de l'IA agentique.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "the-ai-collective-podcast-with-aj-catherine-monday-nov-30-paris-2026",
+    "title": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 30",
+    "date": "2026-11-30",
+    "time": "18:00–19:30",
+    "city": "Paris",
+    "format": "Webinar",
+    "topics": [
+      "AI community",
+      "Podcast"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/genai-2c9z",
+    "source": "Luma",
+    "blurb": "Podcast session hosted by The AI Collective with AJ and Catherine, on Monday 30 November.",
+    "blurb_en": "Podcast session hosted by The AI Collective with AJ and Catherine, on Monday 30 November.",
+    "blurb_fr": "Session de podcast de The AI Collective animée par AJ et Catherine, le lundi 30 novembre.",
+    "firstSeen": "2026-11-21"
   }
 ]
