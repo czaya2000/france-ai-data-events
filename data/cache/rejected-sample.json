@@ -19,6 +19,15 @@
 			]
 		},
 		{
+			"kept": "Labelia - Meetup #4 : Amortizing Label Shift in Tabular Foundation Models",
+			"merged": "Meetup Labelia #4 : Amortizing Label Shift in Tabular Foundation Models",
+			"date": "2026-12-17",
+			"sources": [
+				"meetup:data-science-responsable-et-de-confiance",
+				"luma-cal:datacraft"
+			]
+		},
+		{
 			"kept": "AI Tinkerers Paris: Data Analytics",
 			"merged": "Data Analytics",
 			"date": "2026-12-07",
@@ -49,24 +58,6 @@
 			"kept": "World AI Cannes Festival",
 			"merged": "World AI Cannes Festival 2027",
 			"date": "2027-02-10",
-			"sources": [
-				"agentconfs",
-				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "Adopt AI Grand Palais",
-			"merged": "Adopt AI 2026 — Grand Palais Paris",
-			"date": "2026-12-03",
-			"sources": [
-				"agentconfs",
-				"aieventlist-paris"
-			]
-		},
-		{
-			"kept": "Adopt AI Grand Palais",
-			"merged": "Adopt AI 2026 — Grand Palais Paris",
-			"date": "2026-12-03",
 			"sources": [
 				"agentconfs",
 				"aieventlist-europe"

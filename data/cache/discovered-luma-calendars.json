@@ -311,6 +311,22 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-12-03",
 			"trust": "noisy"
+		},
+		"cal-ZtTTyhOvuJ61sRr": {
+			"name": "Bioptimus",
+			"slug": "bioptimus",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-05",
+			"trust": "noisy"
+		},
+		"cal-TuVMkyvAzpvdxMP": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-05",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -468,6 +484,16 @@
 		"p2gml16j": "cal-TQ1rgePv5R29NyP",
 		"ita1av1o": "cal-TQ1rgePv5R29NyP",
 		"3wftn8z5": "cal-TQ1rgePv5R29NyP",
-		"5ewcumd2": "cal-gwYMy5LI7QXBjQt"
+		"5ewcumd2": "cal-gwYMy5LI7QXBjQt",
+		"4nvgnlkb": "cal-ZtTTyhOvuJ61sRr",
+		"9wlk09b2": "cal-TuVMkyvAzpvdxMP",
+		"aic-du-12-09": "cal-E74MDlDKBaeAwXK",
+		"aic-kul-20270113": "cal-E74MDlDKBaeAwXK",
+		"drzfaoul": "cal-gwYMy5LI7QXBjQt",
+		"clickh-bd6l": "cal-gmMOid1Rsqc3Hih",
+		"clickh-mxtz": "cal-gmMOid1Rsqc3Hih",
+		"clickh-x6bl": "cal-gmMOid1Rsqc3Hih",
+		"clickh-8h9h": "cal-gmMOid1Rsqc3Hih",
+		"clickh-5epe": "cal-gmMOid1Rsqc3Hih"
 	}
 }

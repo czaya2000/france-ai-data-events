@@ -391,6 +391,41 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-03"
+		},
+		"paris-power-bi-meetup-group": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"paris-transhumanisme": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"finistai-club": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"frenchproduit-toulouse": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"data-science-responsable-et-de-confiance": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
 		}
 	}
 }

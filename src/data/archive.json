@@ -1881,5 +1881,523 @@
     "blurb_en": "Podcast session hosted by The AI Collective with AJ and Catherine, on Monday 30 November.",
     "blurb_fr": "Session de podcast de The AI Collective animée par AJ et Catherine, le lundi 30 novembre.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ai-compute-access-fund-information-session-online-fr-2026",
+    "title": "AI Compute Access Fund Information Session",
+    "date": "2026-12-01",
+    "time": "21:00–22:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI compute",
+      "Funding"
+    ],
+    "organiser": "Innovation Canada",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.ca/e/ai-compute-access-fund-information-session-tickets-2005396819872",
+    "source": "Brief IA",
+    "blurb": "An online information session from Innovation Canada on an AI compute access fund.",
+    "blurb_en": "An online information session from Innovation Canada on an AI compute access fund.",
+    "blurb_fr": "Séance d'information en ligne d'Innovation Canada sur un fonds d'accès au calcul pour l'IA.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "ai-tinkerers-paris-pair-ed-builder-summit-physical-ai-roboti-paris-2026",
+    "title": "AI Tinkerers Paris: PAIR(ED) Builder Summit — Physical AI, Robotics, Edge and Drones",
+    "date": "2026-12-01",
+    "time": "09:00–18:00",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "Physical AI",
+      "Robotics",
+      "Edge AI"
+    ],
+    "organiser": "AI Tinkerers - Paris",
+    "cost": "Free",
+    "url": "https://paris.aitinkerers.org/p/pair-ed-builder-summit-summit-physical-ai-robotics-edge-and-drones-paris-dec-1-2026",
+    "source": "agentconfs.com",
+    "blurb": "AI Tinkerers Paris builder summit on physical AI, robotics, edge computing and drones.",
+    "blurb_en": "AI Tinkerers Paris builder summit on physical AI, robotics, edge computing and drones.",
+    "blurb_fr": "Sommet de bâtisseurs d'AI Tinkerers Paris consacré à l'IA physique, à la robotique, à l'edge computing et aux drones.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "au-revoir-spreadsheet-a-60-minute-ai-ops-hack-paris-2026",
+    "title": "Au Revoir, Spreadsheet: a 60-minute AI Ops Hack",
+    "date": "2026-12-01",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI operations",
+      "No-code"
+    ],
+    "organiser": "Softr",
+    "cost": "Not listed",
+    "url": "https://luma.com/softr-mnkh",
+    "source": "Luma",
+    "blurb": "A 60-minute hands-on session by Softr on using AI to move beyond spreadsheet-based operations.",
+    "blurb_en": "A 60-minute hands-on session by Softr on using AI to move beyond spreadsheet-based operations.",
+    "blurb_fr": "Atelier pratique d'une heure proposé par Softr pour remplacer les opérations sur tableur par des outils d'IA.",
+    "firstSeen": "2026-11-22"
+  },
+  {
+    "id": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2026",
+    "title": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
+    "date": "2026-12-01",
+    "time": "17:00–19:00",
+    "city": "Online (FR)",
+    "format": "Workshop",
+    "topics": [
+      "AI training",
+      "Bootcamp"
+    ],
+    "organiser": "Bootcamp 26",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-bootcamp-26-semaines-pour-apprendre-lia-et-entreprendre-2004218305905",
+    "source": "Brief IA",
+    "blurb": "Online presentation of a 26-week bootcamp for learning AI and entrepreneurship.",
+    "blurb_en": "Online presentation of a 26-week bootcamp for learning AI and entrepreneurship.",
+    "blurb_fr": "Présentation en ligne d'un bootcamp de 26 semaines pour apprendre l'IA et se lancer dans l'entrepreneuriat.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "data-ia-a-lyon-projets-blocages-et-retours-terrain-table-ron-lyon-2026",
+    "title": "Data & IA à Lyon : projets, blocages et retours terrain — Table ronde",
+    "date": "2026-12-01",
+    "time": "18:30–20:30",
+    "city": "Lyon",
+    "venue": "TUBÀ, 15 Bd Marius Vivier Merle, 69003 Lyon, France",
+    "format": "Meetup",
+    "topics": [
+      "Data",
+      "AI",
+      "Round table"
+    ],
+    "organiser": "Lyon Data Science — La communauté Data & IA à Lyon",
+    "cost": "Free",
+    "url": "https://www.meetup.com/lyondatascience/events/316566050/",
+    "source": "Meetup",
+    "blurb": "Participatory round table by Lyon Data Science where attendees bring data and AI projects and obstacles to discuss.",
+    "blurb_en": "Participatory round table by Lyon Data Science where attendees bring data and AI projects and obstacles to discuss.",
+    "blurb_fr": "Table ronde participative de Lyon Data Science : les participants apportent leurs projets et blocages en data et en IA pour en discuter.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "datapero-18-maman-j-ai-rate-une-intrusion-clermont-ferrand-2026",
+    "title": "DatApéro #18 : Maman, j'ai raté une intrusion !",
+    "date": "2026-12-01",
+    "time": "18:45–21:45",
+    "city": "Clermont-Ferrand",
+    "venue": "Le PIC, 34 Rue du Clos Four",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "Cybersecurity"
+    ],
+    "organiser": "Clermont-Ferrand Data Lovers",
+    "cost": "Free",
+    "url": "https://www.meetup.com/cfdatalovers/events/317353220/",
+    "source": "Meetup",
+    "blurb": "DatApéro #18 on using machine learning to detect suspicious behaviour on networks, at Le PIC on 1 December at 18:45.",
+    "blurb_en": "DatApéro #18 on using machine learning to detect suspicious behaviour on networks, at Le PIC on 1 December at 18:45.",
+    "blurb_fr": "DatApéro n°18 sur l'usage du machine learning pour repérer des comportements suspects sur les réseaux, au PIC le 1er décembre à 18h45.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "du-bon-usage-de-l-ia-en-medecine-rencontre-avec-cyril-goulen-paris-2026",
+    "title": "Du bon usage de l'IA en médecine – Rencontre avec Cyril Goulenok",
+    "date": "2026-12-01",
+    "time": "19:00–20:30",
+    "city": "Paris",
+    "venue": "Librairie Le Delta",
+    "format": "Meetup",
+    "topics": [
+      "AI in healthcare",
+      "Applied AI"
+    ],
+    "organiser": "Librairie le Delta",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/billets-du-bon-usage-de-lia-en-medecine-rencontre-avec-cyril-goulenok-2004342100177",
+    "source": "Brief IA",
+    "blurb": "A talk in a Paris bookshop on the proper use of AI in medicine, with Cyril Goulenok.",
+    "blurb_en": "A talk in a Paris bookshop on the proper use of AI in medicine, with Cyril Goulenok.",
+    "blurb_fr": "Rencontre dans une librairie parisienne sur l'usage approprié de l'IA en médecine, avec Cyril Goulenok.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "entreprendre-au-feminin-dans-l-ia-et-la-cybersecurite-ou-en--bordeaux-2026",
+    "title": "Entreprendre au féminin dans l’IA et la Cybersécurité : où en sommes-nous ?",
+    "date": "2026-12-01",
+    "time": "18:30–20:30",
+    "city": "Bordeaux",
+    "venue": "83 Rue Lucien Faure, 83 Rue Lucien Faure, 33000 Bordeaux, France",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Cybersecurity",
+      "Diversity"
+    ],
+    "organiser": "Le Wagon Bordeaux | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-bordeaux-coding-station-bootcamp/events/317310789/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Bordeaux event on women's entrepreneurship in AI and cybersecurity and the gender gap in tech in Nouvelle-Aquitaine.",
+    "blurb_en": "Le Wagon Bordeaux event on women's entrepreneurship in AI and cybersecurity and the gender gap in tech in Nouvelle-Aquitaine.",
+    "blurb_fr": "Soirée du Wagon Bordeaux sur l'entrepreneuriat féminin dans l'IA et la cybersécurité et sur la mixité du numérique en Nouvelle-Aquitaine.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "formation-d-intelligence-artificielle-dans-la-vente-b2b-cherbourg-2026",
+    "title": "Formation d’intelligence artificielle dans la vente B2B",
+    "date": "2026-12-01",
+    "time": "09:00–17:00",
+    "city": "Cherbourg",
+    "venue": "21 Rue de Cherbourg",
+    "format": "Workshop",
+    "topics": [
+      "AI for sales",
+      "Training"
+    ],
+    "organiser": "ACADEMIC PRO",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/formation-dintelligence-artificielle-dans-la-vente-b2b-tickets-2002525174704",
+    "source": "Brief IA",
+    "blurb": "A training course in Strasbourg on applying artificial intelligence to B2B sales.",
+    "blurb_en": "A training course in Strasbourg on applying artificial intelligence to B2B sales.",
+    "blurb_fr": "Formation à Strasbourg sur l'application de l'intelligence artificielle à la vente B2B.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "from-your-current-skills-to-a-practical-ai-workflow-online-fr-2026",
+    "title": "From your current skills to a practical AI workflow",
+    "date": "2026-12-01",
+    "time": "18:00–19:30",
+    "city": "Online (FR)",
+    "format": "Workshop",
+    "topics": [
+      "AI workflows",
+      "Beginners"
+    ],
+    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317480850/",
+    "source": "Meetup",
+    "blurb": "A live online session for beginners on turning current skills into a practical AI workflow.",
+    "blurb_en": "A live online session for beginners on turning current skills into a practical AI workflow.",
+    "blurb_fr": "Session en direct en ligne pour débutants sur la mise en place d'un flux de travail concret avec l'IA.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-01",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-01",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "IA générative",
+      "Assistants IA"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988980239438",
+    "source": "Brainberg",
+    "blurb": "Two-hour in-person hands-on workshop in Paris in which participants set up an AI assistant live, with 20 places.",
+    "blurb_en": "Two-hour in-person hands-on workshop in Paris in which participants set up an AI assistant live, with 20 places.",
+    "blurb_fr": "Atelier pratique de deux heures en présentiel à Paris pour configurer un assistant IA en direct, avec 20 places maximum.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "hdi-day-2026-nouvelles-frontieres-de-la-donnee-de-sante-paris-2026",
+    "title": "HDI Day 2026 : Nouvelles frontières de la donnée de santé",
+    "date": "2026-12-01",
+    "city": "Paris",
+    "venue": "67 Rue de Babylone, 67 Rue de Babylone",
+    "format": "Conference",
+    "topics": [
+      "Health data",
+      "Data governance"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-hdi-day-2026-nouvelles-frontieres-de-la-donnee-de-sante-2000146571237",
+    "source": "Eventbrite",
+    "blurb": "HDI Day, the annual reflection day of the Healthcare Data Institute, on new frontiers of health data.",
+    "blurb_en": "HDI Day, the annual reflection day of the Healthcare Data Institute, on new frontiers of health data.",
+    "blurb_fr": "HDI Day, journée annuelle de réflexion du Healthcare Data Institute, consacrée aux nouvelles frontières de la donnée de santé.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "insert-into-meetup-values-tlspug-makina-corpus-2026-12-01-toulouse-2026",
+    "title": "INSERT INTO meetup VALUES ('TLSPUG','Makina Corpus','2026-12-01');",
+    "date": "2026-12-01",
+    "time": "19:00–22:00",
+    "city": "Toulouse",
+    "venue": "Makina Corpus, 29 Rue Pasteur",
+    "format": "Meetup",
+    "topics": [
+      "PostgreSQL",
+      "Databases"
+    ],
+    "organiser": "Toulouse PostgreSQL User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/postgres-toulouse/events/316649251/",
+    "source": "Meetup",
+    "blurb": "Toulouse PostgreSQL User Group meetup at Makina Corpus on 1 December at 19:00, with two 30-minute talks.",
+    "blurb_en": "Toulouse PostgreSQL User Group meetup at Makina Corpus on 1 December at 19:00, with two 30-minute talks.",
+    "blurb_fr": "Rencontre du groupe d'utilisateurs PostgreSQL de Toulouse chez Makina Corpus le 1er décembre à 19h, avec deux exposés de 30 minutes.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "lunch-with-a-side-of-ai-w-ai-collective-nz-paris-2026",
+    "title": "Lunch with a Side of AI (w/ AI Collective NZ)",
+    "date": "2026-12-01",
+    "time": "00:30–01:30",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-nz-12-1",
+    "source": "Luma",
+    "blurb": "Lunch event organised by The AI Collective in Paris, held with the AI Collective New Zealand chapter.",
+    "blurb_en": "Lunch event organised by The AI Collective in Paris, held with the AI Collective New Zealand chapter.",
+    "blurb_fr": "Déjeuner organisé par The AI Collective à Paris, en lien avec l'antenne néo-zélandaise de la communauté.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "meetup-lptf-100-technique-la-plateforme-marseille-2026",
+    "title": "Meetup LPTF 100% Technique - La Plateforme",
+    "date": "2026-12-01",
+    "time": "19:00–22:00",
+    "city": "Marseille",
+    "venue": "La Plateforme_ - Entrée Nord, 12 Rue Urbain V, 13002 Marseille",
+    "format": "Meetup",
+    "topics": [
+      "LLM",
+      "AI agents",
+      "On-premise"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/billets-meetup-lptf-100-technique-la-plateforme-2004430475510",
+    "source": "Brainberg",
+    "blurb": "Technical evening at La Plateforme on on-premise LLMs, AI agent architecture and field feedback, aimed at CTOs and tech teams.",
+    "blurb_en": "Technical evening at La Plateforme on on-premise LLMs, AI agent architecture and field feedback, aimed at CTOs and tech teams.",
+    "blurb_fr": "Soirée très technique à La Plateforme sur les LLM sur site, l'architecture des agents IA et des retours d'expérience, pour CTO et équipes tech.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "paris-claude-code-for-developers-levallois-perret-2026",
+    "title": "Paris | Claude Code for Developers",
+    "date": "2026-12-01",
+    "time": "18:00–21:30",
+    "city": "Levallois-Perret",
+    "venue": "54 Quai Charles Pasqua, Levallois-Perret",
+    "format": "Meetup",
+    "topics": [
+      "Claude Code",
+      "AI coding"
+    ],
+    "organiser": "Doctolib AI Community",
+    "cost": "Not listed",
+    "url": "https://luma.com/dhroozcr",
+    "source": "Luma",
+    "blurb": "Doctolib AI Community session on Claude Code for developers, held in Levallois-Perret.",
+    "blurb_en": "Doctolib AI Community session on Claude Code for developers, held in Levallois-Perret.",
+    "blurb_fr": "Session de la Doctolib AI Community sur Claude Code à destination des développeurs, à Levallois-Perret.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "paris-claude-community-x-insidrs-women-meetup-paris-2026",
+    "title": "Paris | Claude Community x Insidrs Women Meetup",
+    "date": "2026-12-01",
+    "time": "18:30–21:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "LLM",
+      "Community"
+    ],
+    "organiser": "Claude Community Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/claude-fowo",
+    "source": "Luma",
+    "blurb": "A Paris meetup by Claude Community Events and Insidrs for women interested in Claude and AI.",
+    "blurb_en": "A Paris meetup by Claude Community Events and Insidrs for women interested in Claude and AI.",
+    "blurb_fr": "Rencontre parisienne organisée par Claude Community Events et Insidrs à destination des femmes intéressées par Claude et l'IA.",
+    "firstSeen": "2026-11-22"
+  },
+  {
+    "id": "presentation-de-la-formation-en-intelligence-artificielle-online-fr-2026",
+    "title": "Présentation de la formation en Intelligence Artificielle",
+    "date": "2026-12-01",
+    "time": "17:00–18:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI training"
+    ],
+    "organiser": "marketing-ai",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-presentation-de-la-formation-en-intelligence-artificielle-2004219357049",
+    "source": "Brief IA",
+    "blurb": "Online presentation of an artificial intelligence training programme by marketing-ai.",
+    "blurb_en": "Online presentation of an artificial intelligence training programme by marketing-ai.",
+    "blurb_fr": "Présentation en ligne d'une formation en intelligence artificielle proposée par marketing-ai.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "proteger-vos-donnees-d-entreprise-avec-l-ia-comprendre-et-ut-roubaix-2026",
+    "title": "Protéger vos données d'entreprise avec l'IA : comprendre et utiliser le RAG",
+    "date": "2026-12-01",
+    "time": "10:30–12:30",
+    "city": "Roubaix",
+    "venue": "EuraTechnologies Blanchemaille - Incubateur et accélérateur startups Roubaix, 87 Rue du Fontenoy, 59100 Roubaix, France",
+    "format": "Meetup",
+    "topics": [
+      "RAG",
+      "Data privacy",
+      "Generative AI"
+    ],
+    "organiser": "Le Wagon Lille | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-lille-coding-station/events/317299615/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Lille session on RAG: making AI answer from your own documents while understanding where your data goes.",
+    "blurb_en": "Le Wagon Lille session on RAG: making AI answer from your own documents while understanding where your data goes.",
+    "blurb_fr": "Session du Wagon Lille sur le RAG : faire répondre une IA à partir de ses propres documents tout en maîtrisant la circulation des données.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "rdv-tech-3il-ia-frugale-vers-un-routing-ia-nouvelle-generati-online-fr-2026",
+    "title": "RDV Tech@3iL - IA frugale : vers un routing IA nouvelle génération",
+    "date": "2026-12-01",
+    "time": "17:00–18:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Frugal AI",
+      "AI routing"
+    ],
+    "organiser": "3iL",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-rdv-tech3il-ia-frugale-vers-un-routing-ia-nouvelle-generation-2004884344043",
+    "source": "Brief IA",
+    "blurb": "3iL Tech webinar on frugal AI and next-generation AI routing.",
+    "blurb_en": "3iL Tech webinar on frugal AI and next-generation AI routing.",
+    "blurb_fr": "Webinaire RDV Tech@3iL sur l'IA frugale et le routage d'IA de nouvelle génération.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "search-data-ai-meetup-tech-for-retail-paris-paris-2026",
+    "title": "Search, Data & AI Meetup @ Tech for Retail – Paris",
+    "date": "2026-12-01",
+    "time": "13:45–15:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Search",
+      "Data",
+      "Intelligence artificielle"
+    ],
+    "organiser": "Search, Data and AI",
+    "cost": "Free",
+    "url": "https://www.meetup.com/search-and-data/events/317600574/",
+    "source": "Meetup",
+    "blurb": "Free community evening of the Search, Data and AI group at Tech for Retail in Paris, with talks and practitioner feedback.",
+    "blurb_en": "Free community evening of the Search, Data and AI group at Tech for Retail in Paris, with talks and practitioner feedback.",
+    "blurb_fr": "Soirée gratuite de la communauté Search, Data & AI chez Tech for Retail, à Paris, avec conférences et retours d'expérience.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "the-ai-collective-podcast-with-aj-catherine-tuesday-dec-1-paris-2026",
+    "title": "The AI Collective Podcast with AJ & Catherine: Tuesday, Dec 1",
+    "date": "2026-12-01",
+    "time": "18:00–19:30",
+    "city": "Paris",
+    "format": "Webinar",
+    "topics": [
+      "AI community",
+      "Podcast"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/genai-4b4m",
+    "source": "Luma",
+    "blurb": "Podcast session hosted by The AI Collective with AJ and Catherine, on Tuesday 1 December.",
+    "blurb_en": "Podcast session hosted by The AI Collective with AJ and Catherine, on Tuesday 1 December.",
+    "blurb_fr": "Session de podcast de The AI Collective animée par AJ et Catherine, le mardi 1er décembre.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "virtual-google-agents-in-production-for-enterprises-with-ora-online-fr-2026",
+    "title": "[Virtual] Google Agents in Production for Enterprises with Oracle",
+    "date": "2026-12-01",
+    "time": "18:00–19:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI agents",
+      "Google Cloud"
+    ],
+    "organiser": "Paris Enterprise AI",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/paris-ai/events/317563576/",
+    "source": "Meetup",
+    "blurb": "A virtual session organised by Paris Enterprise AI on bringing AI agents into production in large organisations, with Google Cloud and Oracle.",
+    "blurb_en": "A virtual session organised by Paris Enterprise AI on bringing AI agents into production in large organisations, with Google Cloud and Oracle.",
+    "blurb_fr": "Session en ligne organisée par Paris Enterprise AI sur la mise en production d'agents d'IA dans les grandes organisations, avec Google Cloud et Oracle.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "workshop-concevoir-une-offre-irresistible-avec-l-ia-lille-2026",
+    "title": "Workshop : Concevoir une offre irrésistible avec l’IA",
+    "date": "2026-12-01",
+    "time": "09:30–12:30",
+    "city": "Lille",
+    "venue": "14 Rue Vieux Faubourg",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Offer design"
+    ],
+    "organiser": "Little Big Women",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/workshop-concevoir-une-offre-irresistible-avec-lia-tickets-1998227723913",
+    "source": "Brief IA",
+    "blurb": "A workshop in Lille on using AI to design a compelling commercial offer.",
+    "blurb_en": "A workshop in Lille on using AI to design a compelling commercial offer.",
+    "blurb_fr": "Atelier à Lille sur l'utilisation de l'IA pour concevoir une offre commerciale.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "wrap-reshape-or-redesign-adapter-vos-apis-existantes-a-un-mo-meylan-2026",
+    "title": "Wrap, Reshape, or Redesign : adapter vos APIs existantes à un monde d’agents",
+    "date": "2026-12-01",
+    "time": "19:00–21:00",
+    "city": "Meylan",
+    "venue": "Salesforce, 29 Bd des Alpes, 38240 Meylan, France",
+    "format": "Meetup",
+    "topics": [
+      "APIs",
+      "LLM agents"
+    ],
+    "organiser": "AlpesJUG",
+    "cost": "Free",
+    "url": "https://www.meetup.com/alpesjug/events/317468244/",
+    "source": "Meetup",
+    "blurb": "AlpesJUG talk at Salesforce on adapting existing APIs for LLM-based agents: wrap, reshape or redesign.",
+    "blurb_en": "AlpesJUG talk at Salesforce on adapting existing APIs for LLM-based agents: wrap, reshape or redesign.",
+    "blurb_fr": "Présentation de l'AlpesJUG chez Salesforce sur l'adaptation des API existantes aux agents fondés sur des LLM : encapsuler, remodeler ou repenser.",
+    "firstSeen": "2026-11-21"
   }
 ]
