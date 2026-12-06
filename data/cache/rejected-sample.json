@@ -37,15 +37,6 @@
 			]
 		},
 		{
-			"kept": "Demo Night · Generathon #4 powered by Arcads AI · Make The Gift Viral",
-			"merged": "Generathon #4 powered by Arcads AI · Make The Gift Viral",
-			"date": "2026-12-06",
-			"sources": [
-				"luma-paris",
-				"luma-cal:generathon"
-			]
-		},
-		{
 			"kept": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
 			"merged": "Apéro de l'IA",
 			"date": "2026-12-10",
@@ -61,6 +52,15 @@
 			"sources": [
 				"agentconfs",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "Future Intelligence - L'IA au service de l'environnement",
+			"merged": "Future Intelligence",
+			"date": "2026-12-10",
+			"sources": [
+				"eventbrite-toulouse",
+				"brainberg-fr"
 			]
 		},
 		{

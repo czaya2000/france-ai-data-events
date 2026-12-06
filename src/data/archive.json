@@ -2092,6 +2092,29 @@
     "firstSeen": "2026-11-30"
   },
   {
+    "id": "generationai-conference-for-agentic-enterprise-free-tickets-puteaux-2026",
+    "title": "GenerationAI Conference for Agentic Enterprise (Free Tickets)",
+    "date": "2026-12-01",
+    "endDate": "2026-12-02",
+    "time": "09:00",
+    "city": "Puteaux",
+    "venue": "CNIT, CNIT, 2 Pl. de la Défense, 92092 Puteaux,",
+    "format": "Conference",
+    "topics": [
+      "Generative AI",
+      "MCP",
+      "AI agents"
+    ],
+    "organiser": "Paris AI Developers Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/paris-ai-tech-talk/events/317301634/",
+    "source": "Meetup",
+    "blurb": "GenerationAI conference at CNIT on GenAI, APIs, MCP and agents; AICamp members are offered free tickets.",
+    "blurb_en": "GenerationAI conference at CNIT on GenAI, APIs, MCP and agents; AICamp members are offered free tickets.",
+    "blurb_fr": "Conférence GenerationAI au CNIT sur l'IA générative, les API, MCP et les agents ; des billets gratuits sont offerts aux membres d'AICamp.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-01",
     "title": "Grafton IA : Atelier IA Pratique",
     "date": "2026-12-01",
@@ -2399,5 +2422,214 @@
     "blurb_en": "AlpesJUG talk at Salesforce on adapting existing APIs for LLM-based agents: wrap, reshape or redesign.",
     "blurb_fr": "Présentation de l'AlpesJUG chez Salesforce sur l'adaptation des API existantes aux agents fondés sur des LLM : encapsuler, remodeler ou repenser.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ai-tinkerers-paris-physical-ai-builders-day-paris-2026",
+    "title": "AI Tinkerers Paris: Physical AI — Builders Day",
+    "date": "2026-12-02",
+    "time": "09:00–17:00",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "Physical AI",
+      "Robotics"
+    ],
+    "organiser": "AI Tinkerers - Paris",
+    "cost": "Free",
+    "url": "https://paris.aitinkerers.org/p/physical-ai-builders-day",
+    "source": "agentconfs.com",
+    "blurb": "AI Tinkerers Paris Builders Day dedicated to physical AI.",
+    "blurb_en": "AI Tinkerers Paris Builders Day dedicated to physical AI.",
+    "blurb_fr": "Journée des bâtisseurs d'AI Tinkerers Paris consacrée à l'IA physique.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "les-cercles-de-l-ia-les-familles-d-agents-ia-online-fr-2026",
+    "title": "Les Cercles de l'IA : Les familles d'agents IA",
+    "date": "2026-12-02",
+    "time": "19:30–20:10",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI agents",
+      "Generative AI"
+    ],
+    "organiser": "GO AI PARTY",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-les-cercles-de-lia-les-familles-dagents-ia-2004911178305",
+    "source": "Brief IA",
+    "blurb": "Online session of the Cercles de l'IA series by GO AI PARTY on the main families of AI agents.",
+    "blurb_en": "Online session of the Cercles de l'IA series by GO AI PARTY on the main families of AI agents.",
+    "blurb_fr": "Séance en ligne de la série Les Cercles de l'IA, organisée par GO AI PARTY, sur les grandes familles d'agents IA.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "meetup-gain-16-architecture-et-finops-des-systemes-multi-mod-paris-2026",
+    "title": "Meetup GAIN #16 | Architecture et FinOps des systèmes multi-modèles : performance, coûts et indépendance de vos systèmes IA.",
+    "date": "2026-12-02",
+    "time": "18:30–21:00",
+    "city": "Paris",
+    "venue": "16 Vla Gaudelet, Paris",
+    "format": "Meetup",
+    "topics": [
+      "FinOps",
+      "Multi-model AI",
+      "Architecture"
+    ],
+    "organiser": "GenAI Network - GAIN",
+    "cost": "Not listed",
+    "url": "https://luma.com/963j53rf",
+    "source": "Luma",
+    "blurb": "GenAI Network meetup #16 on architecture and FinOps of multi-model AI systems: performance, cost and independence.",
+    "blurb_en": "GenAI Network meetup #16 on architecture and FinOps of multi-model AI systems: performance, cost and independence.",
+    "blurb_fr": "Meetup GAIN n°16 sur l'architecture et le FinOps des systèmes d'IA multi-modèles : performance, coûts et indépendance.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "meetup-ia-le-wagon-x-molia-paris-2026",
+    "title": "Meetup IA : Le Wagon x Molia",
+    "date": "2026-12-02",
+    "time": "19:30–22:00",
+    "city": "Paris",
+    "venue": "LE WAGON, 16 Villa Gaudelet, 75011 Paris",
+    "format": "Meetup",
+    "topics": [
+      "FinOps",
+      "Multi-model AI",
+      "Architecture"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/meetup-ia-le-wagon-x-molia-tickets-2004480141061",
+    "source": "Brainberg",
+    "blurb": "Le Wagon and Molia AI meetup on architecture and FinOps of multi-model AI systems, held at Le Wagon in Paris.",
+    "blurb_en": "Le Wagon and Molia AI meetup on architecture and FinOps of multi-model AI systems, held at Le Wagon in Paris.",
+    "blurb_fr": "Meetup IA du Wagon et de Molia sur l'architecture et le FinOps des systèmes d'IA multi-modèles, au Wagon à Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "parisdataladies-60-le-contexte-et-ses-enjeux-paris-2026",
+    "title": "ParisDataLadies#60 Le contexte et ses enjeux",
+    "date": "2026-12-02",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "WeWork, 4 Rue Jules Lefebvre Ground, 75009 Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Data context",
+      "Data quality"
+    ],
+    "organiser": "Paris Data Ladies",
+    "cost": "Free",
+    "url": "https://www.meetup.com/paris-dataladies/events/317381482/",
+    "source": "Meetup",
+    "blurb": "Paris Data Ladies #60 with Pennylane on 2 December, on why useful AI needs reliable context; two-step registration required.",
+    "blurb_en": "Paris Data Ladies #60 with Pennylane on 2 December, on why useful AI needs reliable context; two-step registration required.",
+    "blurb_fr": "Paris Data Ladies n°60, avec Pennylane le 2 décembre, sur la nécessité d'un contexte fiable pour une IA utile ; inscription en deux étapes.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "shift-ai-journee-conference-du-hub-france-ia-paris-2026",
+    "title": "SHIFT AI – Journée conférence du Hub France IA",
+    "date": "2026-12-02",
+    "city": "Paris",
+    "venue": "Paris la Défense",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Keynotes"
+    ],
+    "organiser": "Hub France IA",
+    "cost": "Not listed",
+    "url": "https://portal.joinfost.io/event/future-of-software-technologies-paris-2026/5e27c773-7fa8-4169-b6a7-93494701212a/shift-ai-paris",
+    "source": "hub-franceia",
+    "blurb": "One-day AI conference by Hub France IA with keynotes and panel discussions, in Paris la Défense.",
+    "blurb_en": "One-day AI conference by Hub France IA with keynotes and panel discussions, in Paris la Défense.",
+    "blurb_fr": "Journée de conférences du Hub France IA, avec keynotes et tables rondes sur l’actualité de l’IA, à Paris la Défense.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "stamford-ai-meetup-w-the-ai-collective-paris-2026",
+    "title": "Stamford AI Meetup | w/ The AI Collective",
+    "date": "2026-12-02",
+    "time": "00:00–03:00",
+    "city": "Paris",
+    "venue": "Point Cafè - 2200 Atlantic St., Stamford (Harbor Point)",
+    "format": "Meetup",
+    "topics": [
+      "AI community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-st-12-1",
+    "source": "Luma",
+    "blurb": "Stamford AI meetup organised by The AI Collective at Harbor Point, in Connecticut.",
+    "blurb_en": "Stamford AI meetup organised by The AI Collective at Harbor Point, in Connecticut.",
+    "blurb_fr": "Meetup IA de Stamford organisé par The AI Collective à Harbor Point, dans le Connecticut.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "techconnect-global-virtual-job-networking-event-for-data-ai--online-fr-2026",
+    "title": "TechConnect: Global Virtual Job & Networking Event for Data, AI, and Tech Pros",
+    "date": "2026-12-02",
+    "time": "16:00–18:00",
+    "city": "Online (FR)",
+    "format": "Networking",
+    "topics": [
+      "Networking",
+      "Data",
+      "AI"
+    ],
+    "organiser": "Analytics.Club Paris",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ac-cdg/events/317397083/",
+    "source": "Meetup",
+    "blurb": "Global virtual job and networking event for data, AI and tech professionals, run by Analytics.Club Paris in a Slack-style space.",
+    "blurb_en": "Global virtual job and networking event for data, AI and tech professionals, run by Analytics.Club Paris in a Slack-style space.",
+    "blurb_fr": "Événement virtuel mondial de recrutement et de réseautage pour les métiers de la data, de l'IA et de la tech, animé par Analytics.Club Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "tout-le-monde-peut-shipper-retour-terrain-sur-les-equipes-pr-paris-2026",
+    "title": "Tout le monde peut shipper ? Retour terrain sur les équipes produit AI-native",
+    "date": "2026-12-02",
+    "time": "18:45–21:00",
+    "city": "Paris",
+    "venue": "3 Imp. de la Planchette, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI product teams",
+      "Product"
+    ],
+    "organiser": "Joko",
+    "cost": "Not listed",
+    "url": "https://luma.com/b8oy5kyj",
+    "source": "Luma",
+    "blurb": "A Paris talk on how product teams built around AI work in practice, based on field experience.",
+    "blurb_en": "A Paris talk on how product teams built around AI work in practice, based on field experience.",
+    "blurb_fr": "Retour d'expérience à Paris sur le fonctionnement des équipes produit construites autour de l'IA.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "what-happens-when-agents-run-every-layer-of-the-company-paris-2026",
+    "title": "What happens when agents run every layer of the company?",
+    "date": "2026-12-02",
+    "time": "18:00–21:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Enterprise AI"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/3br4reod",
+    "source": "Luma",
+    "blurb": "An event in Paris on how AI agents might operate across every layer of a company.",
+    "blurb_en": "An event in Paris on how AI agents might operate across every layer of a company.",
+    "blurb_fr": "Événement à Paris sur la manière dont des agents d'IA peuvent intervenir à tous les niveaux d'une entreprise.",
+    "firstSeen": "2026-11-24"
   }
 ]
