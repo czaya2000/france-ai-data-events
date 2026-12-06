@@ -327,6 +327,14 @@
 			"via": "luma-paris",
 			"firstSeen": "2026-12-05",
 			"trust": "noisy"
+		},
+		"cal-xnDQkTnb7w62AMf": {
+			"name": "Weight Space Labs x Latent Levers",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-07",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -504,6 +512,16 @@
 		"clickh-03tm": "cal-gmMOid1Rsqc3Hih",
 		"clickh-aj5p": "cal-gmMOid1Rsqc3Hih",
 		"n8n-hackathon-warszawa": "cal-rKZGvZjZWgFjKWW",
-		"n8n-6ull": "cal-rKZGvZjZWgFjKWW"
+		"n8n-6ull": "cal-rKZGvZjZWgFjKWW",
+		"3a6rspq1": "cal-xnDQkTnb7w62AMf",
+		"aic-de-1-3": "cal-E74MDlDKBaeAwXK",
+		"n8n-nsqy": "cal-rKZGvZjZWgFjKWW",
+		"n8n-wy49": "cal-rKZGvZjZWgFjKWW",
+		"n8n-3lhd": "cal-rKZGvZjZWgFjKWW",
+		"n8n-karlsruhe-agentic-intro": "cal-rKZGvZjZWgFjKWW",
+		"0q10civ3": "cal-cx88mJ80bILKCvS",
+		"n8n-t48m": "cal-rKZGvZjZWgFjKWW",
+		"n8n-mumbai-agents-edition": "cal-rKZGvZjZWgFjKWW",
+		"n8n-vup6": "cal-rKZGvZjZWgFjKWW"
 	}
 }
