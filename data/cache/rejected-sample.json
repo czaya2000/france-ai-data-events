@@ -2,6 +2,15 @@
 	"dedupeMerges": [
 		{
 			"kept": "AI Tech & Startup Night - Zurich",
+			"merged": "AI Tech & Startup Night — London",
+			"date": "2026-12-15",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"meetup:nomad-founders-investorsamsterdam"
+			]
+		},
+		{
+			"kept": "AI Tech & Startup Night - Zurich",
 			"merged": "AI Tech & Startup Night - Amsterdam",
 			"date": "2026-12-15",
 			"sources": [
@@ -46,6 +55,24 @@
 			]
 		},
 		{
+			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
+			"merged": "AI Tinkerers Paris — Demo Night (18. Januar 2027)",
+			"date": "2027-01-18",
+			"sources": [
+				"aitinkerers-paris",
+				"aieventlist-paris"
+			]
+		},
+		{
+			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
+			"merged": "AI Tinkerers Paris — Demo Night (18. Januar 2027)",
+			"date": "2027-01-18",
+			"sources": [
+				"aitinkerers-paris",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "World AI Cannes Festival",
 			"merged": "World AI Cannes Festival 2027",
 			"date": "2027-02-10",
@@ -82,11 +109,11 @@
 			]
 		},
 		{
-			"kept": "World AI Cannes Festival",
-			"merged": "World AI Cannes Festival 2027",
-			"date": "2027-02-10",
+			"kept": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
+			"merged": "Bootcamp 26 semaines pour apprendre l’IA",
+			"date": "2027-01-06",
 			"sources": [
-				"agentconfs",
+				"briefia-meetups",
 				"briefia-meetups"
 			]
 		},

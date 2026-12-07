@@ -335,6 +335,14 @@
 			"via": "luma-paris",
 			"firstSeen": "2026-12-07",
 			"trust": "noisy"
+		},
+		"cal-S7gDcd9Akzu62RD": {
+			"name": "[SF] HackerSquad",
+			"slug": "sf-hackersquad",
+			"city": null,
+			"via": "luma-cal:neo4j",
+			"firstSeen": "2026-12-07",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -522,6 +530,16 @@
 		"0q10civ3": "cal-cx88mJ80bILKCvS",
 		"n8n-t48m": "cal-rKZGvZjZWgFjKWW",
 		"n8n-mumbai-agents-edition": "cal-rKZGvZjZWgFjKWW",
-		"n8n-vup6": "cal-rKZGvZjZWgFjKWW"
+		"n8n-vup6": "cal-rKZGvZjZWgFjKWW",
+		"aic-st-12-10": "cal-E74MDlDKBaeAwXK",
+		"aic-sw-dec08": "cal-E74MDlDKBaeAwXK",
+		"aic-at-12-16": "cal-E74MDlDKBaeAwXK",
+		"aic-kul-20261218": "cal-E74MDlDKBaeAwXK",
+		"aic-kul-20261224": "cal-E74MDlDKBaeAwXK",
+		"aic-cl-1-7": "cal-E74MDlDKBaeAwXK",
+		"n8n-pof1": "cal-rKZGvZjZWgFjKWW",
+		"neo4j-dk70": "cal-tub6kla7iESXM8q",
+		"sf-2pgv": "cal-S7gDcd9Akzu62RD",
+		"zw9ciuhc": "cal-4x6MWEhsV03GNs8"
 	}
 }

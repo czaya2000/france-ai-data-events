@@ -426,6 +426,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-05"
+		},
+		"generative-ai-nantes": {
+			"firstSeen": "2026-12-07",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-07"
 		}
 	}
 }

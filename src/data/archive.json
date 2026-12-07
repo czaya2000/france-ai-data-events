@@ -1842,6 +1842,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "innovation-mission-to-france-artificial-intelligence-ai-paris-2026",
+    "title": "Innovation Mission to France: Artificial Intelligence (AI)",
+    "date": "2026-11-30",
+    "endDate": "2026-12-03",
+    "city": "Paris",
+    "venue": "Paris",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Innovation mission"
+    ],
+    "organiser": "Netherlands Enterprise Agency, Dutch Innovation Attaché Network in France, AIC4NL, Digital Holland",
+    "cost": "Not listed",
+    "url": "https://createwith.com/event/paris-innovation-mission-to-france-artificial-intelligence-ai-nov-2026",
+    "source": "Brief IA",
+    "blurb": "Dutch innovation mission to Paris on artificial intelligence, organised by Netherlands Enterprise Agency and partners.",
+    "blurb_en": "Dutch innovation mission to Paris on artificial intelligence, organised by Netherlands Enterprise Agency and partners.",
+    "blurb_fr": "Mission d'innovation néerlandaise à Paris consacrée à l'intelligence artificielle, organisée par l'agence néerlandaise Netherlands Enterprise Agency et ses partenaires.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "le-rendez-vous-des-ai-builders-13-hosted-by-lenstra-paris-2026",
     "title": "Le rendez-vous des AI Builders #13 - Hosted by « Lenstra »",
     "date": "2026-11-30",
@@ -1925,6 +1946,50 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "apidays-paris-2026-building-trusted-independent-and-resilien-puteaux-2026",
+    "title": "APIdays Paris 2026: Building Trusted, Independent, and Resilient AI Ecosystems",
+    "date": "2026-12-01",
+    "endDate": "2026-12-03",
+    "city": "Puteaux",
+    "venue": "CNIT Forest, Paris",
+    "format": "Conference",
+    "topics": [
+      "APIs",
+      "AI ecosystems"
+    ],
+    "organiser": "apidays",
+    "cost": "Not listed",
+    "url": "https://createwith.com/event/paris-apidays-paris-2026-building-trusted-independent-and-resilien-dec-2026",
+    "source": "Create With",
+    "blurb": "apidays Paris 2026 at CNIT Forest, on building trusted, independent and resilient AI ecosystems with APIs.",
+    "blurb_en": "apidays Paris 2026 at CNIT Forest, on building trusted, independent and resilient AI ecosystems with APIs.",
+    "blurb_fr": "apidays Paris 2026 au CNIT Forest, sur la construction d'écosystèmes d'IA fiables, indépendants et résilients grâce aux API.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "apidays-paris-2026-puteaux-2026",
+    "title": "apidays Paris 2026",
+    "date": "2026-12-01",
+    "endDate": "2026-12-03",
+    "time": "09:00",
+    "city": "Puteaux",
+    "venue": "CNIT Forest, 2 Pl. de la Défense, 92092 Puteaux",
+    "format": "Conference",
+    "topics": [
+      "APIs",
+      "Agentic AI",
+      "Data sovereignty"
+    ],
+    "organiser": "Paris API",
+    "cost": "Free",
+    "url": "https://www.meetup.com/parisapi/events/317503635/",
+    "source": "Meetup",
+    "blurb": "apidays Paris 2026 at CNIT Forest, focused on agentic AI on local infrastructure, data residency and resilient API stacks.",
+    "blurb_en": "apidays Paris 2026 at CNIT Forest, focused on agentic AI on local infrastructure, data residency and resilient API stacks.",
+    "blurb_fr": "apidays Paris 2026 au CNIT Forest, centré sur l'IA agentique sur infrastructure locale, la localisation des données et des architectures d'API résilientes.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "au-revoir-spreadsheet-a-60-minute-ai-ops-hack-paris-2026",
     "title": "Au Revoir, Spreadsheet: a 60-minute AI Ops Hack",
     "date": "2026-12-01",
@@ -1962,6 +2027,29 @@
     "blurb": "Online presentation of a 26-week bootcamp for learning AI and entrepreneurship.",
     "blurb_en": "Online presentation of a 26-week bootcamp for learning AI and entrepreneurship.",
     "blurb_fr": "Présentation en ligne d'un bootcamp de 26 semaines pour apprendre l'IA et se lancer dans l'entrepreneuriat.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "build-it-summit-2026-puteaux-2026",
+    "title": "Build It Summit 2026",
+    "date": "2026-12-01",
+    "endDate": "2026-12-03",
+    "time": "01:00",
+    "city": "Puteaux",
+    "venue": "CNIT Forest, La Défense",
+    "format": "Conference",
+    "topics": [
+      "AI agents",
+      "Generative AI",
+      "No-code"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://aieventlist.ai/events/build-it-summit-paris-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "First Build It Summit, 1 to 3 December at CNIT Forest, on AI agents, generative AI, voice AI and automation, with 50 exhibitors.",
+    "blurb_en": "First Build It Summit, 1 to 3 December at CNIT Forest, on AI agents, generative AI, voice AI and automation, with 50 exhibitors.",
+    "blurb_fr": "Première édition du Build It Summit, du 1er au 3 décembre au CNIT Forest, sur les agents IA, l'IA générative, la voix et l'automatisation, avec 50 exposants.",
     "firstSeen": "2026-11-21"
   },
   {
@@ -2112,6 +2200,28 @@
     "blurb": "GenerationAI conference at CNIT on GenAI, APIs, MCP and agents; AICamp members are offered free tickets.",
     "blurb_en": "GenerationAI conference at CNIT on GenAI, APIs, MCP and agents; AICamp members are offered free tickets.",
     "blurb_fr": "Conférence GenerationAI au CNIT sur l'IA générative, les API, MCP et les agents ; des billets gratuits sont offerts aux membres d'AICamp.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "generationai-conference-paris-2026-puteaux-2026",
+    "title": "GenerationAI Conference Paris 2026",
+    "date": "2026-12-01",
+    "endDate": "2026-12-03",
+    "city": "Puteaux",
+    "venue": "CNIT Forest, La Défense",
+    "format": "Conference",
+    "topics": [
+      "Generative AI",
+      "APIs",
+      "Agent experience"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/generationai-conference-paris-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "GenerationAI Conference by the apidays team, 1 to 3 December at CNIT Forest, on generative AI, agent experience and APIs.",
+    "blurb_en": "GenerationAI Conference by the apidays team, 1 to 3 December at CNIT Forest, on generative AI, agent experience and APIs.",
+    "blurb_fr": "Conférence GenerationAI de l'équipe apidays, du 1er au 3 décembre au CNIT Forest, sur l'IA générative, l'expérience agent et les API.",
     "firstSeen": "2026-11-21"
   },
   {
@@ -2445,6 +2555,28 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "cloud-native-ai-summit-europe-paris-2026",
+    "title": "Cloud Native AI Summit Europe",
+    "date": "2026-12-02",
+    "endDate": "2026-12-03",
+    "time": "01:00",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "Cloud native",
+      "AI infrastructure"
+    ],
+    "organiser": "FOST",
+    "cost": "Free",
+    "url": "https://createwith.com/event/paris-cloud-native-ai-summit-paris-2026-european-edition-dec-2026",
+    "source": "agentconfs.com",
+    "blurb": "Cloud Native AI Summit Europe, organised by FOST in Paris.",
+    "blurb_en": "Cloud Native AI Summit Europe, organised by FOST in Paris.",
+    "blurb_fr": "Cloud Native AI Summit Europe, organisé par FOST à Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "les-cercles-de-l-ia-les-familles-d-agents-ia-online-fr-2026",
     "title": "Les Cercles de l'IA : Les familles d'agents IA",
     "date": "2026-12-02",
@@ -2506,6 +2638,27 @@
     "blurb": "Le Wagon and Molia AI meetup on architecture and FinOps of multi-model AI systems, held at Le Wagon in Paris.",
     "blurb_en": "Le Wagon and Molia AI meetup on architecture and FinOps of multi-model AI systems, held at Le Wagon in Paris.",
     "blurb_fr": "Meetup IA du Wagon et de Molia sur l'architecture et le FinOps des systèmes d'IA multi-modèles, au Wagon à Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "nyc-pitch-night-w-the-ai-collective-paris-2026",
+    "title": "NYC Pitch Night (w/ The AI Collective)",
+    "date": "2026-12-02",
+    "endDate": "2026-12-03",
+    "time": "23:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "Startups",
+      "Pitch"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-ny-12-02",
+    "source": "Luma",
+    "blurb": "NYC pitch night organised by The AI Collective, based in New York.",
+    "blurb_en": "NYC pitch night organised by The AI Collective, based in New York.",
+    "blurb_fr": "Soirée de pitchs organisée par The AI Collective, tenue à New York.",
     "firstSeen": "2026-11-21"
   },
   {
@@ -2631,5 +2784,479 @@
     "blurb_en": "An event in Paris on how AI agents might operate across every layer of a company.",
     "blurb_fr": "Événement à Paris sur la manière dont des agents d'IA peuvent intervenir à tous les niveaux d'une entreprise.",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "a-travers-les-yeux-d-une-ia-atelier-decouverte-de-la-data-sc-bordeaux-2026",
+    "title": "À travers les yeux d’une IA : atelier découverte de la data science",
+    "date": "2026-12-03",
+    "time": "18:30–20:00",
+    "city": "Bordeaux",
+    "venue": "Le Wagon Bordeaux, 107 Cours Balguerie Stuttenberg",
+    "format": "Workshop",
+    "topics": [
+      "Data science",
+      "Computer vision"
+    ],
+    "organiser": "Le Wagon Bordeaux | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-bordeaux-coding-station-bootcamp/events/317311220/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Bordeaux and Apérops workshop introducing data science through image recognition.",
+    "blurb_en": "Le Wagon Bordeaux and Apérops workshop introducing data science through image recognition.",
+    "blurb_fr": "Atelier du Wagon Bordeaux, avec Apérops, pour découvrir la data science à travers la reconnaissance d'images.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "adopt-ai-afterwork-with-alpic-entire-paris-2026",
+    "title": "Adopt AI Afterwork with Alpic & Entire",
+    "date": "2026-12-03",
+    "time": "18:45–21:30",
+    "city": "Paris",
+    "venue": "10 Port des Invalides, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI adoption",
+      "Networking"
+    ],
+    "organiser": "Alpic",
+    "cost": "Not listed",
+    "url": "https://luma.com/adopt-ai-afterwork-paris",
+    "source": "Luma",
+    "blurb": "Afterwork evening in Paris on 3 December, hosted by Alpic and Entire, on adopting AI.",
+    "blurb_en": "Afterwork evening in Paris on 3 December, hosted by Alpic and Entire, on adopting AI.",
+    "blurb_fr": "Afterwork à Paris le 3 décembre, organisé par Alpic et Entire, autour de l'adoption de l'IA.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "ai-marketing-night-12-paris-2026",
+    "title": "AI Marketing Night #12",
+    "date": "2026-12-03",
+    "time": "19:00–21:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "Marketing"
+    ],
+    "organiser": "Dust",
+    "cost": "Not listed",
+    "url": "https://luma.com/ifryicgz",
+    "source": "Luma",
+    "blurb": "AI Marketing Night #12, an evening event in Paris hosted by Dust on using AI in marketing.",
+    "blurb_en": "AI Marketing Night #12, an evening event in Paris hosted by Dust on using AI in marketing.",
+    "blurb_fr": "AI Marketing Night #12, soirée organisée à Paris par Dust autour de l'usage de l'IA en marketing.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ai-mixer-3-paris-2026",
+    "title": "AI Mixer #3",
+    "date": "2026-12-03",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "venue": "5 Parv. Alan Turing, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI",
+      "Networking"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/8z065zzc",
+    "source": "Luma",
+    "blurb": "An AI networking mixer in Paris, the third edition in the series.",
+    "blurb_en": "An AI networking mixer in Paris, the third edition in the series.",
+    "blurb_fr": "Soirée de réseautage autour de l'IA à Paris, troisième édition de la série.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "building-a-startup-101-w-the-ai-collective-paris-2026",
+    "title": "Building a Startup 101 (w/ The AI Collective)",
+    "date": "2026-12-03",
+    "time": "14:00–15:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI startups"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-la-12-3",
+    "source": "Luma",
+    "blurb": "Introductory session on building a startup, run in Paris by The AI Collective community.",
+    "blurb_en": "Introductory session on building a startup, run in Paris by The AI Collective community.",
+    "blurb_fr": "Session d'introduction à la création de startup, proposée à Paris par la communauté The AI Collective.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026-2026-12-03",
+    "title": "Claude pour dirigeants : venez vous former gratuitement",
+    "date": "2026-12-03",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "12 Rue Chabanais, Paris",
+    "format": "Workshop",
+    "topics": [
+      "LLM",
+      "AI for business"
+    ],
+    "organiser": "Personal",
+    "cost": "Free",
+    "url": "https://luma.com/qhym7uq4",
+    "source": "Luma",
+    "blurb": "A free training session for business leaders on using Claude, at a venue in Paris.",
+    "blurb_en": "A free training session for business leaders on using Claude, at a venue in Paris.",
+    "blurb_fr": "Formation gratuite destinée aux dirigeants sur l'utilisation de Claude, dans un lieu situé à Paris.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "creer-votre-assistant-ia-pour-booster-votre-recherche-d-empl-lille-2026",
+    "title": "Créer votre assistant IA pour booster votre recherche d’emploi !",
+    "date": "2026-12-03",
+    "time": "15:00–17:00",
+    "city": "Lille",
+    "venue": "55 Rue Jean Jaurès, 55 Rue Jean Jaurès, 59000 Lille",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Job search"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/billets-creer-votre-assistant-ia-pour-booster-votre-recherche-demploi-2005145626546",
+    "source": "Brainberg",
+    "blurb": "A workshop in Lille on using AI to build a personal assistant for job hunting, covering CVs, cover letters and interview preparation.",
+    "blurb_en": "A workshop in Lille on using AI to build a personal assistant for job hunting, covering CVs, cover letters and interview preparation.",
+    "blurb_fr": "Atelier à Lille pour créer un assistant IA d'aide à la recherche d'emploi, couvrant le CV, la lettre de motivation et la préparation aux entretiens.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-03",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-03",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Productivity"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988980050874",
+    "source": "Brainberg",
+    "blurb": "Two-hour in-person hands-on workshop in Paris 2e where attendees set up an AI assistant live, with places capped at 20.",
+    "blurb_en": "Two-hour in-person hands-on workshop in Paris 2e where attendees set up an AI assistant live, with places capped at 20.",
+    "blurb_fr": "Atelier pratique de deux heures en présentiel dans le 2e arrondissement de Paris, où chacun configure un assistant IA en direct. Places limitées à vingt.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "hi-paris-reading-groups-fairness-in-ai-session-2-online-fr-2026",
+    "title": "Hi! PARIS Reading groups “Fairness in AI” – Session 2",
+    "date": "2026-12-03",
+    "time": "14:00–15:30",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Fairness in AI",
+      "Machine learning"
+    ],
+    "organiser": "hi-paris.fr",
+    "cost": "Not listed",
+    "url": "https://hi-paris.fr/event/hi-paris-reading-groups-fairness-in-ai-session-2/",
+    "source": "Hi! PARIS",
+    "blurb": "Second Hi! PARIS reading group session on fair regression under demographic parity, linked to optimal transport.",
+    "blurb_en": "Second Hi! PARIS reading group session on fair regression under demographic parity, linked to optimal transport.",
+    "blurb_fr": "Deuxième séance du groupe de lecture Hi! PARIS sur la régression équitable sous parité démographique et le transport optimal.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ia-et-responsabilite-contradiction-ou-compatibilite-montpellier-2026",
+    "title": "IA et responsabilité : contradiction ou compatibilité ?",
+    "date": "2026-12-03",
+    "city": "Montpellier",
+    "venue": "Montpellier Management, Rue Vendémiaire",
+    "format": "Conference",
+    "topics": [
+      "AI ethics"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/billets-ia-et-responsabilite-contradiction-ou-compatibilite-2003698826127",
+    "source": "Eventbrite",
+    "blurb": "Conference and round table at Montpellier Management on whether AI and responsibility can go together.",
+    "blurb_en": "Conference and round table at Montpellier Management on whether AI and responsibility can go together.",
+    "blurb_fr": "Conférence et table ronde à Montpellier Management sur la compatibilité entre IA et responsabilité.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "l-ia-pour-l-anti-fraude-les-remboursements-le-temoignage-d-h-nancy-2026",
+    "title": "L'IA pour l'anti-fraude & les remboursements : le témoignage d'Harmonie Mutuelle",
+    "date": "2026-12-03",
+    "time": "09:00–10:30",
+    "city": "Nancy",
+    "venue": "C.C.I. MEURTHE ET MOSELLE Chambre de Commerce et d'Industrie, 53 Rue Stanislas",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Fraud detection"
+    ],
+    "organiser": "Meetup IA Nancy",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ianancy/events/316882213/",
+    "source": "Meetup",
+    "blurb": "Meetup IA Nancy hears Harmonie Mutuelle's CIO on AI tools used for fraud detection and reimbursements.",
+    "blurb_en": "Meetup IA Nancy hears Harmonie Mutuelle's CIO on AI tools used for fraud detection and reimbursements.",
+    "blurb_fr": "Le Meetup IA Nancy accueille le DSI d'Harmonie Mutuelle sur les outils d'IA utilisés pour l'anti-fraude et les remboursements.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "les-opportunites-entrepreneuriales-de-demain-grace-a-l-ia-paris-2026",
+    "title": "Les opportunités entrepreneuriales de demain grâce à l'ia",
+    "date": "2026-12-03",
+    "time": "19:30–22:30",
+    "city": "Paris",
+    "venue": "Bistrot Romain Clichy, 181 Avenue de Clichy",
+    "format": "Networking",
+    "topics": [
+      "Entrepreneuriat",
+      "IA"
+    ],
+    "organiser": "Les opportunités de demain grâce à l'IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/agile-testing-paris/events/317414456/",
+    "source": "Meetup",
+    "blurb": "Networking event in Paris on entrepreneurial opportunities created by AI; attendees are asked to confirm their presence in advance.",
+    "blurb_en": "Networking event in Paris on entrepreneurial opportunities created by AI; attendees are asked to confirm their presence in advance.",
+    "blurb_fr": "Événement de réseautage à Paris sur les opportunités entrepreneuriales ouvertes par l'IA, avec confirmation de présence demandée à l'avance.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "meetup-airflow-chez-datadog-paris-paris-2026",
+    "title": "Meetup Airflow chez Datadog Paris !",
+    "date": "2026-12-03",
+    "time": "17:30–20:30",
+    "city": "Paris",
+    "venue": "Datadog, 21 Rue de Châteaudun, 75009 Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "Apache Airflow",
+      "Data engineering",
+      "AI"
+    ],
+    "organiser": "Paris Apache Airflow Meetup",
+    "cost": "Free",
+    "url": "https://www.meetup.com/paris-apache-airflow-meetup/events/317190030/",
+    "source": "Meetup",
+    "blurb": "Apache Airflow meetup at Datadog in Paris with talks including production-ready AI workloads, plus networking and food.",
+    "blurb_en": "Apache Airflow meetup at Datadog in Paris with talks including production-ready AI workloads, plus networking and food.",
+    "blurb_fr": "Meetup Apache Airflow chez Datadog à Paris, avec des présentations dont l'IA en production, et un temps d'échange autour d'un buffet.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "off-the-record-ai-in-production-paris-2026",
+    "title": "Off the Record: AI in Production",
+    "date": "2026-12-03",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI in production",
+      "Community"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/lbnm872o",
+    "source": "Luma",
+    "blurb": "Paris evening titled Off the Record, focused on AI in production, hosted by Moon Yin.",
+    "blurb_en": "Paris evening titled Off the Record, focused on AI in production, hosted by Moon Yin.",
+    "blurb_fr": "Soirée parisienne intitulée Off the Record, consacrée à l'IA en production et animée par Moon Yin.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "practical-ai-at-work-stay-on-brand-with-ai-images-paris-2026",
+    "title": "Practical AI at Work: Stay on brand with AI Images",
+    "date": "2026-12-03",
+    "time": "03:00–04:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "Practical AI",
+      "AI images"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/l7lm0xx0",
+    "source": "Luma",
+    "blurb": "A practical session organised by The AI Collective in Paris on keeping AI-generated images consistent with a brand.",
+    "blurb_en": "A practical session organised by The AI Collective in Paris on keeping AI-generated images consistent with a brand.",
+    "blurb_fr": "Séance pratique organisée par The AI Collective à Paris sur la cohérence de marque des images générées par IA.",
+    "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "remise-des-prix-du-data-challenge-dat-parkinson-s-montrouge-2026",
+    "title": "Remise des prix du Data Challenge Dat-Parkinson’s",
+    "date": "2026-12-03",
+    "time": "17:30–19:00",
+    "city": "Montrouge",
+    "venue": "2 Rue René Barthélémy, 2 Rue René Barthélémy, 92120 Montrouge, France",
+    "format": "Conference",
+    "topics": [
+      "Data science",
+      "Health data",
+      "Medical imaging"
+    ],
+    "organiser": "Plateforme des données de santé (Health Data Hub)",
+    "cost": "Free",
+    "url": "https://www.meetup.com/health-data-hub/events/317366528/",
+    "source": "Meetup",
+    "blurb": "Prize ceremony of the DaT-Parkinson's Challenge, a data science competition on AI classification of brain scans.",
+    "blurb_en": "Prize ceremony of the DaT-Parkinson's Challenge, a data science competition on AI classification of brain scans.",
+    "blurb_fr": "Remise des prix du DaT-Parkinson's Challenge, compétition de data science sur la classification d'examens cérébraux par IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "rex-du-graphe-au-edge-computing-concevoir-une-ia-industriell-paris-2026",
+    "title": "REX - Du graphe au edge computing : concevoir une IA industrielle distribuée et réutilisable",
+    "date": "2026-12-03",
+    "time": "18:00–20:00",
+    "city": "Paris",
+    "venue": "3 Rue Rossini, Paris",
+    "format": "Meetup",
+    "topics": [
+      "Industrial AI",
+      "Edge computing"
+    ],
+    "organiser": "datacraft",
+    "cost": "Not listed",
+    "url": "https://luma.com/rex-du-graphe-au-edge-computing-concevoir-une-ia-i",
+    "source": "Luma",
+    "blurb": "datacraft experience-sharing session in Paris on distributed, reusable industrial AI from graphs to edge computing.",
+    "blurb_en": "datacraft experience-sharing session in Paris on distributed, reusable industrial AI from graphs to edge computing.",
+    "blurb_fr": "Retour d'expérience organisé par datacraft à Paris sur l'IA industrielle distribuée et réutilisable, du graphe à l'edge computing.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "session-d-information-integrez-la-data-le-code-et-l-ia-dans--bordeaux-2026",
+    "title": "Session d’information : Intégrez la Data, le Code et l’IA dans votre métier",
+    "date": "2026-12-03",
+    "time": "12:30–14:00",
+    "city": "Bordeaux",
+    "venue": "107 Cr Balguerie Stuttenberg, 107 Cr Balguerie Stuttenberg, 33300 Bordeaux, France",
+    "format": "Meetup",
+    "topics": [
+      "Data",
+      "AI training"
+    ],
+    "organiser": "Le Wagon Bordeaux | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-bordeaux-coding-station-bootcamp/events/317100916/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Bordeaux information session on its data, code and AI bootcamps, with funding options presented.",
+    "blurb_en": "Le Wagon Bordeaux information session on its data, code and AI bootcamps, with funding options presented.",
+    "blurb_fr": "Session d'information du Wagon Bordeaux sur ses formations data, code et IA, avec présentation des solutions de financement.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "sors-de-chatgpt-construis-ton-propre-systeme-ia-lille-2026",
+    "title": "Sors de ChatGPT : construis ton propre système IA",
+    "date": "2026-12-03",
+    "time": "18:30–20:30",
+    "city": "Lille",
+    "venue": "Student Factory Lille Euratechnologies, 176 All. Clémentine Deman, 59000 Lille, France",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "LLM"
+    ],
+    "organiser": "Le Wagon Lille | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-lille-coding-station/events/317303535/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Lille session on building your own AI system beyond ChatGPT, Claude and Gemini.",
+    "blurb_en": "Le Wagon Lille session on building your own AI system beyond ChatGPT, Claude and Gemini.",
+    "blurb_fr": "Session du Wagon Lille pour construire son propre système d'IA au-delà de ChatGPT, Claude et Gemini.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "sous-le-capot-de-l-ia-ce-que-les-agents-ia-changent-dans-nos-niort-2026",
+    "title": "Sous le capot de l'IA : Ce que les agents IA changent dans nos pratiques UX",
+    "date": "2026-12-03",
+    "time": "19:00–21:30",
+    "city": "Niort",
+    "venue": "Niort TECH, 12 Avenue Jacques Bujault, 79000 Niort",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "UX",
+      "Content design"
+    ],
+    "organiser": "eventbrite.co.nz",
+    "cost": "Free",
+    "url": "https://www.eventbrite.co.nz/e/billets-sous-le-capot-de-lia-ce-que-les-agents-ia-changent-dans-nos-pratiques-ux-2005290457740",
+    "source": "Brainberg",
+    "blurb": "A talk in Niort by content design consultant Marie-Anne Chaloupecky on several AI agents used in content design.",
+    "blurb_en": "A talk in Niort by content design consultant Marie-Anne Chaloupecky on several AI agents used in content design.",
+    "blurb_fr": "Présentation à Niort de Marie-Anne Chaloupecky, consultante en content design, sur plusieurs agents IA utilisés dans ce domaine.",
+    "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "the-ai-collective-podcast-with-aj-catherine-thursday-dec-3-paris-2026",
+    "title": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
+    "date": "2026-12-03",
+    "time": "18:00–19:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/genai-6mz7",
+    "source": "Luma",
+    "blurb": "Podcast session hosted by The AI Collective in Paris.",
+    "blurb_en": "Podcast session hosted by The AI Collective in Paris.",
+    "blurb_fr": "Enregistrement d'un podcast animé par The AI Collective à Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "the-town-hall-experience-paris-2026",
+    "title": "The Town Hall Experience",
+    "date": "2026-12-03",
+    "time": "14:30–16:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/the-townhall-experience",
+    "source": "Luma",
+    "blurb": "Community event in Paris hosted by The AI Collective, listed on Luma.",
+    "blurb_en": "Community event in Paris hosted by The AI Collective, listed on Luma.",
+    "blurb_fr": "Événement communautaire à Paris organisé par The AI Collective, annoncé sur Luma.",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "web-agent-ia-l-intelligence-artificielle-passe-de-la-parole--cholet-2026",
+    "title": "Web Agent IA : l'intelligence artificielle passe de la parole aux actes !",
+    "date": "2026-12-03",
+    "time": "13:30–14:00",
+    "city": "Cholet",
+    "venue": "WEFORGE Cholet | Coworking | Domiciliation, 5 Rue de la Filature",
+    "format": "Meetup",
+    "topics": [
+      "AI agents"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/web-agent-ia-lintelligence-artificielle-passe-de-la-parole-aux-actes-tickets-2004894371034",
+    "source": "Eventbrite",
+    "blurb": "Session in Cholet on how AI agents can act on the web and carry out tasks in business tools.",
+    "blurb_en": "Session in Cholet on how AI agents can act on the web and carry out tasks in business tools.",
+    "blurb_fr": "Séance à Cholet sur la façon dont les agents IA agissent sur le web et réalisent des tâches dans les outils professionnels.",
+    "firstSeen": "2026-11-21"
   }
 ]

@@ -6,7 +6,8 @@
 		},
 		"allai-fr": {
 			"lastSuccess": "2026-12-07",
-			"consecutiveFailures": 0
+			"consecutiveFailures": 1,
+			"lastError": "HTTP 403"
 		},
 		"prairie-psai": {
 			"lastSuccess": "2026-11-24",
@@ -871,7 +872,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 5,
+			"lastCount": 4,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:le-wagon-lille-coding-station": {
@@ -1245,7 +1246,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 37,
+			"lastCount": 38,
 			"lastCountDate": "2026-12-07"
 		},
 		"luma-cal:datacraft": {
@@ -1311,7 +1312,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 43,
+			"lastCount": 46,
 			"lastCountDate": "2026-12-07"
 		},
 		"luma-cal:airstreet": {
@@ -1597,7 +1598,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 9,
+			"lastCount": 8,
 			"lastCountDate": "2026-12-07"
 		},
 		"luma-cal:n8n-events": {
@@ -1641,7 +1642,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 3,
+			"lastCount": 5,
 			"lastCountDate": "2026-12-07"
 		},
 		"luma-cal:ai-automations-make-global-calendar": {
@@ -1685,7 +1686,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 1,
+			"lastCount": 2,
 			"lastCountDate": "2026-12-07"
 		},
 		"eventbrite-paris": {
@@ -1847,7 +1848,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 189,
+			"lastCount": 195,
 			"lastCountDate": "2026-12-07"
 		},
 		"aieventlist-paris": {
@@ -1869,7 +1870,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 8,
+			"lastCount": 9,
 			"lastCountDate": "2026-12-07"
 		},
 		"aieventlist-europe": {
@@ -1891,7 +1892,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 154,
+			"lastCount": 160,
 			"lastCountDate": "2026-12-07"
 		},
 		"agentconfs": {
@@ -1913,7 +1914,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 1016,
+			"lastCount": 1014,
 			"lastCountDate": "2026-12-07"
 		},
 		"devevents": {
@@ -1935,7 +1936,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 26,
+			"lastCount": 37,
 			"lastCountDate": "2026-12-07"
 		},
 		"confstech": {
@@ -1984,7 +1985,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 45,
+			"lastCount": 50,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup-city-pages": {
@@ -2237,7 +2238,7 @@
 				0,
 				0
 			],
-			"consecutiveFailures": 4,
+			"consecutiveFailures": 5,
 			"lastSuccess": "2026-12-03",
 			"lastCount": 0,
 			"lastCountDate": "2026-12-03",
@@ -2504,7 +2505,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 4,
+			"lastCount": 3,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:alpesjug": {
@@ -2768,7 +2769,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 3,
+			"lastCount": 5,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:paris-philosophy-cafe": {
@@ -3054,7 +3055,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 101,
+			"lastCount": 104,
 			"lastCountDate": "2026-12-07"
 		},
 		"luma-cal:softr-events": {
@@ -3084,7 +3085,7 @@
 			"consecutiveFailures": 0
 		},
 		"vivatech": {
-			"consecutiveFailures": 3,
+			"consecutiveFailures": 4,
 			"lastError": "HTTP 403"
 		},
 		"meetup:golang-paris": {
@@ -3901,7 +3902,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:grenoble-open-artificial-intelligence-meetup-group": {
@@ -4106,19 +4107,37 @@
 			"lastSuccess": "2026-12-07",
 			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
+		},
+		"meetup:generative-ai-nantes": {
+			"recentCounts": [
+				1
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-07",
+			"lastCount": 1,
+			"lastCountDate": "2026-12-07"
+		},
+		"luma-cal:sf-hackersquad": {
+			"recentCounts": [
+				5
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-07",
+			"lastCount": 5,
+			"lastCountDate": "2026-12-07"
 		}
 	},
 	"etags": {
 		"https://aieventlist.ai/feed.xml": {
-			"etag": "W/\"6b14e48b-19ed9\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:59 GMT"
+			"etag": "W/\"6b165013-1b125\"",
+			"lastModified": "Mon, 07 Dec 2026 06:20:03 GMT"
 		},
 		"https://aieventlist.ai/cities/paris/events.ics": {
-			"etag": "\"6b14e470-14b5\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:32 GMT"
+			"etag": "\"6b164ff9-17a5\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:37 GMT"
 		},
 		"https://agentconfs.com/feeds/all.ics": {
-			"etag": "\"9af316ff608cb0476455d14cb9809978\""
+			"etag": "\"15ab90a7eb681420ea10d504edb22010\""
 		},
 		"https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/data.json": {
 			"etag": "W/\"242010912ec8a33580bf7b8d96a28af619d1c0a6bbd82e307c5c06649dc960e4\""
@@ -4127,47 +4146,47 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://www.briefia.fr/meetups": {
-			"etag": "W/\"u9p4cgddej944g\""
+			"etag": "W/\"638b12971bd94d8cfaa91c4ed2874804\""
 		},
 		"https://toulouse-tech-hub.fr/": {
 			"etag": "W/\"6b159f81-a7a44\"",
 			"lastModified": "Sun, 06 Dec 2026 17:46:41 GMT"
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/paris/events/": {
-			"etag": "W/\"GmTq5e-F1WUQzJ1nCygfAyn2VVADN2l0\""
+			"etag": "W/\"dWLZSoQRKdRV1ZeFM4a_QeiG9ZSyyuFg\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lyon/events/": {
-			"etag": "W/\"vMaZhw6kIcdjLnTcrVNSwQOPVoSzCKam\""
+			"etag": "W/\"8rg7RbMKq3n6z4ktJ2EY3cwvEjQCw_YU\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/toulouse/events/": {
-			"etag": "W/\"EmMGFT-csyVXb176fKGPIul3AyZG1fX9\""
+			"etag": "W/\"8PGKjNky5gMVjLuGg6EwPWMnmu1Of4-s\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/marseille/events/": {
-			"etag": "W/\"01wU--ifJ7lnG9vVkdF9TKCnpgdU5iUs\""
+			"etag": "W/\"FzRTO5cEDdjGYM6QTznqCnh8JLNUwTJ-\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nice/events/": {
-			"etag": "W/\"M1mtdWvAV2FZ_n4g2FCcV8Hs1AjzScup\""
+			"etag": "W/\"4kI9uAOsV8MdP3_191k5_QxzuqMpea-K\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/bordeaux/events/": {
-			"etag": "W/\"mA8bp_W_j-oCBpaFWunSKR_Pokx2FNAA\""
+			"etag": "W/\"kseMuAN7r-ZVhqTtAaJPLnKiZq9bn2hh\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lille/events/": {
-			"etag": "W/\"_sG6P52LnQHLRsdhlJCBvr7atDfXtgwC\""
+			"etag": "W/\"yyiCiRPw4lkr1xSLTjZluz_Bi_r_AUvi\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nantes/events/": {
-			"etag": "W/\"Y1yquONkcYoEyB9capU5-CQMyvsSDdLZ\""
+			"etag": "W/\"7F-2a7tTHG3UD75qKG-MpMQx_0ENBM-9\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/rennes/events/": {
-			"etag": "W/\"CCE_aGtrPFxpn7QNFXRr8OW4qUfo-3uw\""
+			"etag": "W/\"Z4zcLFDmZEymjOS_imrrU5Sc8zBwQp5e\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/grenoble/events/": {
-			"etag": "W/\"r50QhXtuz2l0LmfP3Sd4d4TbBeO2gVsv\""
+			"etag": "W/\"Y-0WBBnyljKmSV6wnbljp5guj9_iwUBP\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/strasbourg/events/": {
-			"etag": "W/\"2NvKa6oPO1zWtSpNRg2CnOQNqEtt-8nR\""
+			"etag": "W/\"mX9_CITf255ocH6kcJkdus1FhvwfPIu3\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/montpellier/events/": {
-			"etag": "W/\"SyDX8fqPc2ucWqfiqHIRN1vWq3NJ19rK\""
+			"etag": "W/\"IAA18u-kW-teoRlj0t4tKXGqs8C_4IlS\""
 		}
 	},
 	"pageHashes": {

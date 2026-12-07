@@ -2297,7 +2297,8 @@
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:strasbourg-deep-learning-meetup",
-				"brainberg-fr"
+				"brainberg-fr",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -2619,11 +2620,12 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
+			"lastSeen": "2026-12-07",
 			"end": "2026-12-14",
 			"sources": [
 				"meetup:ai-first",
-				"brainberg-fr"
+				"brainberg-fr",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -2658,7 +2660,8 @@
 			"sources": [
 				"meetup:lyon-data-science",
 				"meetup:lyondatascience",
-				"brainberg-fr"
+				"brainberg-fr",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -8583,7 +8586,8 @@
 			"lastSeen": "2026-12-07",
 			"end": "2026-12-08",
 			"sources": [
-				"meetup:theproductcrew"
+				"meetup:theproductcrew",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -8725,7 +8729,8 @@
 				"meetup:paris-dataops",
 				"meetup:ai-agent-builders-paris-by-dataiku",
 				"brainberg-fr",
-				"createwith-paris"
+				"createwith-paris",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -10159,7 +10164,8 @@
 			"lastSeen": "2026-12-07",
 			"end": "2026-12-13",
 			"sources": [
-				"meetup:aumos-paris-ai-builders-open-source"
+				"meetup:aumos-paris-ai-builders-open-source",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -10271,7 +10277,9 @@
 			"end": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
-				"createwith-paris"
+				"createwith-paris",
+				"aieventlist-paris",
+				"aieventlist-europe"
 			],
 			"missingDays": 0
 		},
@@ -10531,7 +10539,8 @@
 			"lastSeen": "2026-12-07",
 			"end": "2026-12-07",
 			"sources": [
-				"luma-cal:nouvellemachine"
+				"luma-cal:nouvellemachine",
+				"luma-paris"
 			],
 			"missingDays": 0
 		},
@@ -12469,7 +12478,8 @@
 			"sources": [
 				"meetup:paris-ai-tech-talk",
 				"meetup:paris-ai",
-				"meetup:artificial-intelligence-meetup-paris"
+				"meetup:artificial-intelligence-meetup-paris",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -13399,10 +13409,11 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-12-06",
-			"lastSeen": "2026-12-06",
-			"end": "2026-12-08",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-09",
 			"sources": [
-				"eventbrite-nantes"
+				"eventbrite-nantes",
+				"brainberg-fr"
 			],
 			"missingDays": 0
 		},
@@ -13614,6 +13625,413 @@
 			"end": "2027-04-06",
 			"sources": [
 				"openagenda"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ai-webinar-diagrid-and-aws-durable-execution-for-agents-en-ligne-2026-12-09": {
+			"decision": "accepted",
+			"eventId": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
+			"firstSeen": "2026-12-04",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-09",
+			"sources": [
+				"meetup:paris-ai-tech-talk",
+				"meetup:paris-ai",
+				"meetup:artificial-intelligence-meetup-paris",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/let-s-talk-tech-building-and-managing-multi-agent-systems-paris-2026-12-15": {
+			"decision": "accepted",
+			"eventId": "let-s-talk-tech-building-and-managing-multi-agent-systems-paris-2026",
+			"firstSeen": "2026-11-26",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"meetup:paris-dataops",
+				"meetup:ai-agent-builders-paris-by-dataiku",
+				"brainberg-fr",
+				"createwith-paris",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ia-sante-mentale-strasbourg-2026-12-10": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-10",
+			"sources": [
+				"meetup:strasbourg-deep-learning-meetup",
+				"brainberg-fr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/make-an-agent-safer-to-operate-permissions-tests-and-traces-en-ligne-2026-12-13": {
+			"decision": "accepted",
+			"eventId": "make-an-agent-safer-to-operate-permissions-tests-and-traces-online-fr-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-13",
+			"sources": [
+				"meetup:aumos-paris-ai-builders-open-source",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:ai tech startup night london|2026-12-15": {
+			"decision": "rejected",
+			"reason": "abroad",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/token-optimisation-maitriser-son-budget-ia-en-ligne-2026-10-27": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-25",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-08",
+			"sources": [
+				"meetup:theproductcrew",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:aieventlist.ai/events/ai-tinkerers-paris-2027-01": {
+			"decision": "accepted",
+			"eventId": "ai-tinkerers-paris-demo-night-jan-18-2027-paris-2027",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-18",
+			"sources": [
+				"aitinkerers-paris",
+				"createwith-paris",
+				"aieventlist-paris",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:ai tinkerers demo night 18 januar|2027-01-18": {
+			"decision": "accepted",
+			"eventId": "ai-tinkerers-paris-demo-night-jan-18-2027-paris-2027",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-18",
+			"sources": [
+				"aitinkerers-paris",
+				"createwith-paris",
+				"aieventlist-paris",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/generative-ai-nantes/events/317670142": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-06",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-09",
+			"sources": [
+				"eventbrite-nantes",
+				"brainberg-fr"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/le-rendez-vous-des-ai-builders-14-hosted-by-ever-t-groupe-wold-paris-2026-12-14": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-14",
+			"sources": [
+				"meetup:ai-first",
+				"brainberg-fr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/aic-sw-dec08": {
+			"decision": "accepted",
+			"eventId": "better-together-with-base44-w-the-ai-collective-paris-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-14",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"t:better together base44 ai collective|2026-12-14": {
+			"decision": "accepted",
+			"eventId": "better-together-with-base44-w-the-ai-collective-paris-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-14",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/dirigeants-pharma-5-decisions-ia-critiques-pour-2027-en-ligne-2026-12-15": {
+			"decision": "accepted",
+			"eventId": "dirigeants-pharma-5-decisions-ia-critiques-pour-2027-online-fr-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2003669351969": {
+			"decision": "accepted",
+			"eventId": "dirigeants-pharma-5-decisions-ia-critiques-pour-2027-online-fr-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:dirigeants pharma decisions ia critiques|2026-12-15": {
+			"decision": "accepted",
+			"eventId": "dirigeants-pharma-5-decisions-ia-critiques-pour-2027-online-fr-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigueur-en-ligne-2026-12-19": {
+			"decision": "accepted",
+			"eventId": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-19",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2005599794976": {
+			"decision": "accepted",
+			"eventId": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-19",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:ia service droit gagner temps sans perdre rigueur|2026-12-19": {
+			"decision": "accepted",
+			"eventId": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-19",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-en-ligne-2027-01-06": {
+			"decision": "accepted",
+			"eventId": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-06",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2004218699081": {
+			"decision": "accepted",
+			"eventId": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-06",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:bootcamp 26 semaines apprendre ia entreprendre|2027-01-06": {
+			"decision": "accepted",
+			"eventId": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-06",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/bootcamp-26-semaines-pour-apprendre-l-ia-en-ligne-2027-01-06": {
+			"decision": "accepted",
+			"eventId": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-06",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2004218644919": {
+			"decision": "accepted",
+			"eventId": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-06",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:bootcamp 26 semaines apprendre ia|2027-01-06": {
+			"decision": "accepted",
+			"eventId": "bootcamp-26-semaines-pour-apprendre-l-ia-et-entreprendre-online-fr-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-01-06",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/ync2n2fn": {
+			"decision": "accepted",
+			"eventId": "elevate-hub-france-ia-x-scaleway-paris-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-02-04",
+			"sources": [
+				"luma-cal:hub-france-ia"
+			],
+			"missingDays": 0
+		},
+		"t:elevate hub ia scaleway|2027-02-04": {
+			"decision": "accepted",
+			"eventId": "elevate-hub-france-ia-x-scaleway-paris-2027",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2027-02-04",
+			"sources": [
+				"luma-cal:hub-france-ia"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/ksug-in/events/317733797": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-10",
+			"sources": [
+				"meetup:ksug-in"
+			],
+			"missingDays": 0
+		},
+		"t:free isovalent ckne mock exam emea 10th dec 10am 11 30am cet|2026-12-10": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-10",
+			"sources": [
+				"meetup:ksug-in"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/ksug-in/events/317733761": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"meetup:ksug-in"
+			],
+			"missingDays": 0
+		},
+		"t:free isovalent ckne mock exam apac 15th dec 1pm 30pm aedt|2026-12-15": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-15",
+			"sources": [
+				"meetup:ksug-in"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ai-tinkerers-seattle-ai-for-science-protein-design-bioinformatics-and-lab-automation-seatt": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-10",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/ai-4r7k": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-10",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:ai tinkerers seattle ai science protein design bioinformatics lab automation seattle dec|2026-12-10": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-10",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/9wlk09b2": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-11",
+			"sources": [
+				"luma-paris",
+				"luma-cal:cal-TuVMkyvAzpvdxMP"
+			],
+			"missingDays": 0
+		},
+		"t:makermaker ai neurips friday drinks bites|2026-12-11": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-07",
+			"lastSeen": "2026-12-07",
+			"end": "2026-12-11",
+			"sources": [
+				"luma-paris",
+				"luma-cal:cal-TuVMkyvAzpvdxMP"
 			],
 			"missingDays": 0
 		}
