@@ -21,147 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "adopt-ai-grand-palais-paris-2026",
-    "title": "Adopt AI Grand Palais",
-    "date": "2026-12-03",
-    "endDate": "2026-12-04",
-    "city": "Paris",
-    "venue": "Paris, France",
-    "format": "Conference",
-    "topics": [
-      "AI",
-      "Enterprise AI"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://agentconfs.com/events/adopt-ai-grand-palais-2026",
-    "source": "agentconfs.com",
-    "blurb": "Adopt AI event at the Grand Palais in Paris, organised by Artefact.",
-    "blurb_en": "Adopt AI event at the Grand Palais in Paris, organised by Artefact.",
-    "blurb_fr": "Événement Adopt AI au Grand Palais à Paris, organisé par Artefact.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "analyticsclub-jobexpo-virtual-business-data-technology-job-e-online-fr-2026",
-    "title": "AnalyticsCLUB JobExpo Virtual Business, Data & Technology Job Expo",
-    "date": "2026-12-04",
-    "time": "11:00–14:00",
-    "city": "Online (FR)",
-    "format": "Networking",
-    "topics": [
-      "Data jobs"
-    ],
-    "organiser": "Analytics.Club Paris",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ac-cdg/events/317426416/",
-    "source": "Meetup",
-    "blurb": "Virtual monthly job fair run by the Analytics.Club community for business, data and technology professionals.",
-    "blurb_en": "Virtual monthly job fair run by the Analytics.Club community for business, data and technology professionals.",
-    "blurb_fr": "Salon de l'emploi virtuel mensuel de la communauté Analytics.Club pour les métiers de la data, du business et de la tech.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "automatic-lunch-webinar-ep-0-let-s-lunch-with-nod-oss-person-paris-2026",
-    "title": "Automatic Lunch Webinar - Ep 0 - Let's Lunch with Nod (OSS Personal n8n AI Agent Assistant)",
-    "date": "2026-12-04",
-    "time": "13:00–14:00",
-    "city": "Paris",
-    "format": "Webinar",
-    "topics": [
-      "AI agents",
-      "Automation",
-      "n8n"
-    ],
-    "organiser": "n8n Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/n8n-v1ho",
-    "source": "Luma",
-    "blurb": "Webinar by n8n Community Events presenting an open-source personal AI agent assistant built with n8n.",
-    "blurb_en": "Webinar by n8n Community Events presenting an open-source personal AI agent assistant built with n8n.",
-    "blurb_fr": "Webinaire de n8n Community Events présentant un assistant personnel open source fondé sur un agent IA construit avec n8n.",
-    "firstSeen": "2026-11-23"
-  },
-  {
-    "id": "beyond-ai-readiness-architecting-the-intelligent-enterprise--paris-2026",
-    "title": "Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)",
-    "date": "2026-12-04",
-    "time": "10:00–11:00",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "Enterprise AI"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-sw-ai-ready-2",
-    "source": "Luma",
-    "blurb": "The AI Collective event in Paris on architecting the intelligent enterprise beyond AI readiness.",
-    "blurb_en": "The AI Collective event in Paris on architecting the intelligent enterprise beyond AI readiness.",
-    "blurb_fr": "Événement de The AI Collective à Paris sur la conception de l'entreprise intelligente, au-delà de la préparation à l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "comment-deployer-l-ia-facilement-en-entreprise-toulouse-2026",
-    "title": "Comment déployer l’IA facilement en entreprise",
-    "date": "2026-12-04",
-    "time": "09:30–11:00",
-    "city": "Toulouse",
-    "venue": "HarryCow, 13 Rue Sainte-Ursule, 31000 Toulouse, France",
-    "format": "Meetup",
-    "topics": [
-      "Enterprise AI"
-    ],
-    "organiser": "HarryCow Coworking Toulouse",
-    "cost": "Free",
-    "url": "https://www.meetup.com/meetup-harrycow-coworking-toulouse/events/317299593/",
-    "source": "Meetup",
-    "blurb": "Free morning session in Toulouse on practical ways to deploy AI in companies, with case studies and a local support team.",
-    "blurb_en": "Free morning session in Toulouse on practical ways to deploy AI in companies, with case studies and a local support team.",
-    "blurb_fr": "Matinée gratuite à Toulouse sur le déploiement concret de l'IA en entreprise, avec cas pratiques et équipe d'accompagnement locale.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "ctrl-sound-ai-for-sound-and-creative-technologies-workshop-paris-2026",
-    "title": "CTRL+SOUND: AI for Sound and Creative Technologies Workshop",
-    "date": "2026-12-04",
-    "city": "Paris",
-    "venue": "Ircam, 1 Place Igor Stravinsky, Paris, 75004",
-    "format": "Workshop",
-    "topics": [
-      "Audio AI",
-      "Neural audio"
-    ],
-    "organiser": "hi-paris.fr",
-    "cost": "Not listed",
-    "url": "https://hi-paris.fr/event/ctrlsound-ai-for-sound-and-creative-technologies-workshop/",
-    "source": "Hi! PARIS",
-    "blurb": "CTRL+SOUND at Ircam: hands-on workshops, keynotes and a poster session on AI for sound and creative technologies.",
-    "blurb_en": "CTRL+SOUND at Ircam: hands-on workshops, keynotes and a poster session on AI for sound and creative technologies.",
-    "blurb_fr": "CTRL+SOUND à l'Ircam : ateliers pratiques, conférences et session de posters sur l'IA pour le son et les technologies créatives.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "petit-dejeuner-des-leaders-de-l-ia-paris-2026",
-    "title": "Petit-déjeuner des leaders de l’IA",
-    "date": "2026-12-04",
-    "time": "07:30–09:00",
-    "city": "Paris",
-    "venue": "33 Rue Jean Goujon, Paris",
-    "format": "Networking",
-    "topics": [
-      "AI leadership",
-      "Networking"
-    ],
-    "organiser": "Personal",
-    "cost": "Not listed",
-    "url": "https://luma.com/fzdg7j38",
-    "source": "Luma",
-    "blurb": "A breakfast gathering in Paris for leaders working on AI.",
-    "blurb_en": "A breakfast gathering in Paris for leaders working on AI.",
-    "blurb_fr": "Petit-déjeuner de rencontre à Paris pour les responsables travaillant sur l'IA.",
-    "firstSeen": "2026-11-30"
-  },
-  {
     "id": "ahead-of-time-a-hackathon-by-mistral-and-clickhouse-paris-2026",
     "title": "Ahead of Time: A Hackathon by Mistral and ClickHouse",
     "date": "2026-12-05",
@@ -875,6 +734,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "agents-alignment-aperitifs-researchers-builders-happy-hour-n-paris-2026",
+    "title": "Agents, Alignment & Apéritifs: Researchers & Builders Happy Hour @ NeurIPS 2026",
+    "date": "2026-12-09",
+    "time": "18:30–21:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "AI agents",
+      "AI alignment",
+      "Networking"
+    ],
+    "organiser": "Innodata Inc.",
+    "cost": "Not listed",
+    "url": "https://luma.com/5seeti67",
+    "source": "Luma",
+    "blurb": "Informal evening in Paris for AI researchers and builders, hosted by Innodata Inc. and tied to NeurIPS 2026.",
+    "blurb_en": "Informal evening in Paris for AI researchers and builders, hosted by Innodata Inc. and tied to NeurIPS 2026.",
+    "blurb_fr": "Soirée informelle à Paris pour chercheurs et développeurs en IA, organisée par Innodata Inc. autour de NeurIPS 2026.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
     "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
     "date": "2026-12-09",
@@ -1532,6 +1412,27 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "the-alignment-table-an-evening-with-ai-research-industry-lea-paris-2026",
+    "title": "The Alignment Table: An Evening with AI Research & Industry Leaders",
+    "date": "2026-12-10",
+    "time": "18:30–21:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "AI alignment",
+      "AI research",
+      "Networking"
+    ],
+    "organiser": "Innodata Inc.",
+    "cost": "Not listed",
+    "url": "https://luma.com/3zra4eda",
+    "source": "Luma",
+    "blurb": "Evening gathering in Paris bringing together AI research and industry leaders, hosted by Innodata Inc.",
+    "blurb_en": "Evening gathering in Paris bringing together AI research and industry leaders, hosted by Innodata Inc.",
+    "blurb_fr": "Rencontre en soirée à Paris réunissant chercheurs en IA et acteurs de l'industrie, organisée par Innodata Inc.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "vibin-out-mornin-ai-collective-stamford-w-the-ai-collective-paris-2026",
     "title": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
     "date": "2026-12-10",
@@ -1611,6 +1512,27 @@
     "blurb_en": "A two-day festival at Le Garage Moderne in Bordeaux covering data and digital topics through workshops, talks and performances.",
     "blurb_fr": "Festival de deux jours au Garage Moderne à Bordeaux, autour de la data et du numérique, avec ateliers, conférences et performances.",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "demo-day-decouvrez-les-projets-de-nos-apprenants-lyon-2026",
+    "title": "Demo Day : Découvrez les projets de nos apprenants",
+    "date": "2026-12-11",
+    "city": "Lyon",
+    "venue": "Le Wagon Lyon, 20 rue des capucins",
+    "format": "Workshop",
+    "topics": [
+      "Data analytics",
+      "Data science",
+      "AI projects"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/demo-day-decouvrez-les-projets-de-nos-apprenants-tickets-2006112757260",
+    "source": "Eventbrite",
+    "blurb": "Demo day in Lyon where learners present data analytics and data science and AI projects built over their last two weeks.",
+    "blurb_en": "Demo day in Lyon where learners present data analytics and data science and AI projects built over their last two weeks.",
+    "blurb_fr": "Présentation à Lyon des projets réalisés en deux semaines par les apprenants en data analytics, data science et IA.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "demo-day-decouvrez-les-projets-finaux-de-nos-apprenants-bordeaux-2026",
@@ -1716,6 +1638,26 @@
     "firstSeen": "2026-11-27"
   },
   {
+    "id": "human-agency-in-the-age-of-ai-w-the-ai-collective-paris-2026",
+    "title": "Human Agency in The Age of AI (w/ The AI Collective)",
+    "date": "2026-12-12",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI and society",
+      "Human agency"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-ha-11-12",
+    "source": "Luma",
+    "blurb": "Paris event on the role of people in the age of AI, organised by The AI Collective.",
+    "blurb_en": "Paris event on the role of people in the age of AI, organised by The AI Collective.",
+    "blurb_fr": "Événement à Paris sur le rôle de l'humain à l'ère de l'IA, organisé par The AI Collective.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "neurips-26-artifacts-as-data-x-weight-space-labs-x-latent-le-paris-2026",
     "title": "NeurIPS '26 Artifacts As Data x Weight Space Labs x Latent Levers",
     "date": "2026-12-12",
@@ -1756,6 +1698,26 @@
     "blurb_en": "Workshop in Paris on the foundations of LLM post-training in changing environments, part of NeurIPS 2026.",
     "blurb_fr": "Atelier à Paris sur les fondements du post-entraînement des LLM dans des environnements changeants, dans le cadre de NeurIPS 2026.",
     "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "open-vs-closed-who-owns-the-future-of-ai-w-the-ai-collective-paris-2026",
+    "title": "Open vs Closed: Who Owns the Future of AI? (w/ The AI Collective)",
+    "date": "2026-12-12",
+    "time": "08:00–10:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Open source AI",
+      "AI governance"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-na-12-12",
+    "source": "Luma",
+    "blurb": "Paris event on whether open or closed AI will shape its future, organised by The AI Collective.",
+    "blurb_en": "Paris event on whether open or closed AI will shape its future, organised by The AI Collective.",
+    "blurb_fr": "Événement parisien sur la question de savoir si l'IA ouverte ou fermée façonnera son avenir, organisé par The AI Collective.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "paris-ai-hackathon-paris-2026",
@@ -3490,6 +3452,26 @@
     "firstSeen": "2026-11-27"
   },
   {
+    "id": "concilier-transformation-des-metiers-et-sante-mentale-a-l-er-other-france-2027",
+    "title": "Concilier transformation des métiers et santé mentale à l'ère de l'IA",
+    "date": "2027-02-18",
+    "time": "09:00–10:30",
+    "city": "Other France",
+    "format": "Meetup",
+    "topics": [
+      "AI and work",
+      "Mental health"
+    ],
+    "organiser": "Meetup IA Nancy",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ianancy/events/317733725/",
+    "source": "Meetup",
+    "blurb": "Short talk and discussion by a work psychologist on how generative AI affects work and mental health, organised by Meetup IA Nancy.",
+    "blurb_en": "Short talk and discussion by a work psychologist on how generative AI affects work and mental health, organised by Meetup IA Nancy.",
+    "blurb_fr": "Intervention de 25 minutes, suivie d'un échange, sur les effets de l'IA générative au travail et sur la santé mentale, organisée par Meetup IA Nancy.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "les-cafes-ia-a-l-universite-de-rennes-rennes-2027-2027-02-18",
     "title": "Les Cafés IA à l'Université de Rennes",
     "date": "2027-02-18",
@@ -3883,5 +3865,25 @@
     "blurb_en": "EDBT/ICDT 2027, a database research conference held in Lille in April 2027.",
     "blurb_fr": "Conférence de recherche sur les bases de données EDBT/ICDT 2027, qui se tiendra à Lille en avril 2027.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "devoxx-france-2027-paris-2027",
+    "title": "Devoxx France 2027",
+    "date": "2027-04-07",
+    "endDate": "2027-04-09",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "Software development"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/devoxx-france-2027",
+    "source": "agentconfs.com",
+    "blurb": "Developer conference in Paris, scheduled for 7 April 2027.",
+    "blurb_en": "Developer conference in Paris, scheduled for 7 April 2027.",
+    "blurb_fr": "Conférence pour développeurs à Paris, prévue le 7 avril 2027.",
+    "firstSeen": "2026-12-08"
   }
 ]

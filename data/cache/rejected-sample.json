@@ -37,12 +37,21 @@
 			]
 		},
 		{
-			"kept": "AI Tinkerers Paris: Data Analytics",
-			"merged": "Data Analytics",
-			"date": "2026-12-07",
+			"kept": "Data Analytics",
+			"merged": "AI Tinkerers Paris: Data Analytics",
+			"date": "2026-12-08",
 			"sources": [
-				"agentconfs",
-				"aitinkerers-paris"
+				"aitinkerers-paris",
+				"luma-cal:bond-paris"
+			]
+		},
+		{
+			"kept": "Data Analytics",
+			"merged": "AI Tinkerers Paris: Data Analytics",
+			"date": "2026-12-08",
+			"sources": [
+				"aitinkerers-paris",
+				"luma-cal:cal-qFg6R8OBKsMjMhr"
 			]
 		},
 		{
@@ -118,11 +127,11 @@
 			]
 		},
 		{
-			"kept": "AI Tinkerers Paris: Data Analytics",
+			"kept": "Data Analytics",
 			"merged": "Data Analytics — AI Tinkerers Paris",
-			"date": "2026-12-07",
+			"date": "2026-12-08",
 			"sources": [
-				"agentconfs",
+				"aitinkerers-paris",
 				"createwith-paris"
 			]
 		},

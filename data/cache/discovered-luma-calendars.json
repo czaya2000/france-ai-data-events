@@ -343,6 +343,14 @@
 			"via": "luma-cal:neo4j",
 			"firstSeen": "2026-12-07",
 			"trust": "noisy"
+		},
+		"cal-GDBcWDG1CnDfU7M": {
+			"name": "Innodata Inc.",
+			"slug": "innodata",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-08",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -540,6 +548,16 @@
 		"n8n-pof1": "cal-rKZGvZjZWgFjKWW",
 		"neo4j-dk70": "cal-tub6kla7iESXM8q",
 		"sf-2pgv": "cal-S7gDcd9Akzu62RD",
-		"zw9ciuhc": "cal-4x6MWEhsV03GNs8"
+		"zw9ciuhc": "cal-4x6MWEhsV03GNs8",
+		"5seeti67": "cal-GDBcWDG1CnDfU7M",
+		"qpfv3vwq": "cal-5QALGbpeLcvA6dg",
+		"aic-na-12-12": "cal-E74MDlDKBaeAwXK",
+		"aic-ha-11-12": "cal-E74MDlDKBaeAwXK",
+		"clickh-xsfr": "cal-gmMOid1Rsqc3Hih",
+		"rw5088ly": "cal-gmMOid1Rsqc3Hih",
+		"sjlte6rf": "cal-gmMOid1Rsqc3Hih",
+		"c3coavvj": "cal-gmMOid1Rsqc3Hih",
+		"5skuoir5": "cal-gmMOid1Rsqc3Hih",
+		"neo4j-zays": "cal-tub6kla7iESXM8q"
 	}
 }

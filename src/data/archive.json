@@ -2828,6 +2828,27 @@
     "firstSeen": "2026-11-30"
   },
   {
+    "id": "adopt-ai-grand-palais-paris-2026",
+    "title": "Adopt AI Grand Palais",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Enterprise AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/adopt-ai-grand-palais-2026",
+    "source": "agentconfs.com",
+    "blurb": "Adopt AI event at the Grand Palais in Paris, organised by Artefact.",
+    "blurb_en": "Adopt AI event at the Grand Palais in Paris, organised by Artefact.",
+    "blurb_fr": "Événement Adopt AI au Grand Palais à Paris, organisé par Artefact.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "ai-marketing-night-12-paris-2026",
     "title": "AI Marketing Night #12",
     "date": "2026-12-03",
@@ -3258,5 +3279,125 @@
     "blurb_en": "Session in Cholet on how AI agents can act on the web and carry out tasks in business tools.",
     "blurb_fr": "Séance à Cholet sur la façon dont les agents IA agissent sur le web et réalisent des tâches dans les outils professionnels.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "analyticsclub-jobexpo-virtual-business-data-technology-job-e-online-fr-2026",
+    "title": "AnalyticsCLUB JobExpo Virtual Business, Data & Technology Job Expo",
+    "date": "2026-12-04",
+    "time": "11:00–14:00",
+    "city": "Online (FR)",
+    "format": "Networking",
+    "topics": [
+      "Data jobs"
+    ],
+    "organiser": "Analytics.Club Paris",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ac-cdg/events/317426416/",
+    "source": "Meetup",
+    "blurb": "Virtual monthly job fair run by the Analytics.Club community for business, data and technology professionals.",
+    "blurb_en": "Virtual monthly job fair run by the Analytics.Club community for business, data and technology professionals.",
+    "blurb_fr": "Salon de l'emploi virtuel mensuel de la communauté Analytics.Club pour les métiers de la data, du business et de la tech.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "automatic-lunch-webinar-ep-0-let-s-lunch-with-nod-oss-person-paris-2026",
+    "title": "Automatic Lunch Webinar - Ep 0 - Let's Lunch with Nod (OSS Personal n8n AI Agent Assistant)",
+    "date": "2026-12-04",
+    "time": "13:00–14:00",
+    "city": "Paris",
+    "format": "Webinar",
+    "topics": [
+      "AI agents",
+      "Automation",
+      "n8n"
+    ],
+    "organiser": "n8n Community Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/n8n-v1ho",
+    "source": "Luma",
+    "blurb": "Webinar by n8n Community Events presenting an open-source personal AI agent assistant built with n8n.",
+    "blurb_en": "Webinar by n8n Community Events presenting an open-source personal AI agent assistant built with n8n.",
+    "blurb_fr": "Webinaire de n8n Community Events présentant un assistant personnel open source fondé sur un agent IA construit avec n8n.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "beyond-ai-readiness-architecting-the-intelligent-enterprise--paris-2026",
+    "title": "Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)",
+    "date": "2026-12-04",
+    "time": "10:00–11:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Enterprise AI"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-sw-ai-ready-2",
+    "source": "Luma",
+    "blurb": "The AI Collective event in Paris on architecting the intelligent enterprise beyond AI readiness.",
+    "blurb_en": "The AI Collective event in Paris on architecting the intelligent enterprise beyond AI readiness.",
+    "blurb_fr": "Événement de The AI Collective à Paris sur la conception de l'entreprise intelligente, au-delà de la préparation à l'IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "comment-deployer-l-ia-facilement-en-entreprise-toulouse-2026",
+    "title": "Comment déployer l’IA facilement en entreprise",
+    "date": "2026-12-04",
+    "time": "09:30–11:00",
+    "city": "Toulouse",
+    "venue": "HarryCow, 13 Rue Sainte-Ursule, 31000 Toulouse, France",
+    "format": "Meetup",
+    "topics": [
+      "Enterprise AI"
+    ],
+    "organiser": "HarryCow Coworking Toulouse",
+    "cost": "Free",
+    "url": "https://www.meetup.com/meetup-harrycow-coworking-toulouse/events/317299593/",
+    "source": "Meetup",
+    "blurb": "Free morning session in Toulouse on practical ways to deploy AI in companies, with case studies and a local support team.",
+    "blurb_en": "Free morning session in Toulouse on practical ways to deploy AI in companies, with case studies and a local support team.",
+    "blurb_fr": "Matinée gratuite à Toulouse sur le déploiement concret de l'IA en entreprise, avec cas pratiques et équipe d'accompagnement locale.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ctrl-sound-ai-for-sound-and-creative-technologies-workshop-paris-2026",
+    "title": "CTRL+SOUND: AI for Sound and Creative Technologies Workshop",
+    "date": "2026-12-04",
+    "city": "Paris",
+    "venue": "Ircam, 1 Place Igor Stravinsky, Paris, 75004",
+    "format": "Workshop",
+    "topics": [
+      "Audio AI",
+      "Neural audio"
+    ],
+    "organiser": "hi-paris.fr",
+    "cost": "Not listed",
+    "url": "https://hi-paris.fr/event/ctrlsound-ai-for-sound-and-creative-technologies-workshop/",
+    "source": "Hi! PARIS",
+    "blurb": "CTRL+SOUND at Ircam: hands-on workshops, keynotes and a poster session on AI for sound and creative technologies.",
+    "blurb_en": "CTRL+SOUND at Ircam: hands-on workshops, keynotes and a poster session on AI for sound and creative technologies.",
+    "blurb_fr": "CTRL+SOUND à l'Ircam : ateliers pratiques, conférences et session de posters sur l'IA pour le son et les technologies créatives.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "petit-dejeuner-des-leaders-de-l-ia-paris-2026",
+    "title": "Petit-déjeuner des leaders de l’IA",
+    "date": "2026-12-04",
+    "time": "07:30–09:00",
+    "city": "Paris",
+    "venue": "33 Rue Jean Goujon, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI leadership",
+      "Networking"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/fzdg7j38",
+    "source": "Luma",
+    "blurb": "A breakfast gathering in Paris for leaders working on AI.",
+    "blurb_en": "A breakfast gathering in Paris for leaders working on AI.",
+    "blurb_fr": "Petit-déjeuner de rencontre à Paris pour les responsables travaillant sur l'IA.",
+    "firstSeen": "2026-11-30"
   }
 ]
