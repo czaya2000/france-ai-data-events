@@ -351,6 +351,38 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-12-08",
 			"trust": "noisy"
+		},
+		"cal-9oye7cKhDzhWmCn": {
+			"name": "General Data",
+			"slug": "generaldata",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-09",
+			"trust": "noisy"
+		},
+		"cal-TkcoSrJzwXc0OoH": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-09",
+			"trust": "noisy"
+		},
+		"cal-nmlSbgrgUcSc38s": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-09",
+			"trust": "noisy"
+		},
+		"cal-TGRR1z2dD6rXSHT": {
+			"name": "Clay Clubs",
+			"slug": "clayclubs",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-09",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -558,6 +590,16 @@
 		"sjlte6rf": "cal-gmMOid1Rsqc3Hih",
 		"c3coavvj": "cal-gmMOid1Rsqc3Hih",
 		"5skuoir5": "cal-gmMOid1Rsqc3Hih",
-		"neo4j-zays": "cal-tub6kla7iESXM8q"
+		"neo4j-zays": "cal-tub6kla7iESXM8q",
+		"4muvbjcl": "cal-9oye7cKhDzhWmCn",
+		"yg2jx1jd": "cal-TkcoSrJzwXc0OoH",
+		"xsexxkma": "cal-nmlSbgrgUcSc38s",
+		"rdfpoexp": "cal-TGRR1z2dD6rXSHT",
+		"aic-si-12-12": "cal-E74MDlDKBaeAwXK",
+		"aic-berlin-xmas-2026": "cal-E74MDlDKBaeAwXK",
+		"aic-ch-12-19": "cal-E74MDlDKBaeAwXK",
+		"clickh-j96d": "cal-gmMOid1Rsqc3Hih",
+		"clickh-0x14": "cal-gmMOid1Rsqc3Hih",
+		"neo4j-36cq": "cal-tub6kla7iESXM8q"
 	}
 }

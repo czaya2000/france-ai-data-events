@@ -28,30 +28,12 @@
 			]
 		},
 		{
-			"kept": "Labelia - Meetup #4 : Amortizing Label Shift in Tabular Foundation Models",
-			"merged": "Meetup Labelia #4 : Amortizing Label Shift in Tabular Foundation Models",
+			"kept": "Labelia - Meetup #4: Learning from Unlabeled Test Data in Tabular Prediction",
+			"merged": "Meetup Labelia #4: Learning from Unlabeled Test Data in Tabular Prediction",
 			"date": "2026-12-17",
 			"sources": [
 				"meetup:data-science-responsable-et-de-confiance",
 				"luma-cal:datacraft"
-			]
-		},
-		{
-			"kept": "Data Analytics",
-			"merged": "AI Tinkerers Paris: Data Analytics",
-			"date": "2026-12-08",
-			"sources": [
-				"aitinkerers-paris",
-				"luma-cal:bond-paris"
-			]
-		},
-		{
-			"kept": "Data Analytics",
-			"merged": "AI Tinkerers Paris: Data Analytics",
-			"date": "2026-12-08",
-			"sources": [
-				"aitinkerers-paris",
-				"luma-cal:cal-qFg6R8OBKsMjMhr"
 			]
 		},
 		{
@@ -60,6 +42,15 @@
 			"date": "2026-12-10",
 			"sources": [
 				"meetup:nantes-java-user-group",
+				"brainberg-fr"
+			]
+		},
+		{
+			"kept": "Labelia - Meetup #4: Learning from Unlabeled Test Data in Tabular Prediction",
+			"merged": "Labelia - Meetup #4 : Amortizing Label Shift in Tabular Foundation Models",
+			"date": "2026-12-17",
+			"sources": [
+				"meetup:data-science-responsable-et-de-confiance",
 				"brainberg-fr"
 			]
 		},
@@ -127,15 +118,6 @@
 			]
 		},
 		{
-			"kept": "Data Analytics",
-			"merged": "Data Analytics — AI Tinkerers Paris",
-			"date": "2026-12-08",
-			"sources": [
-				"aitinkerers-paris",
-				"createwith-paris"
-			]
-		},
-		{
 			"kept": "AI for Chip Design @NeurIPS",
 			"merged": "AI for Chip Design at NeurIPS 2026",
 			"date": "2026-12-12",
@@ -168,6 +150,15 @@
 			"date": "2026-12-17",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
+				"createwith-paris"
+			]
+		},
+		{
+			"kept": "Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en production",
+			"merged": "AI Agents Meetup #2: What Works (and What Breaks) in Production",
+			"date": "2027-01-14",
+			"sources": [
+				"luma-cal:datacraft",
 				"createwith-paris"
 			]
 		}

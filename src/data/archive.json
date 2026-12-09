@@ -3399,5 +3399,108 @@
     "blurb_en": "A breakfast gathering in Paris for leaders working on AI.",
     "blurb_fr": "Petit-déjeuner de rencontre à Paris pour les responsables travaillant sur l'IA.",
     "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "ahead-of-time-a-hackathon-by-mistral-and-clickhouse-paris-2026",
+    "title": "Ahead of Time: A Hackathon by Mistral and ClickHouse",
+    "date": "2026-12-05",
+    "time": "09:00–19:30",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "Hackathon",
+      "LLM",
+      "Analytics"
+    ],
+    "organiser": "ClickHouse Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/clickh-mistral-hack-paris",
+    "source": "Luma",
+    "blurb": "Hackathon in Paris organised by ClickHouse together with Mistral.",
+    "blurb_en": "Hackathon in Paris organised by ClickHouse together with Mistral.",
+    "blurb_fr": "Hackathon à Paris organisé par ClickHouse en partenariat avec Mistral.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "deployer-une-ia-souveraine-strasbourg-2026",
+    "title": "Déployer une IA souveraine",
+    "date": "2026-12-05",
+    "time": "10:00–12:00",
+    "city": "Strasbourg",
+    "venue": "Digital Village Strasbourg, 7 Cr des Cigarières, 67000 Strasbourg, France",
+    "format": "Meetup",
+    "topics": [
+      "LLM",
+      "Kubernetes",
+      "Sovereign AI"
+    ],
+    "organiser": "IA Strasbourg (ex Deep Learning)",
+    "cost": "Free",
+    "url": "https://www.meetup.com/strasbourg-deep-learning-meetup/events/317327039/",
+    "source": "Meetup",
+    "blurb": "IA Strasbourg talk on deploying a sovereign LLM on Kubernetes, covering GPUs, costs, latency and data privacy.",
+    "blurb_en": "IA Strasbourg talk on deploying a sovereign LLM on Kubernetes, covering GPUs, costs, latency and data privacy.",
+    "blurb_fr": "Intervention d'IA Strasbourg sur le déploiement d'un LLM souverain sur Kubernetes : GPU, coûts, latence et confidentialité.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ea-summit-paris-2026-paris-2026",
+    "title": "EA Summit: Paris 2026",
+    "date": "2026-12-05",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "Effective altruism"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/ea-summit-paris-2026",
+    "source": "agentconfs.com",
+    "blurb": "EA Summit Paris 2026, an effective altruism conference in Paris.",
+    "blurb_en": "EA Summit Paris 2026, an effective altruism conference in Paris.",
+    "blurb_fr": "EA Summit Paris 2026, conférence sur l'altruisme efficace organisée à Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "frontier-ai-live-what-changed-this-month-and-what-holds-up-paris-2026",
+    "title": "Frontier AI, live: what changed this month and what holds up",
+    "date": "2026-12-05",
+    "time": "12:00–13:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Frontier AI",
+      "LLM"
+    ],
+    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317491577/",
+    "source": "Meetup",
+    "blurb": "A live session in Paris reviewing recent frontier AI results and testing one claim on open models.",
+    "blurb_en": "A live session in Paris reviewing recent frontier AI results and testing one claim on open models.",
+    "blurb_fr": "Session en direct à Paris pour analyser des résultats récents de l'IA de pointe et tester une affirmation sur des modèles ouverts.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "masterclass-talenvia-the-skills-you-need-in-a-world-of-ai-paris-2026",
+    "title": "Masterclass Talenvia : The Skills You Need in a World of AI",
+    "date": "2026-12-05",
+    "time": "14:30–18:00",
+    "city": "Paris",
+    "venue": "EF Office, 5 Avenue de Provence",
+    "format": "Workshop",
+    "topics": [
+      "Career",
+      "AI skills"
+    ],
+    "organiser": "Talenvia",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/masterclass-talenvia-the-skills-you-need-in-a-world-of-ai-tickets-2004609153942",
+    "source": "Eventbrite",
+    "blurb": "Talenvia masterclass in Paris on the personal skills that matter in a world shaped by AI.",
+    "blurb_en": "Talenvia masterclass in Paris on the personal skills that matter in a world shaped by AI.",
+    "blurb_fr": "Masterclass Talenvia à Paris sur les compétences personnelles qui comptent dans un monde transformé par l'IA.",
+    "firstSeen": "2026-11-21"
   }
 ]

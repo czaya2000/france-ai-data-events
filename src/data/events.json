@@ -21,68 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "ahead-of-time-a-hackathon-by-mistral-and-clickhouse-paris-2026",
-    "title": "Ahead of Time: A Hackathon by Mistral and ClickHouse",
-    "date": "2026-12-05",
-    "time": "09:00–19:30",
-    "city": "Paris",
-    "format": "Workshop",
-    "topics": [
-      "Hackathon",
-      "LLM",
-      "Analytics"
-    ],
-    "organiser": "ClickHouse Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/clickh-mistral-hack-paris",
-    "source": "Luma",
-    "blurb": "Hackathon in Paris organised by ClickHouse together with Mistral.",
-    "blurb_en": "Hackathon in Paris organised by ClickHouse together with Mistral.",
-    "blurb_fr": "Hackathon à Paris organisé par ClickHouse en partenariat avec Mistral.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "deployer-une-ia-souveraine-strasbourg-2026",
-    "title": "Déployer une IA souveraine",
-    "date": "2026-12-05",
-    "time": "10:00–12:00",
-    "city": "Strasbourg",
-    "venue": "Digital Village Strasbourg, 7 Cr des Cigarières, 67000 Strasbourg, France",
-    "format": "Meetup",
-    "topics": [
-      "LLM",
-      "Kubernetes",
-      "Sovereign AI"
-    ],
-    "organiser": "IA Strasbourg (ex Deep Learning)",
-    "cost": "Free",
-    "url": "https://www.meetup.com/strasbourg-deep-learning-meetup/events/317327039/",
-    "source": "Meetup",
-    "blurb": "IA Strasbourg talk on deploying a sovereign LLM on Kubernetes, covering GPUs, costs, latency and data privacy.",
-    "blurb_en": "IA Strasbourg talk on deploying a sovereign LLM on Kubernetes, covering GPUs, costs, latency and data privacy.",
-    "blurb_fr": "Intervention d'IA Strasbourg sur le déploiement d'un LLM souverain sur Kubernetes : GPU, coûts, latence et confidentialité.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "ea-summit-paris-2026-paris-2026",
-    "title": "EA Summit: Paris 2026",
-    "date": "2026-12-05",
-    "city": "Paris",
-    "venue": "Paris, France",
-    "format": "Conference",
-    "topics": [
-      "Effective altruism"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://agentconfs.com/events/ea-summit-paris-2026",
-    "source": "agentconfs.com",
-    "blurb": "EA Summit Paris 2026, an effective altruism conference in Paris.",
-    "blurb_en": "EA Summit Paris 2026, an effective altruism conference in Paris.",
-    "blurb_fr": "EA Summit Paris 2026, conférence sur l'altruisme efficace organisée à Paris.",
-    "firstSeen": "2026-11-21"
-  },
-  {
     "id": "forum-des-10-ans-de-lyon-data-science-data-ia-communautes-lyon-2026",
     "title": "Forum des 10 ans de Lyon Data Science — Data, IA & communautés",
     "date": "2026-12-05",
@@ -103,47 +41,6 @@
     "blurb": "Forum for the 10th anniversary of Lyon Data Science, gathering Lyon data and AI communities at Epitech.",
     "blurb_en": "Forum for the 10th anniversary of Lyon Data Science, gathering Lyon data and AI communities at Epitech.",
     "blurb_fr": "Forum des 10 ans de Lyon Data Science à Epitech, réunissant les communautés lyonnaises de la data et de l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "frontier-ai-live-what-changed-this-month-and-what-holds-up-paris-2026",
-    "title": "Frontier AI, live: what changed this month and what holds up",
-    "date": "2026-12-05",
-    "time": "12:00–13:30",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "Frontier AI",
-      "LLM"
-    ],
-    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317491577/",
-    "source": "Meetup",
-    "blurb": "A live session in Paris reviewing recent frontier AI results and testing one claim on open models.",
-    "blurb_en": "A live session in Paris reviewing recent frontier AI results and testing one claim on open models.",
-    "blurb_fr": "Session en direct à Paris pour analyser des résultats récents de l'IA de pointe et tester une affirmation sur des modèles ouverts.",
-    "firstSeen": "2026-11-30"
-  },
-  {
-    "id": "masterclass-talenvia-the-skills-you-need-in-a-world-of-ai-paris-2026",
-    "title": "Masterclass Talenvia : The Skills You Need in a World of AI",
-    "date": "2026-12-05",
-    "time": "14:30–18:00",
-    "city": "Paris",
-    "venue": "EF Office, 5 Avenue de Provence",
-    "format": "Workshop",
-    "topics": [
-      "Career",
-      "AI skills"
-    ],
-    "organiser": "Talenvia",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/masterclass-talenvia-the-skills-you-need-in-a-world-of-ai-tickets-2004609153942",
-    "source": "Eventbrite",
-    "blurb": "Talenvia masterclass in Paris on the personal skills that matter in a world shaped by AI.",
-    "blurb_en": "Talenvia masterclass in Paris on the personal skills that matter in a world shaped by AI.",
-    "blurb_fr": "Masterclass Talenvia à Paris sur les compétences personnelles qui comptent dans un monde transformé par l'IA.",
     "firstSeen": "2026-11-21"
   },
   {
@@ -1168,6 +1065,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-10",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-10",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI assistants"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988980051877",
+    "source": "Brainberg",
+    "blurb": "Two-hour in-person hands-on workshop in Paris where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_en": "Two-hour in-person hands-on workshop in Paris where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_fr": "Atelier pratique de deux heures en présentiel à Paris pour configurer en direct un assistant IA, avec 20 places maximum.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "ia-sante-mentale-strasbourg-2026",
     "title": "IA & santé mentale",
     "date": "2026-12-10",
@@ -1372,6 +1290,27 @@
     "firstSeen": "2026-11-30"
   },
   {
+    "id": "physical-ai-data-breakfast-neurips-paris-2026",
+    "title": "Physical AI Data Breakfast @ NeurIPS",
+    "date": "2026-12-10",
+    "time": "10:00–11:30",
+    "city": "Paris",
+    "venue": "108 Av. des Ternes, Paris",
+    "format": "Networking",
+    "topics": [
+      "Physical AI",
+      "Data"
+    ],
+    "organiser": "General Data",
+    "cost": "Not listed",
+    "url": "https://luma.com/4muvbjcl",
+    "source": "Luma",
+    "blurb": "Breakfast gathering in Paris on physical AI, organised by General Data and linked to NeurIPS.",
+    "blurb_en": "Breakfast gathering in Paris on physical AI, organised by General Data and linked to NeurIPS.",
+    "blurb_fr": "Petit-déjeuner de rencontre à Paris autour de l’IA physique, organisé par General Data en lien avec NeurIPS.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "rencontre-club-data-nice-nice-2026-2026-12-10",
     "title": "Rencontre Club Data Nice",
     "date": "2026-12-10",
@@ -1491,6 +1430,26 @@
     "blurb_en": "English-language lecture from Westmount Public Library on AI and deepfake technology.",
     "blurb_fr": "Conférence en anglais de la bibliothèque publique de Westmount sur l'IA et la technologie des deepfakes.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "coprod-x-ora-robotics-physical-ai-robotics-dinner-paris-2026",
+    "title": "coprod x ORA Robotics - Physical AI & Robotics Dinner",
+    "date": "2026-12-11",
+    "time": "20:00–22:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "Physical AI",
+      "Robotics"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/xsexxkma",
+    "source": "Luma",
+    "blurb": "Dinner in Paris on physical AI and robotics, hosted by coprod with ORA Robotics.",
+    "blurb_en": "Dinner in Paris on physical AI and robotics, hosted by coprod with ORA Robotics.",
+    "blurb_fr": "Dîner à Paris autour de l’IA physique et de la robotique, avec coprod et ORA Robotics.",
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "data-party-festival-bordeaux-2026",
@@ -2283,6 +2242,27 @@
     "firstSeen": "2026-12-02"
   },
   {
+    "id": "clay-in-paris-let-agents-do-the-heavy-lifting-paris-2026",
+    "title": "Clay in Paris: Let Agents Do The Heavy Lifting",
+    "date": "2026-12-17",
+    "time": "18:00–21:00",
+    "city": "Paris",
+    "venue": "5 Parv. Alan Turing, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Automation"
+    ],
+    "organiser": "Clay Clubs",
+    "cost": "Not listed",
+    "url": "https://luma.com/rdfpoexp",
+    "source": "Luma",
+    "blurb": "Community evening in Paris, hosted by Clay Clubs, on letting AI agents take on the heavy lifting of work.",
+    "blurb_en": "Community evening in Paris, hosted by Clay Clubs, on letting AI agents take on the heavy lifting of work.",
+    "blurb_fr": "Soirée communautaire à Paris, organisée par Clay Clubs, autour de la délégation de tâches lourdes à des agents IA.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "fresque-de-l-ia-en-sante-by-future4care-paris-2026",
     "title": "Fresque de l'IA en santé by Future4care",
     "date": "2026-12-17",
@@ -2546,6 +2526,26 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-p-bordeaux-2027",
+    "title": "L’IA, votre alliée pour gagner du temps et développer votre projet",
+    "date": "2027-01-07",
+    "time": "18:30–20:30",
+    "city": "Bordeaux",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Market research"
+    ],
+    "organiser": "Le Wagon Bordeaux | Formations Tech & IA",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/le-wagon-bordeaux-coding-station-bootcamp/events/317750332/",
+    "source": "Meetup",
+    "blurb": "Session by Le Wagon Bordeaux on using AI to gather market, prospect and competitor data and turn it into decision support.",
+    "blurb_en": "Session by Le Wagon Bordeaux on using AI to gather market, prospect and competitor data and turn it into decision support.",
+    "blurb_fr": "Séance de Le Wagon Bordeaux sur l’usage de l’IA pour rassembler des données de marché, de prospects et de concurrents, et en tirer une aide à la décision.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "chatgpt-fonctions-avancees-online-fr-2027",
     "title": "ChatGPT : Fonctions avancées",
     "date": "2027-01-12",
@@ -2604,6 +2604,26 @@
     "blurb_en": "Closing debate of the cycle on AI and health at the Académie Nationale de Médecine in Paris.",
     "blurb_fr": "Débat de clôture du cycle sur l'IA et la santé, à l'Académie Nationale de Médecine à Paris.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "jan-13-physical-ai-meetup-general-purpose-robots-online-fr-2027",
+    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+    "date": "2027-01-13",
+    "time": "18:00–20:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Physical AI",
+      "Computer vision"
+    ],
+    "organiser": "Paris AI, Machine Learning and Computer Vision Meetup",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/paris-ai-machine-learning-and-computer-vision-meetup/events/317750288/",
+    "source": "Meetup",
+    "blurb": "Online session of a Paris AI, machine learning and computer vision meetup on how robots learn to take on many jobs.",
+    "blurb_en": "Online session of a Paris AI, machine learning and computer vision meetup on how robots learn to take on many jobs.",
+    "blurb_fr": "Séance en ligne du meetup parisien consacré à l’IA, au machine learning et à la vision par ordinateur, sur l’apprentissage des robots à exercer plusieurs métiers.",
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "les-cercles-de-l-ia-ton-equipe-d-agents-en-direct-avec-cromb-paris-2027",
@@ -2897,6 +2917,26 @@
     "firstSeen": "2026-11-30"
   },
   {
+    "id": "chatgpt-vs-gemini-quel-ia-choisir-online-fr-2027",
+    "title": "ChatGPT vs Gemini : Quel IA Choisir ?",
+    "date": "2027-01-18",
+    "time": "09:00–10:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Generative AI",
+      "LLM"
+    ],
+    "organiser": "MARKETING GPT",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-chatgpt-vs-gemini-quel-ia-choisir-1989994425897",
+    "source": "Brief IA",
+    "blurb": "Online session comparing ChatGPT and Gemini to help choose which AI assistant to use.",
+    "blurb_en": "Online session comparing ChatGPT and Gemini to help choose which AI assistant to use.",
+    "blurb_fr": "Séance en ligne qui compare ChatGPT et Gemini pour aider à choisir l’outil d’IA à utiliser.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "etat-de-l-art-ontologies-et-graphes-de-connaissances-paris-2027",
     "title": "État de l’art : ontologies et graphes de connaissances",
     "date": "2027-01-18",
@@ -2935,6 +2975,26 @@
     "blurb_en": "One-hour online workshop on text data mining with the tools of the Istex TDM Factory.",
     "blurb_fr": "Atelier en ligne d'une heure sur la fouille de texte avec les outils de la TDM Factory d'Istex.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "sommet-ia-xperience-online-fr-2027",
+    "title": "Sommet IA Xperience",
+    "date": "2027-01-20",
+    "time": "09:00–12:00",
+    "city": "Online (FR)",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Summit"
+    ],
+    "organiser": "IA Xperience 2026",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-sommet-ia-xperience-1989994025700",
+    "source": "Brief IA",
+    "blurb": "Online AI summit organised by IA Xperience 2026.",
+    "blurb_en": "Online AI summit organised by IA Xperience 2026.",
+    "blurb_fr": "Sommet en ligne consacré à l’intelligence artificielle, organisé par IA Xperience 2026.",
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "ai-and-education-w-the-ai-collective-paris-2027",
@@ -3885,5 +3945,26 @@
     "blurb_en": "Developer conference in Paris, scheduled for 7 April 2027.",
     "blurb_fr": "Conférence pour développeurs à Paris, prévue le 7 avril 2027.",
     "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "les-cafes-ia-a-l-universite-de-rennes-rennes-2027-2027-04-08",
+    "title": "Les Cafés IA à l'Université de Rennes",
+    "date": "2027-04-08",
+    "time": "13:00–14:00",
+    "city": "Rennes",
+    "venue": "Pôle Numérique Rennes Beaulieu - Bât. 9B, 263 Avenue du Général Leclerc Rennes",
+    "format": "Meetup",
+    "topics": [
+      "AI and society",
+      "Digital transition"
+    ],
+    "organiser": "Suptice - Université de Rennes",
+    "cost": "Not listed",
+    "url": "https://openagenda.com/transition-universite-de-rennes/events/les-cafes-ia-a-luniversite-de-rennes-2035053",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "Café-style discussion at the University of Rennes on our relationship to AI and digital tools and their impact on society.",
+    "blurb_en": "Café-style discussion at the University of Rennes on our relationship to AI and digital tools and their impact on society.",
+    "blurb_fr": "Rencontre conviviale à l’Université de Rennes sur notre rapport à l’IA et au numérique, et sur leurs effets sur la société.",
+    "firstSeen": "2026-12-09"
   }
 ]
