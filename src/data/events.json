@@ -21,112 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "forum-des-10-ans-de-lyon-data-science-data-ia-communautes-lyon-2026",
-    "title": "Forum des 10 ans de Lyon Data Science — Data, IA & communautés",
-    "date": "2026-12-05",
-    "endDate": "2026-12-06",
-    "time": "10:00",
-    "city": "Lyon",
-    "venue": "Epitech, 2 Rue du Professeur Charles Appleton, 69007 Lyon",
-    "format": "Conference",
-    "topics": [
-      "Data science",
-      "AI",
-      "Community"
-    ],
-    "organiser": "Lyon Data Science — La communauté Data & IA à Lyon",
-    "cost": "Free",
-    "url": "https://www.meetup.com/lyondatascience/events/317058087/",
-    "source": "Meetup",
-    "blurb": "Forum for the 10th anniversary of Lyon Data Science, gathering Lyon data and AI communities at Epitech.",
-    "blurb_en": "Forum for the 10th anniversary of Lyon Data Science, gathering Lyon data and AI communities at Epitech.",
-    "blurb_fr": "Forum des 10 ans de Lyon Data Science à Epitech, réunissant les communautés lyonnaises de la data et de l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "demo-night-generathon-4-powered-by-arcads-ai-make-the-gift-v-paris-2026",
-    "title": "Demo Night · Generathon #4 powered by Arcads AI · Make The Gift Viral",
-    "date": "2026-12-06",
-    "time": "16:00–20:00",
-    "city": "Paris",
-    "venue": "40 Rue du Dr Roux, Paris",
-    "format": "Meetup",
-    "topics": [
-      "Generative AI",
-      "Content creation"
-    ],
-    "organiser": "Generathon - The future of content creation",
-    "cost": "Not listed",
-    "url": "https://luma.com/c9pqew7k",
-    "source": "Luma",
-    "blurb": "Demo night of Generathon #4 in Paris, powered by Arcads AI.",
-    "blurb_en": "Demo night of Generathon #4 in Paris, powered by Arcads AI.",
-    "blurb_fr": "Soirée de démonstrations du Generathon #4 à Paris, avec Arcads AI.",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "id": "first-batch-nice-2026-2026-12-06",
-    "title": "First batch",
-    "date": "2026-12-06",
-    "time": "16:00–18:00",
-    "city": "Nice",
-    "format": "Meetup",
-    "topics": [
-      "Machine learning",
-      "Deep learning"
-    ],
-    "organiser": "Gradient Ascent Promenade (GAP) - Nice AI & ML",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/nice-natural-language-processing-meetup-group/events/317711635/",
-    "source": "Meetup",
-    "blurb": "Community for machine learning researchers and engineers in Nice, who discuss technical topics while walking.",
-    "blurb_en": "Community for machine learning researchers and engineers in Nice, who discuss technical topics while walking.",
-    "blurb_fr": "Communauté niçoise de chercheurs et ingénieurs en machine learning qui échangent sur des sujets techniques en marchant.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "frontier-ai-retrieval-workflow-evidence-before-confidence-paris-2026",
-    "title": "Frontier AI + Retrieval Workflow: Evidence Before Confidence",
-    "date": "2026-12-06",
-    "time": "12:00–13:30",
-    "city": "Paris",
-    "format": "Workshop",
-    "topics": [
-      "Retrieval",
-      "AI evaluation"
-    ],
-    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317480860/",
-    "source": "Meetup",
-    "blurb": "Hands-on retrieval workshop in Paris that checks whether an AI system's answers are backed by evidence; observers can join without coding.",
-    "blurb_en": "Hands-on retrieval workshop in Paris that checks whether an AI system's answers are backed by evidence; observers can join without coding.",
-    "blurb_fr": "Atelier pratique sur la recherche documentaire : vérifier si les réponses d'un système d'IA sont étayées par des preuves. Participation possible en observateur, sans code.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "ton-premier-dashboard-power-bi-en-2h-avec-l-ia-debutants-online-fr-2026",
-    "title": "Ton premier dashboard Power BI en 2h, avec l'IA (débutants)",
-    "date": "2026-12-06",
-    "time": "18:00–20:00",
-    "city": "Online (FR)",
-    "venue": "En ligne/Online, A la maison/Home",
-    "format": "Workshop",
-    "topics": [
-      "Power BI",
-      "Analytics",
-      "DAX"
-    ],
-    "organiser": "Paris Power BI Meetup Group",
-    "cost": "Free",
-    "url": "https://www.meetup.com/paris-power-bi-meetup-group/events/317549673/",
-    "source": "Meetup",
-    "blurb": "Two-hour beginner workshop on building a first Power BI dashboard from raw data, covering Power Query, the data model and basic DAX measures.",
-    "blurb_en": "Two-hour beginner workshop on building a first Power BI dashboard from raw data, covering Power Query, the data model and basic DAX measures.",
-    "blurb_fr": "Atelier de deux heures pour débutants : construire un premier tableau de bord Power BI à partir de données brutes, avec Power Query, le modèle de données et des mesures DAX.",
-    "firstSeen": "2026-12-05"
-  },
-  {
     "id": "ai-in-production-2026-in-review-2027-ahead-paris-2026",
     "title": "AI in Production: 2026 in Review, 2027 Ahead",
     "date": "2026-12-07",
@@ -1781,6 +1675,26 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "diner-machine-12-les-transformations-societales-liees-a-l-ia-paris-2026",
+    "title": "Dîner Machine, #12 : Les transformations sociétales liées à l'IA",
+    "date": "2026-12-14",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "77 Rue Saint-Martin, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI and society"
+    ],
+    "organiser": "Nouvelle Machine",
+    "cost": "Not listed",
+    "url": "https://luma.com/mfe7fnh2",
+    "source": "Luma",
+    "blurb": "A dinner evening organised by Nouvelle Machine in Paris on 14 December 2026, on the societal changes linked to AI.",
+    "blurb_en": "A dinner evening organised by Nouvelle Machine in Paris on 14 December 2026, on the societal changes linked to AI.",
+    "blurb_fr": "Dîner organisé par Nouvelle Machine à Paris le 14 décembre 2026, consacré aux transformations de la société liées à l'IA.",
+    "firstSeen": "2026-12-10"
+  },
+  {
     "id": "ia-et-artisans-les-outils-utiles-en-2026-les-pieges-a-eviter-online-fr-2026",
     "title": "IA et artisans : les outils utiles en 2026, les pièges à éviter et les tendances 2027",
     "date": "2026-12-14",
@@ -2263,6 +2177,26 @@
     "firstSeen": "2026-12-09"
   },
   {
+    "id": "clickhouse-fundamentals-getting-started-with-clickhouse-on-a-paris-2026",
+    "title": "ClickHouse Fundamentals: Getting Started with ClickHouse on AWS",
+    "date": "2026-12-17",
+    "time": "19:00–20:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "ClickHouse",
+      "Analytics databases"
+    ],
+    "organiser": "ClickHouse Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/clickh-0wf7",
+    "source": "Luma",
+    "blurb": "An introductory ClickHouse session on getting started with ClickHouse on AWS, in Paris on 17 December 2026.",
+    "blurb_en": "An introductory ClickHouse session on getting started with ClickHouse on AWS, in Paris on 17 December 2026.",
+    "blurb_fr": "Session d'initiation à ClickHouse sur AWS, à Paris le 17 décembre 2026, organisée par ClickHouse Events.",
+    "firstSeen": "2026-12-10"
+  },
+  {
     "id": "fresque-de-l-ia-en-sante-by-future4care-paris-2026",
     "title": "Fresque de l'IA en santé by Future4care",
     "date": "2026-12-17",
@@ -2445,6 +2379,26 @@
     "firstSeen": "2026-12-06"
   },
   {
+    "id": "aichr-peninsula-builders-study-group-w-the-ai-collective-paris-2026",
+    "title": "AICHR | Peninsula Builders Study Group (w/ The AI Collective)",
+    "date": "2026-12-23",
+    "time": "00:00–01:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Study group"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aichr-peninsula-builders-12-22",
+    "source": "Luma",
+    "blurb": "A study group session in Paris on 23 December 2026, organised by The AI Collective.",
+    "blurb_en": "A study group session in Paris on 23 December 2026, organised by The AI Collective.",
+    "blurb_fr": "Session de groupe d'étude à Paris le 23 décembre 2026, organisée par The AI Collective.",
+    "firstSeen": "2026-12-10"
+  },
+  {
     "id": "aidatatech-connect-global-virtual-networking-event-for-ai-da-online-fr-2026-2026-12-24",
     "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
     "date": "2026-12-24",
@@ -2484,6 +2438,26 @@
     "blurb_en": "Club Data Nice informal Thursday evening at a bar, alongside L'Apéro de l'IA, to chat about data projects and news.",
     "blurb_fr": "Rencontre informelle du Club Data Nice un jeudi soir dans un bar, avec L'Apéro de l'IA, pour parler projets et actualités data.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "build-your-2027-vision-board-app-with-ai-free-live-workshop-paris-2027",
+    "title": "Build Your 2027 Vision Board App with AI (Free Live Workshop)",
+    "date": "2027-01-03",
+    "time": "18:00–19:30",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "App development"
+    ],
+    "organiser": "Women in Code",
+    "cost": "Free",
+    "url": "https://luma.com/oyiyi8gp",
+    "source": "Luma",
+    "blurb": "A free live workshop in Paris on 3 January 2027 on building a vision board app with AI, run by Women in Code.",
+    "blurb_en": "A free live workshop in Paris on 3 January 2027 on building a vision board app with AI, run by Women in Code.",
+    "blurb_fr": "Atelier en direct gratuit à Paris le 3 janvier 2027 pour créer une application de tableau de vision avec l'IA, proposé par Women in Code.",
+    "firstSeen": "2026-12-10"
   },
   {
     "id": "new-year-new-papers-ft-aic-delhi-paper-club-paris-2027",
@@ -3017,6 +2991,26 @@
     "firstSeen": "2026-12-04"
   },
   {
+    "id": "build-it-trace-it-ship-it-a-demo-night-with-langfuse-paris-2027",
+    "title": "Build it. Trace it. Ship it. a Demo Night with Langfuse",
+    "date": "2027-01-21",
+    "time": "18:30–21:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "LLM",
+      "LLM engineering"
+    ],
+    "organiser": "ClickHouse Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/clickh-1tj5",
+    "source": "Luma",
+    "blurb": "A demo night in Paris on 21 January 2027 about building, tracing and shipping, featuring Langfuse, organised by ClickHouse Events.",
+    "blurb_en": "A demo night in Paris on 21 January 2027 about building, tracing and shipping, featuring Langfuse, organised by ClickHouse Events.",
+    "blurb_fr": "Soirée de démonstrations à Paris le 21 janvier 2027 autour de la création, du suivi et de la mise en production, avec Langfuse, organisée par ClickHouse Events.",
+    "firstSeen": "2026-12-10"
+  },
+  {
     "id": "jan-21-ai-ml-and-computer-vision-meetup-online-fr-2027",
     "title": "Jan 21 - AI, ML and Computer Vision Meetup",
     "date": "2027-01-21",
@@ -3056,6 +3050,27 @@
     "blurb_en": "Four-session series at Leonard in Paris exploring how AI adapts to the physical world and changes jobs, know-how and work.",
     "blurb_fr": "Cycle de quatre rencontres chez Leonard à Paris sur l'adaptation de l'IA au monde physique et ses effets sur les métiers, les savoir-faire et le travail.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "l-ia-pense-t-elle-orleans-2027",
+    "title": "L'IA pense-t-elle?",
+    "date": "2027-01-21",
+    "time": "19:00–20:30",
+    "city": "Orléans",
+    "venue": "Muséum d'Orléans pour la Biodiversité et l'Environnement (MOBE), 6 rue Marcel Proust 45000 Orléans",
+    "format": "Conference",
+    "topics": [
+      "AI and society",
+      "Science"
+    ],
+    "organiser": "MOBE - Muséum d’Orléans pour la Biodiversité et l’Environnement",
+    "cost": "Free",
+    "url": "https://openagenda.com/museum-dorleans-pour-la-biodiversite-et-lenvironnement/events/lia-pense-t-elle",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "A free public talk at the Muséum d'Orléans on 21 January 2027, asking whether AI understands the world or only reproduces what it has learned.",
+    "blurb_en": "A free public talk at the Muséum d'Orléans on 21 January 2027, asking whether AI understands the world or only reproduces what it has learned.",
+    "blurb_fr": "Conférence publique gratuite au Muséum d'Orléans le 21 janvier 2027, qui interroge la capacité de l'IA à comprendre le monde ou à seulement reproduire ce qu'elle a appris.",
+    "firstSeen": "2026-12-10"
   },
   {
     "id": "quand-l-ia-touche-terre-specificites-de-l-ia-physique-paris-2027",
@@ -3738,6 +3753,26 @@
     "blurb_en": "Discussion café at the Université de Rennes about our relationship with digital tools and AI and their impact on society.",
     "blurb_fr": "Café de réflexion à l'Université de Rennes sur notre rapport au numérique et à l'IA et sur leurs effets dans la société.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "march-11-mcp-agents-and-skills-meetup-online-fr-2027",
+    "title": "March 11 - MCP, Agents and Skills Meetup",
+    "date": "2027-03-11",
+    "time": "18:00–20:00",
+    "city": "Online (FR)",
+    "format": "Meetup",
+    "topics": [
+      "MCP",
+      "AI agents"
+    ],
+    "organiser": "Paris AI, Machine Learning and Computer Vision Meetup",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/paris-ai-machine-learning-and-computer-vision-meetup/events/317661459/",
+    "source": "Meetup",
+    "blurb": "A virtual meetup on 11 March 2027 with talks on MCP, agents and skills, run by the Paris AI, Machine Learning and Computer Vision Meetup group.",
+    "blurb_en": "A virtual meetup on 11 March 2027 with talks on MCP, agents and skills, run by the Paris AI, Machine Learning and Computer Vision Meetup group.",
+    "blurb_fr": "Rencontre en ligne le 11 mars 2027 avec des interventions sur MCP, les agents et les skills, organisée par le groupe parisien Paris AI, Machine Learning and Computer Vision Meetup.",
+    "firstSeen": "2026-12-10"
   },
   {
     "id": "ai-in-higher-education-summit-2027-paris-2027",

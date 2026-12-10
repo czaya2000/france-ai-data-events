@@ -19,30 +19,12 @@
 			]
 		},
 		{
-			"kept": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
-			"merged": "Apéro de l'IA",
-			"date": "2026-12-10",
-			"sources": [
-				"meetup:nantes-java-user-group",
-				"meetup:l-apero-de-l-ia"
-			]
-		},
-		{
 			"kept": "Labelia - Meetup #4: Learning from Unlabeled Test Data in Tabular Prediction",
 			"merged": "Meetup Labelia #4: Learning from Unlabeled Test Data in Tabular Prediction",
 			"date": "2026-12-17",
 			"sources": [
 				"meetup:data-science-responsable-et-de-confiance",
 				"luma-cal:datacraft"
-			]
-		},
-		{
-			"kept": "L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro",
-			"merged": "Apéro de l'IA",
-			"date": "2026-12-10",
-			"sources": [
-				"meetup:nantes-java-user-group",
-				"brainberg-fr"
 			]
 		},
 		{
@@ -114,6 +96,15 @@
 			"date": "2027-01-06",
 			"sources": [
 				"briefia-meetups",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "World AI Cannes Festival",
+			"merged": "World AI Cannes Festival 2027",
+			"date": "2027-02-10",
+			"sources": [
+				"agentconfs",
 				"briefia-meetups"
 			]
 		},

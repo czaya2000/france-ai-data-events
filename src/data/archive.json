@@ -3463,6 +3463,29 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "forum-des-10-ans-de-lyon-data-science-data-ia-communautes-lyon-2026",
+    "title": "Forum des 10 ans de Lyon Data Science — Data, IA & communautés",
+    "date": "2026-12-05",
+    "endDate": "2026-12-06",
+    "time": "10:00",
+    "city": "Lyon",
+    "venue": "Epitech, 2 Rue du Professeur Charles Appleton, 69007 Lyon",
+    "format": "Conference",
+    "topics": [
+      "Data science",
+      "AI",
+      "Community"
+    ],
+    "organiser": "Lyon Data Science — La communauté Data & IA à Lyon",
+    "cost": "Free",
+    "url": "https://www.meetup.com/lyondatascience/events/317058087/",
+    "source": "Meetup",
+    "blurb": "Forum for the 10th anniversary of Lyon Data Science, gathering Lyon data and AI communities at Epitech.",
+    "blurb_en": "Forum for the 10th anniversary of Lyon Data Science, gathering Lyon data and AI communities at Epitech.",
+    "blurb_fr": "Forum des 10 ans de Lyon Data Science à Epitech, réunissant les communautés lyonnaises de la data et de l'IA.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "frontier-ai-live-what-changed-this-month-and-what-holds-up-paris-2026",
     "title": "Frontier AI, live: what changed this month and what holds up",
     "date": "2026-12-05",
@@ -3502,5 +3525,88 @@
     "blurb_en": "Talenvia masterclass in Paris on the personal skills that matter in a world shaped by AI.",
     "blurb_fr": "Masterclass Talenvia à Paris sur les compétences personnelles qui comptent dans un monde transformé par l'IA.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "demo-night-generathon-4-powered-by-arcads-ai-make-the-gift-v-paris-2026",
+    "title": "Demo Night · Generathon #4 powered by Arcads AI · Make The Gift Viral",
+    "date": "2026-12-06",
+    "time": "16:00–20:00",
+    "city": "Paris",
+    "venue": "40 Rue du Dr Roux, Paris",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "Content creation"
+    ],
+    "organiser": "Generathon - The future of content creation",
+    "cost": "Not listed",
+    "url": "https://luma.com/c9pqew7k",
+    "source": "Luma",
+    "blurb": "Demo night of Generathon #4 in Paris, powered by Arcads AI.",
+    "blurb_en": "Demo night of Generathon #4 in Paris, powered by Arcads AI.",
+    "blurb_fr": "Soirée de démonstrations du Generathon #4 à Paris, avec Arcads AI.",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "first-batch-nice-2026-2026-12-06",
+    "title": "First batch",
+    "date": "2026-12-06",
+    "time": "16:00–18:00",
+    "city": "Nice",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "Deep learning"
+    ],
+    "organiser": "Gradient Ascent Promenade (GAP) - Nice AI & ML",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/nice-natural-language-processing-meetup-group/events/317711635/",
+    "source": "Meetup",
+    "blurb": "Community for machine learning researchers and engineers in Nice, who discuss technical topics while walking.",
+    "blurb_en": "Community for machine learning researchers and engineers in Nice, who discuss technical topics while walking.",
+    "blurb_fr": "Communauté niçoise de chercheurs et ingénieurs en machine learning qui échangent sur des sujets techniques en marchant.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "frontier-ai-retrieval-workflow-evidence-before-confidence-paris-2026",
+    "title": "Frontier AI + Retrieval Workflow: Evidence Before Confidence",
+    "date": "2026-12-06",
+    "time": "12:00–13:30",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "Retrieval",
+      "AI evaluation"
+    ],
+    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317480860/",
+    "source": "Meetup",
+    "blurb": "Hands-on retrieval workshop in Paris that checks whether an AI system's answers are backed by evidence; observers can join without coding.",
+    "blurb_en": "Hands-on retrieval workshop in Paris that checks whether an AI system's answers are backed by evidence; observers can join without coding.",
+    "blurb_fr": "Atelier pratique sur la recherche documentaire : vérifier si les réponses d'un système d'IA sont étayées par des preuves. Participation possible en observateur, sans code.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "ton-premier-dashboard-power-bi-en-2h-avec-l-ia-debutants-online-fr-2026",
+    "title": "Ton premier dashboard Power BI en 2h, avec l'IA (débutants)",
+    "date": "2026-12-06",
+    "time": "18:00–20:00",
+    "city": "Online (FR)",
+    "venue": "En ligne/Online, A la maison/Home",
+    "format": "Workshop",
+    "topics": [
+      "Power BI",
+      "Analytics",
+      "DAX"
+    ],
+    "organiser": "Paris Power BI Meetup Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/paris-power-bi-meetup-group/events/317549673/",
+    "source": "Meetup",
+    "blurb": "Two-hour beginner workshop on building a first Power BI dashboard from raw data, covering Power Query, the data model and basic DAX measures.",
+    "blurb_en": "Two-hour beginner workshop on building a first Power BI dashboard from raw data, covering Power Query, the data model and basic DAX measures.",
+    "blurb_fr": "Atelier de deux heures pour débutants : construire un premier tableau de bord Power BI à partir de données brutes, avec Power Query, le modèle de données et des mesures DAX.",
+    "firstSeen": "2026-12-05"
   }
 ]
