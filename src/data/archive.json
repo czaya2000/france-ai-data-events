@@ -3608,5 +3608,87 @@
     "blurb_en": "Two-hour beginner workshop on building a first Power BI dashboard from raw data, covering Power Query, the data model and basic DAX measures.",
     "blurb_fr": "Atelier de deux heures pour débutants : construire un premier tableau de bord Power BI à partir de données brutes, avec Power Query, le modèle de données et des mesures DAX.",
     "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "ai-in-production-2026-in-review-2027-ahead-paris-2026",
+    "title": "AI in Production: 2026 in Review, 2027 Ahead",
+    "date": "2026-12-07",
+    "time": "18:30–21:00",
+    "city": "Paris",
+    "venue": "12 Rue Martel, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI in production",
+      "AI outlook"
+    ],
+    "organiser": "Claude Community Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/claude-f7bl",
+    "source": "Luma",
+    "blurb": "Paris evening on 7 December run by Claude Community Events, reviewing AI in production in 2026 and looking ahead to 2027.",
+    "blurb_en": "Paris evening on 7 December run by Claude Community Events, reviewing AI in production in 2026 and looking ahead to 2027.",
+    "blurb_fr": "Soirée à Paris le 7 décembre, organisée par Claude Community Events, sur la mise en production de l'IA en 2026 et les perspectives pour 2027.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "ai-tinkerers-paris-data-analytics-paris-2026",
+    "title": "AI Tinkerers Paris: Data Analytics",
+    "date": "2026-12-07",
+    "time": "18:30–21:30",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "Data analytics",
+      "AI"
+    ],
+    "organiser": "AI Tinkerers - Paris",
+    "cost": "Free",
+    "url": "https://paris.aitinkerers.org/p/ai-tinkerers-paris-data-analytics",
+    "source": "agentconfs.com",
+    "blurb": "AI Tinkerers Paris meetup themed on data analytics.",
+    "blurb_en": "AI Tinkerers Paris meetup themed on data analytics.",
+    "blurb_fr": "Rencontre AI Tinkerers Paris sur le thème de l'analyse de données.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "diner-machine-11-special-fetes-ai-safety-paris-2026",
+    "title": "Dîner Machine, #11: Spécial fêtes (AI Safety)",
+    "date": "2026-12-07",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "77 Rue Saint-Martin, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI safety",
+      "Networking"
+    ],
+    "organiser": "Nouvelle Machine",
+    "cost": "Not listed",
+    "url": "https://luma.com/5ewcumd2",
+    "source": "Luma",
+    "blurb": "Festive-themed dinner on AI safety in Paris, organised by Nouvelle Machine.",
+    "blurb_en": "Festive-themed dinner on AI safety in Paris, organised by Nouvelle Machine.",
+    "blurb_fr": "Dîner à thème festif sur la sécurité de l'IA à Paris, organisé par Nouvelle Machine.",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "from-vibe-to-live-lovable-virtual-office-hours-lovable-offic-online-fr-2026",
+    "title": "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
+    "date": "2026-12-07",
+    "time": "12:00–15:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI tools"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-ta-12-7_main",
+    "source": "Luma",
+    "blurb": "Virtual office hours on Lovable run by The AI Collective, about going from vibe coding to a live product.",
+    "blurb_en": "Virtual office hours on Lovable run by The AI Collective, about going from vibe coding to a live product.",
+    "blurb_fr": "Permanence en ligne sur Lovable proposée par The AI Collective, pour passer d'une idée au produit en ligne.",
+    "firstSeen": "2026-11-21"
   }
 ]

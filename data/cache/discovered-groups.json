@@ -433,6 +433,20 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-07"
+		},
+		"duc-bitcoin-meetup-paris": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"game-dev-idf": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
 		}
 	}
 }

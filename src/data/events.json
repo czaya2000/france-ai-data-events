@@ -21,88 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "ai-in-production-2026-in-review-2027-ahead-paris-2026",
-    "title": "AI in Production: 2026 in Review, 2027 Ahead",
-    "date": "2026-12-07",
-    "time": "18:30–21:00",
-    "city": "Paris",
-    "venue": "12 Rue Martel, Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI in production",
-      "AI outlook"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-f7bl",
-    "source": "Luma",
-    "blurb": "Paris evening on 7 December run by Claude Community Events, reviewing AI in production in 2026 and looking ahead to 2027.",
-    "blurb_en": "Paris evening on 7 December run by Claude Community Events, reviewing AI in production in 2026 and looking ahead to 2027.",
-    "blurb_fr": "Soirée à Paris le 7 décembre, organisée par Claude Community Events, sur la mise en production de l'IA en 2026 et les perspectives pour 2027.",
-    "firstSeen": "2026-11-30"
-  },
-  {
-    "id": "ai-tinkerers-paris-data-analytics-paris-2026",
-    "title": "AI Tinkerers Paris: Data Analytics",
-    "date": "2026-12-07",
-    "time": "18:30–21:30",
-    "city": "Paris",
-    "venue": "Paris, France",
-    "format": "Meetup",
-    "topics": [
-      "Data analytics",
-      "AI"
-    ],
-    "organiser": "AI Tinkerers - Paris",
-    "cost": "Free",
-    "url": "https://paris.aitinkerers.org/p/ai-tinkerers-paris-data-analytics",
-    "source": "agentconfs.com",
-    "blurb": "AI Tinkerers Paris meetup themed on data analytics.",
-    "blurb_en": "AI Tinkerers Paris meetup themed on data analytics.",
-    "blurb_fr": "Rencontre AI Tinkerers Paris sur le thème de l'analyse de données.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "diner-machine-11-special-fetes-ai-safety-paris-2026",
-    "title": "Dîner Machine, #11: Spécial fêtes (AI Safety)",
-    "date": "2026-12-07",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "77 Rue Saint-Martin, Paris",
-    "format": "Networking",
-    "topics": [
-      "AI safety",
-      "Networking"
-    ],
-    "organiser": "Nouvelle Machine",
-    "cost": "Not listed",
-    "url": "https://luma.com/5ewcumd2",
-    "source": "Luma",
-    "blurb": "Festive-themed dinner on AI safety in Paris, organised by Nouvelle Machine.",
-    "blurb_en": "Festive-themed dinner on AI safety in Paris, organised by Nouvelle Machine.",
-    "blurb_fr": "Dîner à thème festif sur la sécurité de l'IA à Paris, organisé par Nouvelle Machine.",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "id": "from-vibe-to-live-lovable-virtual-office-hours-lovable-offic-online-fr-2026",
-    "title": "From Vibe to Live, Lovable Virtual Office Hours｜Lovable 線上 Office Hour",
-    "date": "2026-12-07",
-    "time": "12:00–15:00",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "AI tools"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-ta-12-7_main",
-    "source": "Luma",
-    "blurb": "Virtual office hours on Lovable run by The AI Collective, about going from vibe coding to a live product.",
-    "blurb_en": "Virtual office hours on Lovable run by The AI Collective, about going from vibe coding to a live product.",
-    "blurb_fr": "Permanence en ligne sur Lovable proposée par The AI Collective, pour passer d'une idée au produit en ligne.",
-    "firstSeen": "2026-11-21"
-  },
-  {
     "id": "42ai-fireside-chat-2-inside-the-launchpad-yc-speedrun-paris-2026",
     "title": "42AI Fireside Chat #2: Inside the Launchpad (YC, Speedrun)",
     "date": "2026-12-08",
@@ -1864,6 +1782,28 @@
     "firstSeen": "2026-11-29"
   },
   {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-15",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-15",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI assistants",
+      "Productivity"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988978026820",
+    "source": "Brainberg",
+    "blurb": "Two-hour in-person hands-on workshop in the Paris 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_en": "Two-hour in-person hands-on workshop in the Paris 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_fr": "Atelier pratique de deux heures en présentiel, dans le 2e arrondissement de Paris, pour configurer un assistant IA en direct. Places limitées à 20.",
+    "firstSeen": "2026-12-11"
+  },
+  {
     "id": "ia-allons-nous-devenir-des-esclaves-heureux-paris-2026",
     "title": "IA : allons-nous devenir des esclaves heureux ?",
     "date": "2026-12-15",
@@ -2276,6 +2216,26 @@
     "blurb_en": "Labelia meetup #4 hosted by datacraft on amortizing label shift in tabular foundation models.",
     "blurb_fr": "Meetup Labelia n°4, accueilli par datacraft, sur la correction du décalage de labels dans les modèles de fondation tabulaires.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "off-your-plate-let-ai-handle-it-w-the-ai-collective-paris-2026",
+    "title": "Off Your Plate: Let AI Handle It (w/ The AI Collective)",
+    "date": "2026-12-17",
+    "time": "16:00–18:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI agents"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-du-12-17",
+    "source": "Luma",
+    "blurb": "Community evening in Paris organised by The AI Collective, titled Let AI Handle It, on delegating everyday tasks to AI.",
+    "blurb_en": "Community evening in Paris organised by The AI Collective, titled Let AI Handle It, on delegating everyday tasks to AI.",
+    "blurb_fr": "Soirée communautaire organisée à Paris par The AI Collective, autour de la délégation de tâches du quotidien à l'IA.",
+    "firstSeen": "2026-12-11"
   },
   {
     "id": "webinaire-optimisez-votre-gestion-des-stocks-grace-a-l-ia-online-fr-2026",
@@ -3649,6 +3609,26 @@
     "blurb_en": "Online Paris meetup on MCP, agents and skills, with a talk on recovering an agent after a failed tool call, held on Zoom.",
     "blurb_fr": "Rencontre en ligne parisienne sur MCP et les agents, avec une intervention sur la reprise d'un agent après un échec d'appel d'outil, en visioconférence.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "l-ia-c-est-quoi-marseille-2027",
+    "title": "L'IA, c'est quoi ?",
+    "date": "2027-02-26",
+    "time": "14:30–16:30",
+    "city": "Marseille",
+    "venue": "Bibliothèque de La Grognarde, 2 square Berthier 13011 Marseille",
+    "format": "Meetup",
+    "topics": [
+      "AI basics"
+    ],
+    "organiser": "Bibliothèques de territoire - Ville de Marseille",
+    "cost": "Not listed",
+    "url": "https://openagenda.com/bibliotheques-de-marseille/events/a-la-decouverte-de-lintelligence-artificielle-2113607",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "Introductory talk on artificial intelligence held at a Marseille city library, organised by the city's library network.",
+    "blurb_en": "Introductory talk on artificial intelligence held at a Marseille city library, organised by the city's library network.",
+    "blurb_fr": "Présentation d'introduction à l'intelligence artificielle, organisée dans une bibliothèque de Marseille par le réseau des bibliothèques de la ville.",
+    "firstSeen": "2026-12-11"
   },
   {
     "id": "transmission-apprentissage-machine-et-humain-dans-un-monde-d-paris-2027",

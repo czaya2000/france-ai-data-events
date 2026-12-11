@@ -28,15 +28,6 @@
 			]
 		},
 		{
-			"kept": "Labelia - Meetup #4: Learning from Unlabeled Test Data in Tabular Prediction",
-			"merged": "Labelia - Meetup #4 : Amortizing Label Shift in Tabular Foundation Models",
-			"date": "2026-12-17",
-			"sources": [
-				"meetup:data-science-responsable-et-de-confiance",
-				"brainberg-fr"
-			]
-		},
-		{
 			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
 			"merged": "AI Tinkerers Paris — Demo Night (18. Januar 2027)",
 			"date": "2027-01-18",

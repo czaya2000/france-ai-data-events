@@ -383,6 +383,30 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-12-09",
 			"trust": "noisy"
+		},
+		"cal-ffRVBGHY7mTYyo2": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-11",
+			"trust": "noisy"
+		},
+		"cal-15uPK3BEBwIxJNl": {
+			"name": "FrenchProduit Toulouse",
+			"slug": "frenchproduit-toulouse",
+			"city": "Toulouse",
+			"via": "brainberg-fr",
+			"firstSeen": "2026-12-11",
+			"trust": "noisy"
+		},
+		"cal-sCjLQUXL0q4ybPz": {
+			"name": "Fakhar Khan",
+			"slug": "softpyramid",
+			"city": null,
+			"via": "agentconfs",
+			"firstSeen": "2026-12-11",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -610,6 +634,16 @@
 		"clickh-c7hd": "cal-gmMOid1Rsqc3Hih",
 		"clickh-0wf7": "cal-gmMOid1Rsqc3Hih",
 		"clickh-1tj5": "cal-gmMOid1Rsqc3Hih",
-		"60x63dy8": "cal-wvrgwBtZrrgFH2u"
+		"60x63dy8": "cal-wvrgwBtZrrgFH2u",
+		"g11n80cx": "cal-ffRVBGHY7mTYyo2",
+		"aic-du-12-17": "cal-E74MDlDKBaeAwXK",
+		"clickh-35zf": "cal-gmMOid1Rsqc3Hih",
+		"o39d2l79": "cal-15uPK3BEBwIxJNl",
+		"frenchproduit-toulouse": "cal-15uPK3BEBwIxJNl",
+		"zpi7jorm": "cal-sCjLQUXL0q4ybPz",
+		"1j9tw0oj": "cal-oNIFk5ZwhhHu2gD",
+		"1ywwx6xl": "cal-nWMs45GZBmXxkFv",
+		"nopnvfbf": "cal-nWMs45GZBmXxkFv",
+		"38kzrgme": "cal-nWMs45GZBmXxkFv"
 	}
 }
