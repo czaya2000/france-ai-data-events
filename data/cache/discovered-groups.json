@@ -447,6 +447,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-11"
+		},
+		"ai-performance-engineering-paris": {
+			"firstSeen": "2026-12-12",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-12"
 		}
 	}
 }

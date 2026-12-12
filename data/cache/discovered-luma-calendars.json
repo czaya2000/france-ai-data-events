@@ -407,6 +407,14 @@
 			"via": "agentconfs",
 			"firstSeen": "2026-12-11",
 			"trust": "noisy"
+		},
+		"cal-nWMs45GZBmXxkFv": {
+			"name": "NOMAD STARTUP & INVESTOR EVENTS",
+			"slug": "Nomad_Global_Hub",
+			"city": "Paris",
+			"via": "meetup:nomad-founders-investorsamsterdam",
+			"firstSeen": "2026-12-12",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -644,6 +652,16 @@
 		"1j9tw0oj": "cal-oNIFk5ZwhhHu2gD",
 		"1ywwx6xl": "cal-nWMs45GZBmXxkFv",
 		"nopnvfbf": "cal-nWMs45GZBmXxkFv",
-		"38kzrgme": "cal-nWMs45GZBmXxkFv"
+		"38kzrgme": "cal-nWMs45GZBmXxkFv",
+		"aic-sl-1-21": "cal-E74MDlDKBaeAwXK",
+		"jc19kft8": "cal-nWMs45GZBmXxkFv",
+		"u7t7ymq8": "cal-TGRR1z2dD6rXSHT",
+		"82ye8l7d": "cal-TGRR1z2dD6rXSHT",
+		"0pr8szj9": "cal-5Yuj2ubELcz2Qlg",
+		"9qpvvkej": "cal-mmnYmrfNgxGdvQb",
+		"c4jrljj4": "cal-mmnYmrfNgxGdvQb",
+		"mistral-jqs5": "cal-mmnYmrfNgxGdvQb",
+		"i5idr1lg": "cal-yewLcYRBZ9amaiy",
+		"ai-u3on": "cal-xpnypCkGRQUAEjo"
 	}
 }

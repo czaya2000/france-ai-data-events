@@ -28,6 +28,15 @@
 			]
 		},
 		{
+			"kept": "AI Tech & Startup Night - Paris",
+			"merged": "AI Tech & Startup Night — Paris",
+			"date": "2026-12-17",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"luma-cal:Nomad_Global_Hub"
+			]
+		},
+		{
 			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
 			"merged": "AI Tinkerers Paris — Demo Night (18. Januar 2027)",
 			"date": "2027-01-18",
@@ -64,15 +73,6 @@
 			]
 		},
 		{
-			"kept": "AI for Chip Design @NeurIPS",
-			"merged": "AI for Chip Design at NeurIPS 2026",
-			"date": "2026-12-12",
-			"sources": [
-				"agentconfs",
-				"briefia-meetups"
-			]
-		},
-		{
 			"kept": "AI Tech & Startup Night - Paris",
 			"merged": "AI Tech & Startup Night I Paris",
 			"date": "2026-12-17",
@@ -105,15 +105,6 @@
 			"date": "2026-12-12",
 			"sources": [
 				"agentconfs",
-				"createwith-paris"
-			]
-		},
-		{
-			"kept": "Paris AI Hackathon",
-			"merged": "Paris AI Hackathon - Cybersecurity Edition",
-			"date": "2026-12-12",
-			"sources": [
-				"luma-paris",
 				"createwith-paris"
 			]
 		},

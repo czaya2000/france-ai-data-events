@@ -35,9 +35,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:compute-paris": {
 			"recentCounts": [
@@ -57,9 +57,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-dataladies": {
 			"recentCounts": [
@@ -67,7 +67,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -79,9 +79,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-ai-tech-talk": {
 			"recentCounts": [
@@ -89,7 +89,6 @@
 				1,
 				1,
 				1,
-				1,
 				0,
 				1,
 				1,
@@ -97,20 +96,20 @@
 				1,
 				1,
 				1,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-ai": {
 			"recentCounts": [
 				2,
 				2,
 				2,
-				2,
 				1,
 				0,
 				1,
@@ -119,20 +118,20 @@
 				1,
 				1,
 				1,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:artificial-intelligence-meetup-paris": {
 			"recentCounts": [
 				2,
 				2,
 				2,
-				2,
 				1,
 				0,
 				1,
@@ -141,13 +140,14 @@
 				1,
 				1,
 				1,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-big-data": {
 			"recentCounts": [
@@ -155,21 +155,21 @@
 				5,
 				5,
 				5,
-				5,
 				4,
 				4,
 				3,
 				3,
 				3,
 				3,
+				2,
 				2,
 				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-big-data-meetup": {
 			"recentCounts": [
@@ -189,9 +189,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-dbt-meetup": {
 			"recentCounts": [
@@ -205,15 +205,15 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-apache-airflow-meetup": {
 			"recentCounts": [
@@ -222,7 +222,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -233,9 +233,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-machine-learning-study-group-in-english-meetup": {
 			"recentCounts": [
@@ -255,9 +255,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-women-in-machine-learning-data-science": {
 			"recentCounts": [
@@ -277,9 +277,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:mlops-paris": {
 			"recentCounts": [
@@ -299,9 +299,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-dataops": {
 			"recentCounts": [
@@ -321,9 +321,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-nlp": {
 			"recentCounts": [
@@ -343,9 +343,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:generative-ai-paris": {
 			"recentCounts": [
@@ -354,20 +354,20 @@
 				0,
 				0,
 				0,
+				1,
+				1,
+				1,
+				1,
+				1,
+				1,
 				0,
-				1,
-				1,
-				1,
-				1,
-				1,
-				1,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:data-science-leaders": {
 			"recentCounts": [
@@ -387,16 +387,16 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:search-and-data": {
 			"recentCounts": [
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -409,9 +409,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:data-for-good-france": {
 			"recentCounts": [
@@ -431,9 +431,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ia-paris": {
 			"recentCounts": [
@@ -453,9 +453,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:rladies-paris": {
 			"recentCounts": [
@@ -475,9 +475,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:french-aws-ug": {
 			"recentCounts": [
@@ -497,13 +497,13 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:gdg-paris": {
 			"recentCounts": [
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -519,9 +519,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:semweb-pro": {
 			"recentCounts": [
@@ -541,9 +541,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:health-data-hub": {
 			"recentCounts": [
@@ -552,7 +552,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -563,16 +563,16 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lyon-data-science": {
 			"recentCounts": [
 				3,
 				3,
 				3,
-				3,
+				2,
 				2,
 				2,
 				2,
@@ -585,9 +585,9 @@
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lyon-ia": {
 			"recentCounts": [
@@ -607,9 +607,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lyon-dataviz": {
 			"recentCounts": [
@@ -629,9 +629,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:aws-lyon-amazon-web-services-user-group": {
 			"recentCounts": [
@@ -651,9 +651,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:tlse-data-science": {
 			"recentCounts": [
@@ -673,9 +673,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:meetup-visualisation-des-donnees-toulouse": {
 			"recentCounts": [
@@ -695,9 +695,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ia-innovateurs": {
 			"recentCounts": [
@@ -717,16 +717,16 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:postgres-toulouse": {
 			"recentCounts": [
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -739,9 +739,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:python-toulouse": {
 			"recentCounts": [
@@ -761,9 +761,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:latoulboxducloudnatif": {
 			"recentCounts": [
@@ -772,7 +772,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -783,9 +783,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:intelligence-artificielle-aix-marseille": {
 			"recentCounts": [
@@ -805,9 +805,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:google-developer-group-aix-en-provence": {
 			"recentCounts": [
@@ -821,15 +821,15 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:bordeaux-ia": {
 			"recentCounts": [
@@ -849,13 +849,12 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:le-wagon-bordeaux-coding-station-bootcamp": {
 			"recentCounts": [
-				10,
 				10,
 				8,
 				8,
@@ -868,16 +867,16 @@
 				4,
 				5,
 				3,
+				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:le-wagon-lille-coding-station": {
 			"recentCounts": [
-				6,
 				5,
 				5,
 				5,
@@ -890,12 +889,13 @@
 				3,
 				3,
 				2,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:meetup-postgresql-lille": {
 			"recentCounts": [
@@ -915,9 +915,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:groupe-meetup-nice-data": {
 			"recentCounts": [
@@ -932,18 +932,17 @@
 				2,
 				2,
 				2,
-				2,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:nice-natural-language-processing-meetup-group": {
 			"recentCounts": [
-				0,
 				1,
 				1,
 				0,
@@ -956,12 +955,13 @@
 				0,
 				0,
 				0,
-				0
+				0,
+				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 1,
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:generative-ai-rennes": {
 			"recentCounts": [
@@ -976,14 +976,14 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:python-rennes": {
 			"recentCounts": [
@@ -1003,13 +1003,12 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:strasbourg-deep-learning-meetup": {
 			"recentCounts": [
-				3,
 				2,
 				2,
 				2,
@@ -1022,12 +1021,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:strasbourg-dev": {
 			"recentCounts": [
@@ -1047,9 +1047,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:strasbourg-aws-user-group": {
 			"recentCounts": [
@@ -1069,9 +1069,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:afterwork-ia-montpellier": {
 			"recentCounts": [
@@ -1091,9 +1091,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ianancy": {
 			"recentCounts": [
@@ -1102,27 +1102,27 @@
 				1,
 				1,
 				1,
+				0,
+				0,
+				0,
+				0,
 				1,
-				0,
-				0,
-				0,
-				0,
 				1,
 				1,
 				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:cfdatalovers": {
 			"recentCounts": [
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -1135,9 +1135,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:les-meetups-de-l-ia": {
 			"recentCounts": [
@@ -1152,21 +1152,21 @@
 				2,
 				2,
 				2,
-				2,
+				1,
 				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ai-first": {
 			"recentCounts": [
 				2,
 				2,
 				2,
-				2,
+				1,
 				1,
 				1,
 				1,
@@ -1179,9 +1179,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ai-for-dev": {
 			"recentCounts": [
@@ -1201,9 +1201,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:it-business-club-data-cloud-dev": {
 			"recentCounts": [
@@ -1223,13 +1223,12 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-paris": {
 			"recentCounts": [
-				32,
 				32,
 				35,
 				37,
@@ -1242,16 +1241,16 @@
 				38,
 				37,
 				30,
-				25
+				25,
+				15
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 25,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 15,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:datacraft": {
 			"recentCounts": [
-				6,
 				6,
 				6,
 				6,
@@ -1264,16 +1263,16 @@
 				5,
 				5,
 				4,
+				4,
 				4
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 4,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:bond-paris": {
 			"recentCounts": [
-				14,
 				14,
 				11,
 				31,
@@ -1286,16 +1285,16 @@
 				29,
 				27,
 				15,
-				7
+				7,
+				3
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 7,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 3,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:genai-collective": {
 			"recentCounts": [
-				55,
 				52,
 				53,
 				51,
@@ -1308,12 +1307,13 @@
 				45,
 				43,
 				39,
-				38
+				38,
+				35
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 38,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 35,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:airstreet": {
 			"recentCounts": [
@@ -1333,16 +1333,16 @@
 				3
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 3,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:doctolib-ai-community": {
 			"recentCounts": [
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -1355,13 +1355,12 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:dust": {
 			"recentCounts": [
-				3,
 				3,
 				3,
 				3,
@@ -1374,12 +1373,13 @@
 				0,
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:hcompany.ai": {
 			"recentCounts": [
@@ -1395,13 +1395,13 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:amilabs": {
 			"recentCounts": [
@@ -1421,9 +1421,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:notionparis": {
 			"recentCounts": [
@@ -1443,9 +1443,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:aificionados": {
 			"recentCounts": [
@@ -1459,15 +1459,15 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cto-de-lyon": {
 			"recentCounts": [
@@ -1487,9 +1487,9 @@
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:genainetwork": {
 			"recentCounts": [
@@ -1497,7 +1497,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -1509,9 +1509,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:womenincode": {
 			"recentCounts": [
@@ -1520,25 +1520,24 @@
 				5,
 				5,
 				5,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
 				5,
-				4,
-				4,
-				4,
-				4,
-				4,
-				4,
 				5,
 				5
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 5,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:nouvellemachine": {
 			"recentCounts": [
 				3,
-				3,
 				2,
 				2,
 				3,
@@ -1549,13 +1548,14 @@
 				2,
 				1,
 				1,
+				2,
 				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:machina": {
 			"recentCounts": [
@@ -1575,13 +1575,12 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:clickhouse-events": {
 			"recentCounts": [
-				13,
 				13,
 				13,
 				13,
@@ -1594,16 +1593,16 @@
 				12,
 				13,
 				16,
+				17,
 				17
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 17,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:n8n-events": {
 			"recentCounts": [
-				52,
 				50,
 				49,
 				52,
@@ -1616,16 +1615,16 @@
 				37,
 				34,
 				29,
-				29
+				29,
+				27
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 29,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 27,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:neo4j": {
 			"recentCounts": [
-				6,
 				5,
 				5,
 				5,
@@ -1638,16 +1637,16 @@
 				6,
 				6,
 				4,
-				4
+				4,
+				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 4,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 2,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:ai-automations-make-global-calendar": {
 			"recentCounts": [
-				2,
 				1,
 				1,
 				1,
@@ -1660,12 +1659,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:hub-france-ia": {
 			"recentCounts": [
@@ -1685,9 +1685,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"eventbrite-paris": {
 			"recentCounts": [
@@ -1837,7 +1837,6 @@
 		},
 		"brainberg-fr": {
 			"recentCounts": [
-				198,
 				193,
 				204,
 				203,
@@ -1850,12 +1849,13 @@
 				186,
 				171,
 				151,
-				154
+				154,
+				152
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 154,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 152,
+			"lastCountDate": "2026-12-12"
 		},
 		"aieventlist-paris": {
 			"recentCounts": [
@@ -1864,24 +1864,23 @@
 				12,
 				12,
 				12,
-				12,
 				9,
 				8,
 				8,
 				8,
+				9,
 				9,
 				9,
 				9,
 				9
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 9,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"aieventlist-europe": {
 			"recentCounts": [
-				164,
 				161,
 				159,
 				161,
@@ -1894,16 +1893,16 @@
 				168,
 				167,
 				168,
-				166
+				166,
+				165
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 166,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 165,
+			"lastCountDate": "2026-12-12"
 		},
 		"agentconfs": {
 			"recentCounts": [
-				615,
 				608,
 				608,
 				606,
@@ -1916,16 +1915,16 @@
 				1014,
 				1014,
 				1014,
+				1014,
 				1014
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1014,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"devevents": {
 			"recentCounts": [
-				11,
 				8,
 				8,
 				12,
@@ -1938,12 +1937,13 @@
 				34,
 				45,
 				36,
-				40
+				40,
+				33
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 40,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 33,
+			"lastCountDate": "2026-12-12"
 		},
 		"confstech": {
 			"recentCounts": [
@@ -1963,9 +1963,9 @@
 				138
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 138,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"hackevents-fr": {
 			"recentCounts": [],
@@ -1976,7 +1976,6 @@
 			"recentCounts": [
 				46,
 				46,
-				46,
 				50,
 				50,
 				50,
@@ -1984,15 +1983,16 @@
 				45,
 				45,
 				45,
+				50,
 				50,
 				50,
 				50,
 				50
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 50,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup-city-pages": {
 			"recentCounts": [
@@ -2012,13 +2012,12 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"toulouse-tech-hub": {
 			"recentCounts": [
-				13,
 				12,
 				12,
 				12,
@@ -2031,16 +2030,16 @@
 				9,
 				5,
 				5,
+				4,
 				4
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 4,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"createwith-paris": {
 			"recentCounts": [
-				5,
 				5,
 				5,
 				5,
@@ -2053,16 +2052,16 @@
 				10,
 				10,
 				10,
+				10,
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"openagenda": {
 			"recentCounts": [
-				150,
 				143,
 				138,
 				137,
@@ -2075,12 +2074,13 @@
 				96,
 				90,
 				87,
-				83
+				83,
+				79
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 83,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 79,
+			"lastCountDate": "2026-12-12"
 		},
 		"numerique-gouv": {
 			"recentCounts": [
@@ -2090,19 +2090,19 @@
 				6,
 				6,
 				6,
-				6,
 				5,
 				5,
 				5,
 				5,
 				4,
 				4,
+				3,
 				3
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 3,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"afia": {
 			"recentCounts": [
@@ -2117,18 +2117,17 @@
 				15,
 				15,
 				15,
-				15,
+				14,
 				14,
 				14
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 14,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"hi-paris-ics": {
 			"recentCounts": [
-				6,
 				6,
 				6,
 				5,
@@ -2141,12 +2140,13 @@
 				2,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"aitinkerers-paris": {
 			"recentCounts": [
@@ -2166,9 +2166,9 @@
 				20
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 20,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"aniti-rss": {
 			"recentCounts": [],
@@ -2191,28 +2191,28 @@
 				5,
 				5,
 				5,
-				5,
 				4,
 				4,
 				3,
 				3,
 				3,
 				3,
+				2,
 				2,
 				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lyondatascience": {
 			"recentCounts": [
 				3,
 				3,
 				3,
-				3,
+				2,
 				2,
 				2,
 				2,
@@ -2225,9 +2225,9 @@
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:rencontres-tech-innovation": {
 			"recentCounts": [
@@ -2244,7 +2244,7 @@
 				0,
 				0
 			],
-			"consecutiveFailures": 9,
+			"consecutiveFailures": 10,
 			"lastSuccess": "2026-12-03",
 			"lastCount": 0,
 			"lastCountDate": "2026-12-03",
@@ -2268,9 +2268,9 @@
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:chtijug": {
 			"recentCounts": [
@@ -2290,9 +2290,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-tech-afterwork-talks-networking": {
 			"recentCounts": [
@@ -2312,9 +2312,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:gdg-rennes": {
 			"recentCounts": [
@@ -2334,9 +2334,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:finistdevs": {
 			"recentCounts": [
@@ -2346,7 +2346,7 @@
 				0,
 				0,
 				0,
-				0,
+				1,
 				1,
 				1,
 				1,
@@ -2356,9 +2356,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:staff42": {
 			"recentCounts": [
@@ -2378,9 +2378,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:proxiadnord": {
 			"recentCounts": [
@@ -2400,9 +2400,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:solutiontech": {
 			"recentCounts": [
@@ -2422,9 +2422,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:android-paris": {
 			"recentCounts": [
@@ -2444,13 +2444,13 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:hacksxb": {
 			"recentCounts": [
-				8,
+				7,
 				7,
 				7,
 				7,
@@ -2466,9 +2466,9 @@
 				7
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 7,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:parisapi": {
 			"recentCounts": [
@@ -2477,7 +2477,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -2488,13 +2488,12 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:yeeso-itwomen-network": {
 			"recentCounts": [
-				7,
 				7,
 				7,
 				7,
@@ -2507,19 +2506,20 @@
 				3,
 				3,
 				3,
+				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:alpesjug": {
 			"recentCounts": [
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -2532,16 +2532,16 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lyonjs": {
 			"recentCounts": [
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -2554,9 +2554,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:digital-nomads-remote-workers-montpellier": {
 			"recentCounts": [
@@ -2576,13 +2576,12 @@
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:meetup-harrycow-coworking-toulouse": {
 			"recentCounts": [
-				2,
 				1,
 				1,
 				2,
@@ -2595,12 +2594,13 @@
 				1,
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:maxsessions": {
 			"recentCounts": [
@@ -2610,7 +2610,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -2620,9 +2620,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:rladies-limoges": {
 			"recentCounts": [
@@ -2632,7 +2632,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -2642,9 +2642,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:cara-grenoble": {
 			"recentCounts": [
@@ -2657,20 +2657,20 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:software-craftsmanship-lille": {
 			"recentCounts": [
-				2,
+				3,
 				3,
 				3,
 				3,
@@ -2686,9 +2686,9 @@
 				3
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 3,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:strasbourg-net-group": {
 			"recentCounts": [
@@ -2702,15 +2702,15 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lyondigitalhub": {
 			"recentCounts": [
@@ -2725,14 +2725,14 @@
 				4,
 				4,
 				4,
-				4,
+				3,
 				3,
 				3
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 3,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:meetup-programmez": {
 			"recentCounts": [
@@ -2747,14 +2747,14 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ksug-in": {
 			"recentCounts": [
@@ -3038,9 +3038,9 @@
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:claudecommunity": {
 			"recentCounts": [
@@ -3112,9 +3112,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:wptoulouse": {
 			"recentCounts": [
@@ -3122,7 +3122,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -3134,9 +3134,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:mug-toulouse-mobile-user-group": {
 			"recentCounts": [
@@ -3150,19 +3150,18 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:theproductcrew": {
 			"recentCounts": [
-				5,
 				5,
 				5,
 				5,
@@ -3175,12 +3174,13 @@
 				4,
 				4,
 				3,
+				3,
 				3
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 3,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"3ia-cote-d-azur": {
 			"lastSuccess": "2026-12-08",
@@ -3208,9 +3208,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-5QALGbpeLcvA6dg": {
 			"recentCounts": [
@@ -3230,9 +3230,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-zEeI5VCF8jeLwjB": {
 			"recentCounts": [
@@ -3252,9 +3252,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:iq-project-ai": {
 			"recentCounts": [
@@ -3274,9 +3274,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-5a2J8U3e8jKPu3W": {
 			"recentCounts": [
@@ -3296,9 +3296,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:augmented-thiga": {
 			"recentCounts": [
@@ -3307,7 +3307,7 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -3318,14 +3318,14 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:GdgEpita": {
 			"recentCounts": [
 				1,
-				1,
+				0,
 				0,
 				0,
 				0,
@@ -3340,9 +3340,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"sorbonne-evenements": {
 			"lastSuccess": "2026-12-09",
@@ -3373,15 +3373,15 @@
 				3,
 				3,
 				3,
-				3,
+				1,
 				1,
 				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:code-is-art": {
 			"recentCounts": [
@@ -3401,9 +3401,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:data-cloud-paris": {
 			"recentCounts": [
@@ -3423,9 +3423,9 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:mindstone-lyon-ai-meetup": {
 			"recentCounts": [
@@ -3440,14 +3440,14 @@
 				1,
 				1,
 				1,
-				1,
+				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:afterwork": {
 			"recentCounts": [
@@ -3467,9 +3467,9 @@
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-3G8iH6OhKXzkwOU": {
 			"recentCounts": [
@@ -3486,16 +3486,15 @@
 				1,
 				1,
 				1,
-				1
+				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 0,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:ai-circle": {
 			"recentCounts": [
-				6,
 				6,
 				6,
 				6,
@@ -3508,12 +3507,13 @@
 				6,
 				6,
 				5,
-				3
+				3,
+				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 3,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 2,
+			"lastCountDate": "2026-12-12"
 		},
 		"systematic-paris-region": {
 			"lastSuccess": "2026-12-10",
@@ -3541,15 +3541,14 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:alpic": {
 			"recentCounts": [
 				3,
 				3,
-				3,
 				4,
 				4,
 				4,
@@ -3558,14 +3557,15 @@
 				1,
 				1,
 				1,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:agile-testing-paris": {
 			"recentCounts": [
@@ -3574,7 +3574,6 @@
 				3,
 				3,
 				3,
-				3,
 				2,
 				2,
 				2,
@@ -3582,12 +3581,13 @@
 				2,
 				2,
 				2,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:afup-lorraine-php": {
 			"recentCounts": [
@@ -3607,13 +3607,12 @@
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-SqDwK6XAVF8AiZh": {
 			"recentCounts": [
-				7,
 				7,
 				7,
 				7,
@@ -3626,17 +3625,17 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-qFg6R8OBKsMjMhr": {
 			"recentCounts": [
 				3,
-				3,
 				4,
 				4,
 				2,
@@ -3646,14 +3645,15 @@
 				2,
 				2,
 				2,
+				0,
 				0,
 				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:lille-aws-amazon-web-services-user-group": {
 			"recentCounts": [
@@ -3668,12 +3668,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:alpescraft-grenoble-meetup": {
 			"recentCounts": [
@@ -3688,12 +3689,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-KKIuOnJM0JzdhFo": {
 			"recentCounts": [
@@ -3708,12 +3710,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:corgiparis": {
 			"recentCounts": [
@@ -3728,12 +3731,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:exapto": {
 			"recentCounts": [
@@ -3748,12 +3752,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:mistral.ai": {
 			"recentCounts": [
@@ -3768,12 +3773,13 @@
 				9,
 				8,
 				6,
+				5,
 				5
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 5,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-SAUG6EzjYA1R4M7": {
 			"recentCounts": [
@@ -3788,12 +3794,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:aumos-paris-ai-builders-open-source": {
 			"recentCounts": [
@@ -3807,12 +3814,13 @@
 				2,
 				2,
 				2,
+				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:nomad-founders-investorsamsterdam": {
 			"recentCounts": [
@@ -3826,12 +3834,13 @@
 				4,
 				4,
 				4,
+				4,
 				4
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 4,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-TrGiVjKetTXeMC9": {
 			"recentCounts": [
@@ -3845,12 +3854,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-VZFH4S41YBw5OUR": {
 			"recentCounts": [
@@ -3864,12 +3874,13 @@
 				1,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-yIoKkTuN36JIt3B": {
 			"recentCounts": [
@@ -3883,12 +3894,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-rbLFY5RPeY737h0": {
 			"recentCounts": [
@@ -3902,12 +3914,13 @@
 				1,
 				2,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:nocode-france": {
 			"recentCounts": [
@@ -3920,12 +3933,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:groupe-dutilisateurs-python-grenoble": {
 			"recentCounts": [
@@ -3938,12 +3952,13 @@
 				1,
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-ai-machine-learning-and-computer-vision-meetup": {
 			"recentCounts": [
@@ -3956,12 +3971,13 @@
 				10,
 				10,
 				10,
+				10,
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:ai-growth-circle": {
 			"recentCounts": [
@@ -3974,12 +3990,13 @@
 				10,
 				9,
 				9,
+				9,
 				9
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 9,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:data-science-strasbourg": {
 			"recentCounts": [
@@ -3992,12 +4009,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:generathon": {
 			"recentCounts": [
@@ -4010,12 +4028,13 @@
 				2,
 				2,
 				2,
+				2,
 				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 2,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:blackboxai": {
 			"recentCounts": [
@@ -4028,12 +4047,13 @@
 				1,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:grenoble-open-artificial-intelligence-meetup-group": {
 			"recentCounts": [
@@ -4045,12 +4065,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:postgresql-user-group-paris": {
 			"recentCounts": [
@@ -4062,12 +4083,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:nantes-java-user-group": {
 			"recentCounts": [
@@ -4079,12 +4101,13 @@
 				1,
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:aws-sbg-at-polytechnic-institute-of-paris": {
 			"recentCounts": [
@@ -4096,12 +4119,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-REHoVKcirC6ap3b": {
 			"recentCounts": [
@@ -4113,12 +4137,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-2RFnNXsSmBv6jxb": {
 			"recentCounts": [
@@ -4130,12 +4155,13 @@
 				0,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-qudVygmQRdEbrKC": {
 			"recentCounts": [
@@ -4147,12 +4173,13 @@
 				1,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:complexintelligence": {
 			"recentCounts": [
@@ -4164,12 +4191,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:wimlds_paris": {
 			"recentCounts": [
@@ -4181,12 +4209,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-power-bi-meetup-group": {
 			"recentCounts": [
@@ -4196,12 +4225,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:paris-transhumanisme": {
 			"recentCounts": [
@@ -4211,12 +4241,13 @@
 				2,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:finistai-club": {
 			"recentCounts": [
@@ -4226,12 +4257,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:frenchproduit-toulouse": {
 			"recentCounts": [
@@ -4241,12 +4273,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:data-science-responsable-et-de-confiance": {
 			"recentCounts": [
@@ -4256,12 +4289,13 @@
 				1,
 				1,
 				1,
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:bioptimus": {
 			"recentCounts": [
@@ -4271,12 +4305,13 @@
 				1,
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-TuVMkyvAzpvdxMP": {
 			"recentCounts": [
@@ -4286,12 +4321,13 @@
 				1,
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-xnDQkTnb7w62AMf": {
 			"recentCounts": [
@@ -4299,12 +4335,13 @@
 				1,
 				1,
 				1,
-				1
+				1,
+				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 0,
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:generative-ai-nantes": {
 			"recentCounts": [
@@ -4312,12 +4349,13 @@
 				1,
 				0,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:sf-hackersquad": {
 			"recentCounts": [
@@ -4325,123 +4363,152 @@
 				5,
 				5,
 				5,
-				4
+				4,
+				2
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 4,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 2,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:innodata": {
 			"recentCounts": [
 				2,
 				2,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:generaldata": {
 			"recentCounts": [
 				1,
 				0,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-TkcoSrJzwXc0OoH": {
 			"recentCounts": [
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-nmlSbgrgUcSc38s": {
 			"recentCounts": [
 				1,
 				1,
+				0,
 				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 0,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:clayclubs": {
 			"recentCounts": [
 				15,
 				13,
-				13
+				13,
+				12
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 13,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 12,
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:duc-bitcoin-meetup-paris": {
 			"recentCounts": [
+				10,
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"meetup:game-dev-idf": {
 			"recentCounts": [
+				10,
 				10
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 10,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:cal-ffRVBGHY7mTYyo2": {
 			"recentCounts": [
-				1
+				1,
+				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 0,
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:frenchproduit-toulouse": {
 			"recentCounts": [
+				1,
 				1
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
+			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastCountDate": "2026-12-12"
 		},
 		"luma-cal:softpyramid": {
 			"recentCounts": [
-				1
+				1,
+				0
 			],
 			"consecutiveFailures": 0,
-			"lastSuccess": "2026-12-11",
-			"lastCount": 1,
-			"lastCountDate": "2026-12-11"
+			"lastSuccess": "2026-12-12",
+			"lastCount": 0,
+			"lastCountDate": "2026-12-12"
+		},
+		"meetup:ai-performance-engineering-paris": {
+			"recentCounts": [
+				10
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-12",
+			"lastCount": 10,
+			"lastCountDate": "2026-12-12"
+		},
+		"luma-cal:Nomad_Global_Hub": {
+			"recentCounts": [
+				21
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-12",
+			"lastCount": 21,
+			"lastCountDate": "2026-12-12"
 		}
 	},
 	"etags": {
 		"https://aieventlist.ai/feed.xml": {
-			"etag": "W/\"6b1b95ef-1bf8f\"",
-			"lastModified": "Fri, 11 Dec 2026 06:19:27 GMT"
+			"etag": "W/\"6b1ce4f1-1bc2f\"",
+			"lastModified": "Sat, 12 Dec 2026 06:08:49 GMT"
 		},
 		"https://aieventlist.ai/cities/paris/events.ics": {
-			"etag": "\"6b1b95d2-17a5\"",
-			"lastModified": "Fri, 11 Dec 2026 06:18:58 GMT"
+			"etag": "\"6b1ce4d5-17a5\"",
+			"lastModified": "Sat, 12 Dec 2026 06:08:21 GMT"
 		},
 		"https://agentconfs.com/feeds/all.ics": {
 			"etag": "\"15ab90a7eb681420ea10d504edb22010\""
@@ -4453,47 +4520,47 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://www.briefia.fr/meetups": {
-			"etag": "W/\"ngfdwljbdo9uu3\""
+			"etag": "W/\"d5tyim9gyk9sts\""
 		},
 		"https://toulouse-tech-hub.fr/": {
-			"etag": "W/\"6b1b5f47-a53cc\"",
-			"lastModified": "Fri, 11 Dec 2026 02:26:15 GMT"
+			"etag": "W/\"6b1cae78-a53cc\"",
+			"lastModified": "Sat, 12 Dec 2026 02:16:24 GMT"
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/paris/events/": {
-			"etag": "W/\"bZGLpsRw6ows4SNQhGJnfATVqueqzjNE\""
+			"etag": "W/\"X40ZKaZmH_eiSKngpI7DSe6dDifVKPTf\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lyon/events/": {
-			"etag": "W/\"RcTH9h8OfI5n_ylYSVxsYlMrXLmCtZic\""
+			"etag": "W/\"j0ohcx_nHdeQNnd3wm0MCx8bDPUnqJBs\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/toulouse/events/": {
-			"etag": "W/\"obZMhGKKxObLtVBLmPN_RYCOPwlH2Pm_\""
+			"etag": "W/\"ulWqa63A5V_3BmKbeWWKU6KnI6_SX9Hn\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/marseille/events/": {
-			"etag": "W/\"8cksf55AtBidYZoUVR0X2Tv25thmXR7D\""
+			"etag": "W/\"G5WFB3FjcgEtOS3qCR8L8YKCxDLDQV-O\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nice/events/": {
-			"etag": "W/\"5eyqfp1YzeSf5caTNSdDXnjQZOrId2sV\""
+			"etag": "W/\"4VfthRxj6lgxSam9QjMhjvk2fW0gtXOF\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/bordeaux/events/": {
-			"etag": "W/\"24o3lftasdgr19Z6nmZb1-7u2zP5qCHQ\""
+			"etag": "W/\"nlKExcQzszruIEC6fERdTFWaRHbdrune\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lille/events/": {
-			"etag": "W/\"NwY6wAHRVTJBxMEmmztuAfSlWOEotkd9\""
+			"etag": "W/\"vIT6zpSixTrNuWfaukyVY-U31rxoPQgx\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nantes/events/": {
-			"etag": "W/\"fWcU3iEl9dMD2Q6OxsfBrxCn1ALK6clX\""
+			"etag": "W/\"8AzSFDSeC0lygCJuZVhVOIGdAzn6K-0p\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/rennes/events/": {
-			"etag": "W/\"_oPAlAqJMY88NKEo9WtOWkiK56OqGc_A\""
+			"etag": "W/\"JXu4bkviLofqzw86j9B1G7byfOtlsmue\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/grenoble/events/": {
-			"etag": "W/\"uc3AlpHzFsHoq0AUHWSKxXZEuSOqdSwI\""
+			"etag": "W/\"dITKr9BfGZLe38o7h4WEB3ez6ipJp1dL\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/strasbourg/events/": {
-			"etag": "W/\"A1zM-Ey7lQa1sw-z6ecNBk6MC2rqKMv0\""
+			"etag": "W/\"4-pplxo-xhwYPIPxZzbb4I8QE1UnueuS\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/montpellier/events/": {
-			"etag": "W/\"cx_QWAmxBsOOR6HpSaAdHphIeby-Gm8K\""
+			"etag": "W/\"koeAoUnycFjSvYVrXWarcABa4X466j9W\""
 		}
 	},
 	"pageHashes": {
