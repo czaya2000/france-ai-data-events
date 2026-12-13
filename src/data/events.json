@@ -42,253 +42,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "ce-n-est-pas-elle-c-est-toi-le-guide-ultime-pour-utilisateur-strasbourg-2026",
-    "title": "« Ce n’est pas elle, c’est toi » Le guide ultime pour utilisateurs toxiques d’IA",
-    "date": "2026-12-09",
-    "time": "18:00–20:00",
-    "city": "Strasbourg",
-    "venue": "SSW Strasbourg, 19 Rue du Fossé des Treize Niveau 4, 67000 Strasbourg, France",
-    "format": "Meetup",
-    "topics": [
-      "AI assistants",
-      "LLM"
-    ],
-    "organiser": "Strasbourg DevConnect",
-    "cost": "Free",
-    "url": "https://www.meetup.com/strasbourg-net-group/events/317469495/",
-    "source": "Meetup",
-    "blurb": "Strasbourg DevConnect talk by Ayoub Hidri on why AI assistants misbehave and how to turn corrections into lasting configuration.",
-    "blurb_en": "Strasbourg DevConnect talk by Ayoub Hidri on why AI assistants misbehave and how to turn corrections into lasting configuration.",
-    "blurb_fr": "Talk de Strasbourg DevConnect, par Ayoub Hidri, sur les causes du comportement des assistants IA et la façon de transformer les corrections en configuration durable.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "agents-alignment-aperitifs-researchers-builders-happy-hour-n-paris-2026",
-    "title": "Agents, Alignment & Apéritifs: Researchers & Builders Happy Hour @ NeurIPS 2026",
-    "date": "2026-12-09",
-    "time": "18:30–21:00",
-    "city": "Paris",
-    "format": "Networking",
-    "topics": [
-      "AI agents",
-      "AI alignment",
-      "Networking"
-    ],
-    "organiser": "Innodata Inc.",
-    "cost": "Not listed",
-    "url": "https://luma.com/5seeti67",
-    "source": "Luma",
-    "blurb": "Informal evening in Paris for AI researchers and builders, hosted by Innodata Inc. and tied to NeurIPS 2026.",
-    "blurb_en": "Informal evening in Paris for AI researchers and builders, hosted by Innodata Inc. and tied to NeurIPS 2026.",
-    "blurb_fr": "Soirée informelle à Paris pour chercheurs et développeurs en IA, organisée par Innodata Inc. autour de NeurIPS 2026.",
-    "firstSeen": "2026-12-08"
-  },
-  {
-    "id": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-fr-2026",
-    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
-    "date": "2026-12-09",
-    "time": "19:00–20:00",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "Agentic AI",
-      "LLM",
-      "Durable execution"
-    ],
-    "organiser": "Paris AI Developers Group",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/paris-ai-tech-talk/events/317683726/",
-    "source": "Meetup",
-    "blurb": "Online deep-dive tech talks on AI, LLMs and agentic AI, with hands-on code labs, run by the Paris AI Developers Group with Diagrid and AWS.",
-    "blurb_en": "Online deep-dive tech talks on AI, LLMs and agentic AI, with hands-on code labs, run by the Paris AI Developers Group with Diagrid and AWS.",
-    "blurb_fr": "Présentations techniques en ligne sur l'IA, les LLM et les agents, avec ateliers de code pratiques, organisées par le Paris AI Developers Group avec Diagrid et AWS.",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "id": "applied-ai-ethics-monthlymixer-where-innovation-meets-respon-online-fr-2026",
-    "title": "Applied AI Ethics MonthlyMixer - Where Innovation Meets Responsibility",
-    "date": "2026-12-09",
-    "time": "17:00–19:00",
-    "city": "Online (FR)",
-    "format": "Networking",
-    "topics": [
-      "AI ethics",
-      "Responsible AI"
-    ],
-    "organiser": "Analytics.Club Paris",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ac-cdg/events/317500310/",
-    "source": "Meetup",
-    "blurb": "Monthly open-format mixer for people building and questioning AI, with unmoderated chats on ethics, bias and transparency and video networking.",
-    "blurb_en": "Monthly open-format mixer for people building and questioning AI, with unmoderated chats on ethics, bias and transparency and video networking.",
-    "blurb_fr": "Rencontre mensuelle libre autour de l'IA appliquée, avec échanges non modérés sur l'éthique, les biais et la transparence, et mise en relation en visio.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "bonifiez-votre-conformite-douaniere-grace-a-l-intelligence-a-online-fr-2026",
-    "title": "Bonifiez votre conformité douanière grâce à l’intelligence artificielle",
-    "date": "2026-12-09",
-    "time": "16:00–18:00",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "Applied AI",
-      "Customs compliance"
-    ],
-    "organiser": "Rémy Franzoni",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.ca/e/billets-bonifiez-votre-conformite-douaniere-grace-a-lintelligence-artificielle-2004879720213",
-    "source": "Brief IA",
-    "blurb": "Online session organised by Rémy Franzoni on using artificial intelligence to improve customs compliance.",
-    "blurb_en": "Online session organised by Rémy Franzoni on using artificial intelligence to improve customs compliance.",
-    "blurb_fr": "Séance en ligne organisée par Rémy Franzoni sur l'usage de l'intelligence artificielle pour améliorer la conformité douanière.",
-    "firstSeen": "2026-11-23"
-  },
-  {
-    "id": "building-together-share-your-work-find-your-people-w-the-ai--paris-2026-2026-12-09",
-    "title": "Building Together: Share Your Work, Find Your People (w/ The AI Collective)",
-    "date": "2026-12-09",
-    "time": "16:00–17:00",
-    "city": "Paris",
-    "format": "Networking",
-    "topics": [
-      "AI community",
-      "Networking"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-du-12-09",
-    "source": "Luma",
-    "blurb": "Community get-together in Paris organised by The AI Collective, where members share their work and meet others.",
-    "blurb_en": "Community get-together in Paris organised by The AI Collective, where members share their work and meet others.",
-    "blurb_fr": "Rencontre communautaire parisienne organisée par The AI Collective, pour présenter son travail et rencontrer d'autres membres.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "claude-pour-dirigeants-venez-vous-former-gratuitement-paris-2026-2026-12-09",
-    "title": "Claude pour dirigeants : venez vous former gratuitement",
-    "date": "2026-12-09",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "12 Rue Chabanais, Paris",
-    "format": "Workshop",
-    "topics": [
-      "Claude",
-      "Generative AI",
-      "Executive training"
-    ],
-    "organiser": "Personal",
-    "cost": "Free",
-    "url": "https://luma.com/qpfv3vwq",
-    "source": "Luma",
-    "blurb": "Free training session on using Claude, aimed at company managers, in Paris.",
-    "blurb_en": "Free training session on using Claude, aimed at company managers, in Paris.",
-    "blurb_fr": "Session de formation gratuite à l'utilisation de Claude, destinée aux dirigeants, à Paris.",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "id": "generative-ai-paris-9-decembre-2026-le-wagon-paris-2026",
-    "title": "Generative AI Paris - 9 décembre 2026 @Le Wagon",
-    "date": "2026-12-09",
-    "time": "18:30–22:30",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Generative AI"
-    ],
-    "organiser": "Generative AI Paris",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/generative-ai-paris/events/317686390/",
-    "source": "Meetup",
-    "blurb": "Monthly Generative AI Paris evening at Le Wagon in Paris, with talks on AI agents and a short news segment on generative AI.",
-    "blurb_en": "Monthly Generative AI Paris evening at Le Wagon in Paris, with talks on AI agents and a short news segment on generative AI.",
-    "blurb_fr": "Soirée mensuelle de Generative AI Paris au Wagon, à Paris, avec des interventions sur les agents IA et un point d'actualité sur l'IA générative.",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "id": "grenoble-intelligence-artificielle-actu-et-trend-2027-grenoble-2026",
-    "title": "Grenoble Intelligence Artificielle - Actu et trend 2027",
-    "date": "2026-12-09",
-    "time": "19:00–20:30",
-    "city": "Grenoble",
-    "venue": "Le Minimistan, Cour Marcel Reymond, Rue des Minimes",
-    "format": "Meetup",
-    "topics": [
-      "LLM",
-      "AI news"
-    ],
-    "organiser": "Grenoble Intelligence Artificielle & Open Source",
-    "cost": "Free",
-    "url": "https://www.meetup.com/grenoble-open-artificial-intelligence-meetup-group/events/317655505/",
-    "source": "Meetup",
-    "blurb": "Informal evening at a Grenoble bar on recent AI news and research, including knowledge transfer between LLMs and weight-space programming.",
-    "blurb_en": "Informal evening at a Grenoble bar on recent AI news and research, including knowledge transfer between LLMs and weight-space programming.",
-    "blurb_fr": "Rencontre informelle dans un bar de Grenoble consacrée à l'actualité et à la recherche en IA, notamment les LLM et la programmation de l'espace des poids.",
-    "firstSeen": "2026-12-03"
-  },
-  {
-    "id": "hermes-un-agent-ia-qui-travaille-pour-vous-meme-quand-vous-n-quimper-2026",
-    "title": "Hermes : un agent IA qui travaille pour vous, même quand vous n’êtes pas là",
-    "date": "2026-12-09",
-    "time": "18:30–20:30",
-    "city": "Quimper",
-    "venue": "La French Tech Brest Bretagne Ouest | Lannion - Morlaix - Quimper, 25 Rue de Pontaniou, 29200 Brest, France",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Open source"
-    ],
-    "organiser": "Finist'AI Club",
-    "cost": "Free",
-    "url": "https://www.meetup.com/finistai-club/events/317655283/",
-    "source": "Meetup",
-    "blurb": "Presentation at Finist'AI Club on Hermes Agent, an open-source AI agent that runs recurring tasks from messaging apps such as Telegram, Slack or WhatsApp.",
-    "blurb_en": "Presentation at Finist'AI Club on Hermes Agent, an open-source AI agent that runs recurring tasks from messaging apps such as Telegram, Slack or WhatsApp.",
-    "blurb_fr": "Présentation d'Hermes Agent, un agent IA open source qui exécute des tâches récurrentes depuis des messageries comme Telegram, Slack ou WhatsApp.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "neurips-ai-research-dinner-hosted-by-balderton-paris-2026",
-    "title": "NeurIPS AI research dinner hosted by Balderton",
-    "date": "2026-12-09",
-    "time": "19:30–22:30",
-    "city": "Paris",
-    "format": "Networking",
-    "topics": [
-      "AI research",
-      "NeurIPS"
-    ],
-    "organiser": "Personal",
-    "cost": "Not listed",
-    "url": "https://luma.com/zgiisvv1",
-    "source": "Luma",
-    "blurb": "A dinner in Paris on AI research topics linked to NeurIPS, hosted by Balderton Capital.",
-    "blurb_en": "A dinner in Paris on AI research topics linked to NeurIPS, hosted by Balderton Capital.",
-    "blurb_fr": "Dîner à Paris autour de la recherche en IA, en lien avec NeurIPS, organisé par Balderton Capital.",
-    "firstSeen": "2026-11-30"
-  },
-  {
-    "id": "quel-est-le-niveau-de-maturite-ia-de-votre-agence-de-marketi-online-fr-2026",
-    "title": "Quel est le niveau de maturité IA de votre agence de marketing ?",
-    "date": "2026-12-09",
-    "time": "12:30–13:30",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "AI",
-      "Marketing"
-    ],
-    "organiser": "Challenge IA",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/billets-quel-est-le-niveau-de-maturite-ia-de-votre-agence-de-marketing-2003669201519",
-    "source": "Brief IA",
-    "blurb": "Online session by Challenge IA on how mature marketing agencies are in their use of AI.",
-    "blurb_en": "Online session by Challenge IA on how mature marketing agencies are in their use of AI.",
-    "blurb_fr": "Session en ligne de Challenge IA sur le niveau de maturité des agences de marketing dans leur usage de l'IA.",
-    "firstSeen": "2026-11-21"
-  },
-  {
     "id": "atelier-automatisez-vos-taches-avec-des-outils-ia-le-mans-2026",
     "title": "[ATELIER] Automatisez vos tâches avec des outils IA !",
     "date": "2026-12-10",
@@ -1920,6 +1673,50 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "marseille-tech-mixer-and-social-tech-ai-data-it-marseille-2026",
+    "title": "Marseille Tech Mixer and Social (Tech / AI / Data / IT)",
+    "date": "2026-12-18",
+    "time": "18:00–21:00",
+    "city": "Marseille",
+    "venue": "LOCHNESS",
+    "format": "Networking",
+    "topics": [
+      "Tech",
+      "AI",
+      "Data"
+    ],
+    "organiser": "Marseille Tech Social",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/marseille-tech-mixer-and-social-tech-ai-data-it-tickets-1989646113084",
+    "source": "Brief IA",
+    "blurb": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
+    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
+    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Marseille, au LOCHNESS.",
+    "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "paris-tech-mixer-and-social-tech-ai-data-it-paris-2026",
+    "title": "Paris Tech Mixer and Social (Tech / AI / Data / IT)",
+    "date": "2026-12-18",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "venue": "O’Sullivans - Champs-Élysées",
+    "format": "Networking",
+    "topics": [
+      "Tech",
+      "AI",
+      "Data"
+    ],
+    "organiser": "Paris Tech Social",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/paris-tech-mixer-and-social-tech-ai-data-it-tickets-1986014617182",
+    "source": "Brief IA",
+    "blurb": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
+    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
+    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
+    "firstSeen": "2026-12-13"
+  },
+  {
     "id": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
     "title": "L'IA au service du droit : gagner du temps sans perdre en rigueur",
     "date": "2026-12-19",
@@ -2021,6 +1818,27 @@
     "firstSeen": "2026-12-10"
   },
   {
+    "id": "l-experience-mirokai-musee-robotique-et-ia-paris-2026-2026-12-23",
+    "title": "L'expérience Mirokaï - Musée Robotique et IA",
+    "date": "2026-12-23",
+    "time": "10:00–11:00",
+    "city": "Paris",
+    "venue": "18 Rue de la Fontaine au Roi",
+    "format": "Workshop",
+    "topics": [
+      "Robotics",
+      "AI"
+    ],
+    "organiser": "Enchanted Tools Paris",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/lexperience-mirokai-musee-robotique-et-ia-tickets-2000576244401",
+    "source": "Brief IA",
+    "blurb": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
+    "blurb_en": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
+    "blurb_fr": "Visite d'un musée consacré à la robotique et à l'IA, organisée par Enchanted Tools à Paris.",
+    "firstSeen": "2026-12-13"
+  },
+  {
     "id": "aidatatech-connect-global-virtual-networking-event-for-ai-da-online-fr-2026-2026-12-24",
     "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
     "date": "2026-12-24",
@@ -2060,6 +1878,50 @@
     "blurb_en": "Club Data Nice informal Thursday evening at a bar, alongside L'Apéro de l'IA, to chat about data projects and news.",
     "blurb_fr": "Rencontre informelle du Club Data Nice un jeudi soir dans un bar, avec L'Apéro de l'IA, pour parler projets et actualités data.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "marseille-tech-mixer-and-social-tech-ai-data-it-marseille-2026-2026-12-25",
+    "title": "Marseille Tech Mixer and Social (Tech / AI / Data / IT)",
+    "date": "2026-12-25",
+    "time": "18:00–21:00",
+    "city": "Marseille",
+    "venue": "LOCHNESS",
+    "format": "Networking",
+    "topics": [
+      "Tech",
+      "AI",
+      "Data"
+    ],
+    "organiser": "Marseille Tech Social",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/marseille-tech-mixer-and-social-tech-ai-data-it-tickets-1989646114087",
+    "source": "Brief IA",
+    "blurb": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
+    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
+    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Marseille, au LOCHNESS.",
+    "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "paris-tech-mixer-and-social-tech-ai-data-it-paris-2026-2026-12-25",
+    "title": "Paris Tech Mixer and Social (Tech / AI / Data / IT)",
+    "date": "2026-12-25",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "venue": "O’Sullivans - Champs-Élysées",
+    "format": "Networking",
+    "topics": [
+      "Tech",
+      "AI",
+      "Data"
+    ],
+    "organiser": "Paris Tech Social",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/paris-tech-mixer-and-social-tech-ai-data-it-tickets-1986014618185",
+    "source": "Brief IA",
+    "blurb": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
+    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
+    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
+    "firstSeen": "2026-12-13"
   },
   {
     "id": "build-your-2027-vision-board-app-with-ai-free-live-workshop-paris-2027",
@@ -2140,6 +2002,28 @@
     "blurb_en": "Session by Le Wagon Bordeaux on using AI to gather market, prospect and competitor data and turn it into decision support.",
     "blurb_fr": "Séance de Le Wagon Bordeaux sur l’usage de l’IA pour rassembler des données de marché, de prospects et de concurrents, et en tirer une aide à la décision.",
     "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "ai-x-finance-sciences-po-paris-hackathon-paris-2027",
+    "title": "AI x Finance Sciences Po Paris Hackathon",
+    "date": "2027-01-12",
+    "endDate": "2027-01-13",
+    "time": "09:00",
+    "city": "Paris",
+    "venue": "A, 27 Rue Saint-Guillaume, Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Finance"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/er4gz5q5",
+    "source": "Luma",
+    "blurb": "Hackathon combining AI and finance, held in Paris at Sciences Po.",
+    "blurb_en": "Hackathon combining AI and finance, held in Paris at Sciences Po.",
+    "blurb_fr": "Hackathon sur l'IA appliquée à la finance, organisé à Paris à Sciences Po.",
+    "firstSeen": "2026-12-13"
   },
   {
     "id": "chatgpt-fonctions-avancees-online-fr-2027",
@@ -2261,6 +2145,27 @@
     "blurb_en": "An online masterclass by marketing-ai on artificial intelligence applied to law.",
     "blurb_fr": "Masterclass en ligne consacrée à l'intelligence artificielle appliquée au droit, proposée par marketing-ai.",
     "firstSeen": "2026-11-22"
+  },
+  {
+    "id": "flupa-bordeaux-l-ia-produit-qui-repond-du-resultat-bordeaux-2027",
+    "title": "[Flupa Bordeaux] L’IA produit. Qui répond du résultat ?",
+    "date": "2027-01-14",
+    "time": "18:30–21:00",
+    "city": "Bordeaux",
+    "venue": "Aquinum - Le Node",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "Accountability"
+    ],
+    "organiser": "FLUPA Bordeaux",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/flupa-bordeaux-lia-produit-qui-repond-du-resultat-tickets-2006637986234?aff=oddtdtcreator&keep_tld=true",
+    "source": "Brief IA",
+    "blurb": "Community evening in Bordeaux on who is accountable for results when AI is used in production, at Aquinum - Le Node.",
+    "blurb_en": "Community evening in Bordeaux on who is accountable for results when AI is used in production, at Aquinum - Le Node.",
+    "blurb_fr": "Soirée communautaire à Bordeaux sur la responsabilité des résultats produits par l'IA en production, à Aquinum - Le Node.",
+    "firstSeen": "2026-12-13"
   },
   {
     "id": "webinaire-ardoise-anonymiser-pseudonymiser-pour-diffuser-des-online-fr-2027",

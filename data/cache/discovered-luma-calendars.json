@@ -415,6 +415,14 @@
 			"via": "meetup:nomad-founders-investorsamsterdam",
 			"firstSeen": "2026-12-12",
 			"trust": "noisy"
+		},
+		"cal-k6udONLxrwDvKPr": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-13",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -662,6 +670,16 @@
 		"c4jrljj4": "cal-mmnYmrfNgxGdvQb",
 		"mistral-jqs5": "cal-mmnYmrfNgxGdvQb",
 		"i5idr1lg": "cal-yewLcYRBZ9amaiy",
-		"ai-u3on": "cal-xpnypCkGRQUAEjo"
+		"ai-u3on": "cal-xpnypCkGRQUAEjo",
+		"er4gz5q5": "cal-k6udONLxrwDvKPr",
+		"aic-kul-20270115": "cal-E74MDlDKBaeAwXK",
+		"mgbexj35": "cal-nWMs45GZBmXxkFv",
+		"lxt2jgzc": "cal-nWMs45GZBmXxkFv",
+		"s4macvx2": "cal-nWMs45GZBmXxkFv",
+		"ohf9yr9a": "cal-nWMs45GZBmXxkFv",
+		"prakfv3f": "cal-nWMs45GZBmXxkFv",
+		"m5ncmrml": "cal-nWMs45GZBmXxkFv",
+		"punojdfe": "cal-nWMs45GZBmXxkFv",
+		"xifrocl9": "cal-nWMs45GZBmXxkFv"
 	}
 }

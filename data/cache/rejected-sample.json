@@ -91,24 +91,6 @@
 			]
 		},
 		{
-			"kept": "World AI Cannes Festival",
-			"merged": "World AI Cannes Festival 2027",
-			"date": "2027-02-10",
-			"sources": [
-				"agentconfs",
-				"briefia-meetups"
-			]
-		},
-		{
-			"kept": "AI for Chip Design @NeurIPS",
-			"merged": "AI for Chip Design at NeurIPS 2026",
-			"date": "2026-12-12",
-			"sources": [
-				"agentconfs",
-				"createwith-paris"
-			]
-		},
-		{
 			"kept": "Le rendez-vous des AI Builders #14 - Hosted by « ever-T | Groupe Wold »",
 			"merged": "Le rendez-vous des AI Builders #14 — hosted by ever-T | Groupe Wold",
 			"date": "2026-12-14",
