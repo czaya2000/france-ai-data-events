@@ -461,6 +461,27 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-14"
+		},
+		"grenoble-conversational-english": {
+			"firstSeen": "2026-12-14",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-14"
+		},
+		"paris-data-science-odsc": {
+			"firstSeen": "2026-12-14",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-14"
+		},
+		"computer-vision-israel-meetup": {
+			"firstSeen": "2026-12-14",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-14"
 		}
 	}
 }

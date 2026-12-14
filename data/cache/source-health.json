@@ -6,7 +6,7 @@
 		},
 		"allai-fr": {
 			"lastSuccess": "2026-12-07",
-			"consecutiveFailures": 2,
+			"consecutiveFailures": 3,
 			"lastError": "HTTP 403"
 		},
 		"prairie-psai": {
@@ -564,7 +564,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 0,
+			"lastCount": 10,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:lyon-data-science": {
@@ -1180,7 +1180,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:ai-for-dev": {
@@ -1246,7 +1246,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 19,
+			"lastCount": 16,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:datacraft": {
@@ -1290,7 +1290,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 3,
+			"lastCount": 2,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:genai-collective": {
@@ -1312,7 +1312,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 36,
+			"lastCount": 35,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:airstreet": {
@@ -1554,7 +1554,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:machina": {
@@ -1620,7 +1620,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 28,
+			"lastCount": 30,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:neo4j": {
@@ -1854,7 +1854,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 162,
+			"lastCount": 155,
 			"lastCountDate": "2026-12-14"
 		},
 		"aieventlist-paris": {
@@ -2143,7 +2143,7 @@
 				1,
 				1
 			],
-			"consecutiveFailures": 2,
+			"consecutiveFailures": 3,
 			"lastSuccess": "2026-12-12",
 			"lastCount": 1,
 			"lastCountDate": "2026-12-12",
@@ -2168,7 +2168,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 20,
+			"lastCount": 6,
 			"lastCountDate": "2026-12-14"
 		},
 		"aniti-rss": {
@@ -2245,7 +2245,7 @@
 				0,
 				0
 			],
-			"consecutiveFailures": 12,
+			"consecutiveFailures": 13,
 			"lastSuccess": "2026-12-03",
 			"lastCount": 0,
 			"lastCountDate": "2026-12-03",
@@ -2512,7 +2512,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:alpesjug": {
@@ -2666,7 +2666,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:software-craftsmanship-lille": {
@@ -3092,7 +3092,7 @@
 			"consecutiveFailures": 0
 		},
 		"vivatech": {
-			"consecutiveFailures": 5,
+			"consecutiveFailures": 6,
 			"lastError": "HTTP 403"
 		},
 		"meetup:golang-paris": {
@@ -3232,7 +3232,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:cal-zEeI5VCF8jeLwjB": {
@@ -3276,7 +3276,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-cal:cal-5a2J8U3e8jKPu3W": {
@@ -3829,7 +3829,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:nomad-founders-investorsamsterdam": {
@@ -4126,7 +4126,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:nantes-java-user-group": {
@@ -4266,7 +4266,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:paris-power-bi-meetup-group": {
@@ -4511,7 +4511,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 10,
+			"lastCount": 11,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:duc-bitcoin-meetup-paris": {
@@ -4614,6 +4614,42 @@
 			"lastSuccess": "2026-12-14",
 			"lastCount": 3,
 			"lastCountDate": "2026-12-14"
+		},
+		"meetup:grenoble-conversational-english": {
+			"recentCounts": [
+				1
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-14",
+			"lastCount": 1,
+			"lastCountDate": "2026-12-14"
+		},
+		"meetup:paris-data-science-odsc": {
+			"recentCounts": [
+				3
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-14",
+			"lastCount": 3,
+			"lastCountDate": "2026-12-14"
+		},
+		"meetup:computer-vision-israel-meetup": {
+			"recentCounts": [
+				10
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-14",
+			"lastCount": 10,
+			"lastCountDate": "2026-12-14"
+		},
+		"luma-cal:aitinkerers": {
+			"recentCounts": [
+				1
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-14",
+			"lastCount": 1,
+			"lastCountDate": "2026-12-14"
 		}
 	},
 	"etags": {
@@ -4635,51 +4671,51 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://www.briefia.fr/meetups": {
-			"etag": "W/\"luhveew8ma29x\""
+			"etag": "W/\"oy99hufd7gb1l5\""
 		},
 		"https://toulouse-tech-hub.fr/": {
-			"etag": "W/\"6b1f3ad7-a53cc\"",
-			"lastModified": "Mon, 14 Dec 2026 00:39:51 GMT"
+			"etag": "W/\"6b1f3ad6-a53cc\"",
+			"lastModified": "Mon, 14 Dec 2026 00:39:50 GMT"
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/paris/events/": {
-			"etag": "W/\"giS-XQH3ERPT3z1a-HMW6lei9r6Mi0rt\""
+			"etag": "W/\"OkMLFBoGaTZ7xdOC1HHeQAYZ_79dFqou\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lyon/events/": {
-			"etag": "W/\"4fU46MUsJtimCx77qQljDcaICfVNkNnh\""
+			"etag": "W/\"q3EXE0U1TcHBIXO1YJ3WWAiRBov3BjR0\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/toulouse/events/": {
-			"etag": "W/\"z1xQdN4f41K9CG9-c2-huXlLpWRgZ5ms\""
+			"etag": "W/\"GO-OlV9eqYfqzSiLE4Iadq1WsoyKwtVh\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/marseille/events/": {
-			"etag": "W/\"1yJo7A7egJCop7Cc62sczOEt8sRjgn-w\""
+			"etag": "W/\"MhUU2h3-5k3xXJUHCSCQzBLlllDMg5vf\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nice/events/": {
-			"etag": "W/\"h2gPnj3AVXSuqvv7BQR3vA78GQWD0e2N\""
+			"etag": "W/\"ZM5fWsciZLNgmcPfAnxxHhpIuUfKugiP\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/bordeaux/events/": {
-			"etag": "W/\"zXhzBA6wyq7L_TdgoHjrA3ROjEnLL_pv\""
+			"etag": "W/\"6gl2bt7RPnm7UaQ88nIf6hkwEJXez1t8\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lille/events/": {
-			"etag": "W/\"8oyMuMOz65A4RvnAYr_YNtZiht7slRJq\""
+			"etag": "W/\"80hpSNjAUjMBJCMBNkQmKX6cLPf5Q0_S\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nantes/events/": {
-			"etag": "W/\"lVJ2DtzvwxPGB_mhDj2SquyJRF1qNyJw\""
+			"etag": "W/\"GKm68UkpuOmeV-9Jx6rHGZApdLr6ja3T\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/rennes/events/": {
-			"etag": "W/\"1-n2cik4G8-HT2kE02nyfKQE4zM8yMQj\""
+			"etag": "W/\"Eh4TFeVjNYAQXuxYdlAYK_J6oed7RMrP\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/grenoble/events/": {
-			"etag": "W/\"InTE_trQlMOTgMgB3D6yVOoIJlyx8Cda\""
+			"etag": "W/\"A87lpk9QRBt0KItHljXDytx0oZ6wmdoW\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/strasbourg/events/": {
-			"etag": "W/\"a8eSsS4cnpJW0_jB6oTbHCIGtAmGJQsy\""
+			"etag": "W/\"WXB-lvLpXbKPemyE28D_NV7k4rLfYwtV\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/montpellier/events/": {
-			"etag": "W/\"ycbsk1Y6indZiKCFyBnIFLMTLjIoqcRv\""
+			"etag": "W/\"C7OuvGKIWtvjo-tBzBF1M_x-RuUAAL8f\""
 		}
 	},
 	"pageHashes": {
-		"hub-franceia": "4e812af449857e34a67b0afd51bcfd3139a96d23",
+		"hub-franceia": "b15a43db7cc97c5aea9fea0e9eef46cd9048ddd5",
 		"allai-fr": "7a854e846b2581b0f22fd9575fb4ccc01f0ba239",
 		"miai": "d63f82dea93a9cf87115062babeea6a0b8a6a447",
 		"3ia-cote-d-azur": "8c61811be809f7e65602c9958a7481c6997a32dd",

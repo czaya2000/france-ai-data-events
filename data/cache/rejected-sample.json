@@ -91,12 +91,12 @@
 			]
 		},
 		{
-			"kept": "Le rendez-vous des AI Builders #14 - Hosted by « ever-T | Groupe Wold »",
-			"merged": "Le rendez-vous des AI Builders #14 — hosted by ever-T | Groupe Wold",
-			"date": "2026-12-14",
+			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
+			"merged": "AI Tinkerers Paris — Demo Night (18. Januar 2027)",
+			"date": "2027-01-18",
 			"sources": [
-				"meetup:ai-first",
-				"createwith-paris"
+				"aitinkerers-paris",
+				"briefia-meetups"
 			]
 		},
 		{

@@ -17,7 +17,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-08",
+			"lastSeen": "2026-12-14",
 			"end": "2026-12-20",
 			"sources": [
 				"briefia-meetups"
@@ -5849,7 +5849,8 @@
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:alpescraft-grenoble-meetup",
-				"brainberg-fr"
+				"brainberg-fr",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -6269,7 +6270,8 @@
 				"aitinkerers-paris",
 				"createwith-paris",
 				"aieventlist-paris",
-				"aieventlist-europe"
+				"aieventlist-europe",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -6481,7 +6483,8 @@
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
-				"briefia-meetups"
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6571,7 +6574,8 @@
 			"lastSeen": "2026-12-14",
 			"end": "2027-01-21",
 			"sources": [
-				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6594,7 +6598,8 @@
 			"end": "2027-01-27",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
-				"briefia-meetups"
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6676,7 +6681,8 @@
 			"end": "2027-02-09",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
-				"briefia-meetups"
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6699,7 +6705,8 @@
 			"end": "2027-02-10",
 			"sources": [
 				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
-				"briefia-meetups"
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6746,7 +6753,8 @@
 			"lastSeen": "2026-12-14",
 			"end": "2027-02-24",
 			"sources": [
-				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6768,7 +6776,8 @@
 			"lastSeen": "2026-12-14",
 			"end": "2027-02-25",
 			"sources": [
-				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -6790,7 +6799,8 @@
 			"lastSeen": "2026-12-14",
 			"end": "2027-03-10",
 			"sources": [
-				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -7205,7 +7215,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-03",
+			"lastSeen": "2026-12-14",
 			"end": "2027-01-14",
 			"sources": [
 				"luma-cal:datacraft",
@@ -7944,7 +7954,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-04",
+			"lastSeen": "2026-12-14",
 			"end": "2026-12-14",
 			"sources": [
 				"meetup:ai-first",
@@ -9673,10 +9683,11 @@
 			"decision": "rejected",
 			"reason": "jobs",
 			"firstSeen": "2026-12-08",
-			"lastSeen": "2026-12-08",
+			"lastSeen": "2026-12-14",
 			"end": "2027-01-14",
 			"sources": [
-				"eventbrite-paris"
+				"eventbrite-paris",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -9827,10 +9838,11 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-12-08",
-			"lastSeen": "2026-12-08",
+			"lastSeen": "2026-12-14",
 			"end": "2027-01-15",
 			"sources": [
-				"eventbrite-paris"
+				"eventbrite-paris",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -10043,7 +10055,8 @@
 			"end": "2027-01-07",
 			"sources": [
 				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
-				"brainberg-fr"
+				"brainberg-fr",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -10065,7 +10078,9 @@
 			"lastSeen": "2026-12-14",
 			"end": "2027-01-13",
 			"sources": [
-				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -10511,7 +10526,8 @@
 			"lastSeen": "2026-12-14",
 			"end": "2027-03-11",
 			"sources": [
-				"meetup:paris-ai-machine-learning-and-computer-vision-meetup"
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
 			],
 			"missingDays": 0
 		},
@@ -11268,7 +11284,8 @@
 			"end": "2027-01-13",
 			"sources": [
 				"luma-paris",
-				"luma-cal:cal-k6udONLxrwDvKPr"
+				"luma-cal:cal-k6udONLxrwDvKPr",
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		},
@@ -11402,6 +11419,702 @@
 			"end": "2027-01-09",
 			"sources": [
 				"meetup:cafes-debats-nantais"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-projet-bordeaux-2027-01-07": {
+			"decision": "accepted",
+			"eventId": "l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-p-bordeaux-2027",
+			"firstSeen": "2026-12-09",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-07",
+			"sources": [
+				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
+				"brainberg-fr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2006132984761": {
+			"decision": "accepted",
+			"eventId": "l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-p-bordeaux-2027",
+			"firstSeen": "2026-12-09",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-07",
+			"sources": [
+				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
+				"brainberg-fr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317750271": {
+			"decision": "accepted",
+			"eventId": "jan-13-physical-ai-meetup-general-purpose-robots-online-fr-2027",
+			"firstSeen": "2026-12-09",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/nov-19-visualizing-and-debugging-hugging-face-s-lerobot-data-en-ligne-2026-11-19": {
+			"decision": "accepted",
+			"eventId": "jan-13-physical-ai-meetup-general-purpose-robots-online-fr-2027",
+			"firstSeen": "2026-12-09",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317403909": {
+			"decision": "accepted",
+			"eventId": "jan-14-mcp-agents-and-skills-meetup-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-14",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317517558": {
+			"decision": "accepted",
+			"eventId": "jan-21-ai-ml-and-computer-vision-meetup-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-21",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317517733": {
+			"decision": "accepted",
+			"eventId": "jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-bui-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-27",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317661733": {
+			"decision": "accepted",
+			"eventId": "feb-9-mcp-agents-and-skills-meetup-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-09",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317518759": {
+			"decision": "accepted",
+			"eventId": "feb-10-physical-ai-meetup-robot-brains-and-models-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-10",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"briefia-meetups",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317649865": {
+			"decision": "accepted",
+			"eventId": "feb-24-physical-ai-meetup-robotic-data-collection-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-24",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317571094": {
+			"decision": "accepted",
+			"eventId": "feb-25-mcp-agents-and-skills-meetup-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-25",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317554610": {
+			"decision": "accepted",
+			"eventId": "march-10-physical-ai-meetup-robotic-data-quality-and-evaluat-online-fr-2027",
+			"firstSeen": "2026-12-02",
+			"lastSeen": "2026-12-14",
+			"end": "2027-03-10",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/computer-vision-israel-meetup/events/317661455": {
+			"decision": "accepted",
+			"eventId": "march-11-mcp-agents-and-skills-meetup-online-fr-2027",
+			"firstSeen": "2026-12-10",
+			"lastSeen": "2026-12-14",
+			"end": "2027-03-11",
+			"sources": [
+				"meetup:paris-ai-machine-learning-and-computer-vision-meetup",
+				"meetup:computer-vision-israel-meetup"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/english-speaking-meetup-at-o-callaghan-irish-pub-meet-greet-grenoble-2026-12-18": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-11-29",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-16",
+			"sources": [
+				"meetup:alpescraft-grenoble-meetup",
+				"brainberg-fr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ai-x-finance-sciences-po-paris-hackathon-paris-2027-01-12": {
+			"decision": "accepted",
+			"eventId": "ai-x-finance-sciences-po-paris-hackathon-paris-2027",
+			"firstSeen": "2026-12-13",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"luma-paris",
+				"luma-cal:cal-k6udONLxrwDvKPr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ai-tinkerers-paris-demo-night-18-januar-2027-paris-2027-01-18": {
+			"decision": "accepted",
+			"eventId": "ai-tinkerers-paris-demo-night-jan-18-2027-paris-2027",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-18",
+			"sources": [
+				"aitinkerers-paris",
+				"createwith-paris",
+				"aieventlist-paris",
+				"aieventlist-europe",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:pizz ia debat ia|2026-12-20": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-20",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/piscine-discovery-ia-decouvre-le-code-a-42-paris-reserve-aux-femmes-paris-2027-01-11": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-15",
+			"sources": [
+				"eventbrite-paris",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/l-intelligence-artificielle-au-service-de-ma-recherche-d-emploi-paris-2027-01-14": {
+			"decision": "rejected",
+			"reason": "jobs",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-14",
+			"sources": [
+				"eventbrite-paris",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ai-agents-meetup-2-what-works-and-what-breaks-in-production-paris-2027-01-14": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-14",
+			"sources": [
+				"luma-cal:datacraft",
+				"briefia-meetups",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/paris-data-science-odsc/events/317565537": {
+			"decision": "accepted",
+			"eventId": "the-mid-call-switch-synthetic-voice-detection-and-routing-fo-online-fr-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-16",
+			"sources": [
+				"meetup:paris-data-science-odsc"
+			],
+			"missingDays": 0
+		},
+		"t:mid call switch synthetic voice detection routing voice ai|2026-12-16": {
+			"decision": "accepted",
+			"eventId": "the-mid-call-switch-synthetic-voice-detection-and-routing-fo-online-fr-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-16",
+			"sources": [
+				"meetup:paris-data-science-odsc"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/aic-ab-12-28": {
+			"decision": "accepted",
+			"eventId": "digital-tag-1-tag-you-re-it-w-the-ai-collective-paris-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-28",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"t:digital tag tag you re it ai collective|2026-12-28": {
+			"decision": "accepted",
+			"eventId": "digital-tag-1-tag-you-re-it-w-the-ai-collective-paris-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-28",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/paris-data-science-odsc/events/317671291": {
+			"decision": "accepted",
+			"eventId": "become-an-ai-builder-in-2027-inside-the-odsc-ai-accelerator-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-06",
+			"sources": [
+				"meetup:paris-data-science-odsc",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:become an ai builder inside odsc ai accelerator|2027-01-06": {
+			"decision": "accepted",
+			"eventId": "become-an-ai-builder-in-2027-inside-the-odsc-ai-accelerator-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-06",
+			"sources": [
+				"meetup:paris-data-science-odsc",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/become-an-ai-builder-in-2027-inside-the-odsc-ai-accelerator-en-ligne-2027-01-06": {
+			"decision": "accepted",
+			"eventId": "become-an-ai-builder-in-2027-inside-the-odsc-ai-accelerator-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-06",
+			"sources": [
+				"meetup:paris-data-science-odsc",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ia-et-sante-approche-pluridisciplinaire-de-la-robotique-aux-neurosciences-paris-2027-01-12": {
+			"decision": "accepted",
+			"eventId": "ia-et-sante-approche-pluridisciplinaire-de-la-robotique-aux--paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-12",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2005295707442": {
+			"decision": "accepted",
+			"eventId": "ia-et-sante-approche-pluridisciplinaire-de-la-robotique-aux--paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-12",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:ia sante approche pluridisciplinaire robotique neurosciences|2027-01-12": {
+			"decision": "accepted",
+			"eventId": "ia-et-sante-approche-pluridisciplinaire-de-la-robotique-aux--paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-12",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/health-data-hub/events/317821063": {
+			"decision": "accepted",
+			"eventId": "les-fondamentaux-a-connaitre-avant-de-rediger-un-protocole-d-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"t:fondamentaux connaitre avant rediger protocole recherche|2027-01-13": {
+			"decision": "accepted",
+			"eventId": "les-fondamentaux-a-connaitre-avant-de-rediger-un-protocole-d-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/auschwitz-a-l-epreuve-de-l-ia-entre-falsification-et-transmission-drancy-2027-01-17": {
+			"decision": "accepted",
+			"eventId": "auschwitz-a-l-epreuve-de-l-ia-entre-falsification-et-transmi-drancy-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-17",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:eventbrite/2005265548235": {
+			"decision": "accepted",
+			"eventId": "auschwitz-a-l-epreuve-de-l-ia-entre-falsification-et-transmi-drancy-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-17",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:auschwitz epreuve ia entre falsification transmission|2027-01-17": {
+			"decision": "accepted",
+			"eventId": "auschwitz-a-l-epreuve-de-l-ia-entre-falsification-et-transmi-drancy-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-17",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/paris-data-science-odsc/events/317789486": {
+			"decision": "accepted",
+			"eventId": "from-batch-to-real-time-build-a-data-foundation-for-analytic-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-27",
+			"sources": [
+				"meetup:paris-data-science-odsc"
+			],
+			"missingDays": 0
+		},
+		"t:from batch real time build data foundation analytics ai|2027-01-27": {
+			"decision": "accepted",
+			"eventId": "from-batch-to-real-time-build-a-data-foundation-for-analytic-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-27",
+			"sources": [
+				"meetup:paris-data-science-odsc"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/health-data-hub/events/317824141": {
+			"decision": "accepted",
+			"eventId": "ciblage-les-bonnes-pratiques-autour-de-la-base-principale-du-paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-01",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"t:ciblage bonnes pratiques autour base principale snds|2027-02-01": {
+			"decision": "accepted",
+			"eventId": "ciblage-les-bonnes-pratiques-autour-de-la-base-principale-du-paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-01",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/sparks-trust-but-verify": {
+			"decision": "accepted",
+			"eventId": "sparks-trust-but-verify-w-the-ai-collective-paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-04",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"t:sparks trust but verify ai collective|2027-02-04": {
+			"decision": "accepted",
+			"eventId": "sparks-trust-but-verify-w-the-ai-collective-paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-04",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/health-data-hub/events/317821020": {
+			"decision": "accepted",
+			"eventId": "presentation-du-snds-et-ses-modalites-d-acces-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-03-17",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"t:presentation snds ses modalites acces|2027-03-17": {
+			"decision": "accepted",
+			"eventId": "presentation-du-snds-et-ses-modalites-d-acces-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-03-17",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/health-data-hub/events/317821239": {
+			"decision": "accepted",
+			"eventId": "formation-sur-la-transparence-des-donnees-de-sante-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-04-01",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"t:formation transparence donnees sante|2027-04-01": {
+			"decision": "accepted",
+			"eventId": "formation-sur-la-transparence-des-donnees-de-sante-online-fr-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-04-01",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/health-data-hub/events/317824183": {
+			"decision": "accepted",
+			"eventId": "pre-traitement-de-son-extraction-les-bonnes-pratiques-paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-04-05",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"t:pre traitement son extraction bonnes pratiques|2027-04-05": {
+			"decision": "accepted",
+			"eventId": "pre-traitement-de-son-extraction-les-bonnes-pratiques-paris-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-04-05",
+			"sources": [
+				"meetup:health-data-hub"
+			],
+			"missingDays": 0
+		},
+		"u:hub-franceia.fr/evenements-v2/jordan.fleurier@hub-franceia.fr": {
+			"decision": "accepted",
+			"eventId": "webinaire-grc-conformite-ia-en-mode-agent-online-fr-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-15",
+			"sources": [
+				"hub-franceia"
+			],
+			"missingDays": 0
+		},
+		"t:webinaire grc conformite ia mode agent|2026-12-15": {
+			"decision": "accepted",
+			"eventId": "webinaire-grc-conformite-ia-en-mode-agent-online-fr-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-15",
+			"sources": [
+				"hub-franceia"
+			],
+			"missingDays": 0
+		},
+		"u:events.teams.microsoft.com/event/aedf0120-2cb7-4c17-ab04-3a60cae7ba4e@e559c784-c763-4655-8d99-0f865680faf8": {
+			"decision": "accepted",
+			"eventId": "webinaire-osez-l-ia-hub-france-ia-x-araiko-transmettre-le-sa-online-fr-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-15",
+			"sources": [
+				"hub-franceia"
+			],
+			"missingDays": 0
+		},
+		"t:webinaire osez ia hub ia araiko transmettre savoir faire industriel grace ia capter capitaliser|2026-12-15": {
+			"decision": "accepted",
+			"eventId": "webinaire-osez-l-ia-hub-france-ia-x-araiko-transmettre-le-sa-online-fr-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-15",
+			"sources": [
+				"hub-franceia"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/iq-lp2s": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-18",
+			"sources": [
+				"luma-cal:iq-project-ai"
+			],
+			"missingDays": 0
+		},
+		"t:demo night bootcamp vibe coding iq project s21|2026-12-18": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-18",
+			"sources": [
+				"luma-cal:iq-project-ai"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/postgresql-user-group-paris/events/317775252": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-12",
+			"sources": [
+				"meetup:postgresql-user-group-paris"
+			],
+			"missingDays": 0
+		},
+		"t:postgresql|2027-01-12": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-12",
+			"sources": [
+				"meetup:postgresql-user-group-paris"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/ai-tinkerers-seattle-physical-ai-january-14th-france-2027-01-15": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-15",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/ai-cjr6": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-15",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:ai tinkerers seattle physical ai january 14th|2027-01-15": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-15",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"u:briefia.fr/meetups/european-data-platform-ai-summit-2027-france-2027-01-19": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-19",
+			"sources": [
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:european data platform ai summit|2027-01-19": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-19",
+			"sources": [
+				"briefia-meetups"
 			],
 			"missingDays": 0
 		}

@@ -423,6 +423,14 @@
 			"via": "luma-paris",
 			"firstSeen": "2026-12-13",
 			"trust": "noisy"
+		},
+		"cal-UCNcNUQEeTHdcnt": {
+			"name": "AI Tinkerers",
+			"slug": "aitinkerers",
+			"city": null,
+			"via": "briefia-meetups",
+			"firstSeen": "2026-12-14",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -689,6 +697,12 @@
 		"pbl01mda": "cal-nWMs45GZBmXxkFv",
 		"y2zbpgev": "cal-nWMs45GZBmXxkFv",
 		"ai-kwvs": "cal-xpnypCkGRQUAEjo",
-		"ahg1v4oc": "cal-5QALGbpeLcvA6dg"
+		"ahg1v4oc": "cal-5QALGbpeLcvA6dg",
+		"aic-br-12-16": "cal-E74MDlDKBaeAwXK",
+		"aic-ab-12-28": "cal-E74MDlDKBaeAwXK",
+		"sparks-trust-but-verify": "cal-E74MDlDKBaeAwXK",
+		"n8n-6x2q": "cal-rKZGvZjZWgFjKWW",
+		"ai-cjr6": "cal-UCNcNUQEeTHdcnt",
+		"iq-lp2s": "cal-NaPnXUgmbSL42IS"
 	}
 }
