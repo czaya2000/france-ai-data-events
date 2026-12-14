@@ -454,6 +454,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-12"
+		},
+		"cafes-debats-nantais": {
+			"firstSeen": "2026-12-14",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-14"
 		}
 	}
 }
