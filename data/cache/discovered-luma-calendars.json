@@ -431,6 +431,22 @@
 			"via": "briefia-meetups",
 			"firstSeen": "2026-12-14",
 			"trust": "noisy"
+		},
+		"cal-abkPJscff9tPRty": {
+			"name": "Google for Startups France",
+			"slug": "googleforstartupsfrance",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-16",
+			"trust": "noisy"
+		},
+		"cal-jtrIoPnuMQa2RBA": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:dust",
+			"firstSeen": "2026-12-16",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -703,6 +719,15 @@
 		"sparks-trust-but-verify": "cal-E74MDlDKBaeAwXK",
 		"n8n-6x2q": "cal-rKZGvZjZWgFjKWW",
 		"ai-cjr6": "cal-UCNcNUQEeTHdcnt",
-		"iq-lp2s": "cal-NaPnXUgmbSL42IS"
+		"iq-lp2s": "cal-NaPnXUgmbSL42IS",
+		"claude-3ard": "cal-TOpA5LAFfuDeFpu",
+		"64svnva7": "cal-abkPJscff9tPRty",
+		"aic-gl-12-15": "cal-E74MDlDKBaeAwXK",
+		"aic-sf-1-14": "cal-E74MDlDKBaeAwXK",
+		"qtc401r6": "cal-jtrIoPnuMQa2RBA",
+		"clickh-bom3": "cal-gmMOid1Rsqc3Hih",
+		"clickh-9wm2": "cal-gmMOid1Rsqc3Hih",
+		"n8n-w0cj": "cal-rKZGvZjZWgFjKWW",
+		"q5li5tc7": "cal-qFg6R8OBKsMjMhr"
 	}
 }

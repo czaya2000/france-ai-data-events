@@ -4874,5 +4874,290 @@
     "blurb_en": "Morning get-together in Stamford, Connecticut, run by The AI Collective and listed on Luma.",
     "blurb_fr": "Rencontre matinale à Stamford, dans le Connecticut, organisée par The AI Collective et annoncée sur Luma.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "alice-x-ai-circle-neurips-paris-private-dinner-expert-panel--paris-2026",
+    "title": "ALICE x AI Circle | NeurIPS Paris Private Dinner & Expert Panel: Safety by Design",
+    "date": "2026-12-11",
+    "time": "18:30–22:00",
+    "city": "Paris",
+    "format": "Conference",
+    "topics": [
+      "AI safety",
+      "Expert panel"
+    ],
+    "organiser": "AI CIRCLE",
+    "cost": "Not listed",
+    "url": "https://luma.com/ai-2xao",
+    "source": "Luma",
+    "blurb": "A private dinner followed by an expert panel on safety by design in AI, held in Paris in connection with NeurIPS and organised by AI Circle.",
+    "blurb_en": "A private dinner followed by an expert panel on safety by design in AI, held in Paris in connection with NeurIPS and organised by AI Circle.",
+    "blurb_fr": "Dîner privé suivi d'une table ronde d'experts sur la sécurité de l'IA dès la conception, à Paris, en lien avec NeurIPS.",
+    "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "conference-lecture-ai-deepfake-technology-in-english-online-fr-2026",
+    "title": "Conférence | Lecture — AI & Deepfake Technology (in English)",
+    "date": "2026-12-11",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Deepfakes",
+      "AI"
+    ],
+    "organiser": "Bibliothèque de Westmount|Westmount Public Library",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.ca/e/conference-lecture-ai-deepfake-technology-in-english-registration-2004728814851",
+    "source": "Brief IA",
+    "blurb": "English-language lecture from Westmount Public Library on AI and deepfake technology.",
+    "blurb_en": "English-language lecture from Westmount Public Library on AI and deepfake technology.",
+    "blurb_fr": "Conférence en anglais de la bibliothèque publique de Westmount sur l'IA et la technologie des deepfakes.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "coprod-x-ora-robotics-physical-ai-robotics-dinner-paris-2026",
+    "title": "coprod x ORA Robotics - Physical AI & Robotics Dinner",
+    "date": "2026-12-11",
+    "time": "20:00–22:00",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "Physical AI",
+      "Robotics"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/xsexxkma",
+    "source": "Luma",
+    "blurb": "Dinner in Paris on physical AI and robotics, hosted by coprod with ORA Robotics.",
+    "blurb_en": "Dinner in Paris on physical AI and robotics, hosted by coprod with ORA Robotics.",
+    "blurb_fr": "Dîner à Paris autour de l’IA physique et de la robotique, avec coprod et ORA Robotics.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "data-party-festival-bordeaux-2026",
+    "title": "Data Party Festival",
+    "date": "2026-12-11",
+    "time": "18:00–22:59",
+    "city": "Bordeaux",
+    "venue": "Le Garage Moderne, 1, rue des Etrangers",
+    "format": "Conference",
+    "topics": [
+      "Data",
+      "AI"
+    ],
+    "organiser": "Le Garage Moderne",
+    "cost": "Free",
+    "url": "https://openagenda.com/salon-de-letudiant-grandes-ecoles-sante-social-arts-sport-et-digital/events/data-party-festival",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "A two-day festival at Le Garage Moderne in Bordeaux covering data and digital topics through workshops, talks and performances.",
+    "blurb_en": "A two-day festival at Le Garage Moderne in Bordeaux covering data and digital topics through workshops, talks and performances.",
+    "blurb_fr": "Festival de deux jours au Garage Moderne à Bordeaux, autour de la data et du numérique, avec ateliers, conférences et performances.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "demo-day-decouvrez-les-projets-de-nos-apprenants-lyon-2026",
+    "title": "Demo Day : Découvrez les projets de nos apprenants",
+    "date": "2026-12-11",
+    "city": "Lyon",
+    "venue": "Le Wagon Lyon, 20 rue des capucins",
+    "format": "Workshop",
+    "topics": [
+      "Data analytics",
+      "Data science",
+      "AI projects"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/demo-day-decouvrez-les-projets-de-nos-apprenants-tickets-2006112757260",
+    "source": "Eventbrite",
+    "blurb": "Demo day in Lyon where learners present data analytics and data science and AI projects built over their last two weeks.",
+    "blurb_en": "Demo day in Lyon where learners present data analytics and data science and AI projects built over their last two weeks.",
+    "blurb_fr": "Présentation à Lyon des projets réalisés en deux semaines par les apprenants en data analytics, data science et IA.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "demo-day-decouvrez-les-projets-finaux-de-nos-apprenants-bordeaux-2026",
+    "title": "Demo Day : Découvrez les projets finaux de nos apprenants",
+    "date": "2026-12-11",
+    "time": "18:30–20:30",
+    "city": "Bordeaux",
+    "venue": "Le Wagon, 107 Cr Balguerie Stuttenberg, 33300 Bordeaux, France",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Data analytics"
+    ],
+    "organiser": "Le Wagon Bordeaux | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.meetup.com/le-wagon-bordeaux-coding-station-bootcamp/events/317310887/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Bordeaux Demo Day where learners present final projects after a 9-week bootcamp in AI software and data analytics.",
+    "blurb_en": "Le Wagon Bordeaux Demo Day where learners present final projects after a 9-week bootcamp in AI software and data analytics.",
+    "blurb_fr": "Demo Day du Wagon Bordeaux : les apprenants présentent leurs projets finaux après 9 semaines de formation en IA et en data analytics.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "demo-day-decouvrez-les-projets-finaux-des-apprenants-data-du-lille-2026",
+    "title": "Demo Day : Découvrez les projets finaux des apprenants Data du Wagon Lille",
+    "date": "2026-12-11",
+    "time": "18:00–20:00",
+    "city": "Lille",
+    "format": "Meetup",
+    "topics": [
+      "Data",
+      "Bootcamp"
+    ],
+    "organiser": "Le Wagon Lille | Formations Tech & IA",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/le-wagon-lille-coding-station/events/317282746/",
+    "source": "Meetup",
+    "blurb": "Le Wagon Lille Demo Day where data learners present their final projects after 9 weeks of training and 2 weeks of project work.",
+    "blurb_en": "Le Wagon Lille Demo Day where data learners present their final projects after 9 weeks of training and 2 weeks of project work.",
+    "blurb_fr": "Demo Day du Wagon Lille : les apprenants data présentent leurs projets finaux après 9 semaines de formation et 2 semaines de projet.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "sanofi-x-bioptimus-ai-and-drug-discovery-at-neurips-paris-paris-2026",
+    "title": "Sanofi x Bioptimus: AI and drug discovery at NeurIPS Paris",
+    "date": "2026-12-11",
+    "time": "18:30–22:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Drug discovery"
+    ],
+    "organiser": "Bioptimus",
+    "cost": "Not listed",
+    "url": "https://luma.com/4nvgnlkb",
+    "source": "Luma",
+    "blurb": "Event in Paris during NeurIPS, hosted by Bioptimus with Sanofi, on AI for drug discovery.",
+    "blurb_en": "Event in Paris during NeurIPS, hosted by Bioptimus with Sanofi, on AI for drug discovery.",
+    "blurb_fr": "Événement parisien pendant NeurIPS, organisé par Bioptimus avec Sanofi, sur l'IA appliquée à la découverte de médicaments.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "ai-for-chip-design-neurips-paris-2026",
+    "title": "AI for Chip Design @NeurIPS",
+    "date": "2026-12-12",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Chip design",
+      "NeurIPS"
+    ],
+    "organiser": "Create With",
+    "cost": "Not listed",
+    "url": "https://createwith.com/event/paris-ai-for-chip-design-at-neurips-2026-dec-2026",
+    "source": "agentconfs.com",
+    "blurb": "AI for Chip Design workshop held alongside NeurIPS in Paris.",
+    "blurb_en": "AI for Chip Design workshop held alongside NeurIPS in Paris.",
+    "blurb_fr": "Atelier AI for Chip Design organisé à Paris en marge de NeurIPS.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "cafe-ia-l-ia-et-la-consommation-energetique-bordeaux-2026",
+    "title": "CAFÉ IA - L'IA et la consommation énergétique",
+    "date": "2026-12-12",
+    "time": "11:00–13:00",
+    "city": "Bordeaux",
+    "venue": "Aquinum - Le Node, 12 Rue des Faussets, 33000 Bordeaux",
+    "format": "Meetup",
+    "topics": [
+      "Énergie",
+      "IA responsable"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/cafe-ia-lia-et-la-consommation-energetique-tickets-2005508857981",
+    "source": "Brainberg",
+    "blurb": "Café IA evening in Bordeaux on how much energy an AI request consumes, with infographics and a group discussion.",
+    "blurb_en": "Café IA evening in Bordeaux on how much energy an AI request consumes, with infographics and a group discussion.",
+    "blurb_fr": "Café IA à Bordeaux sur la consommation énergétique d'une requête d'IA, avec infographies et débat collectif.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "human-agency-in-the-age-of-ai-w-the-ai-collective-paris-2026",
+    "title": "Human Agency in The Age of AI (w/ The AI Collective)",
+    "date": "2026-12-12",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI and society",
+      "Human agency"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-ha-11-12",
+    "source": "Luma",
+    "blurb": "Paris event on the role of people in the age of AI, organised by The AI Collective.",
+    "blurb_en": "Paris event on the role of people in the age of AI, organised by The AI Collective.",
+    "blurb_fr": "Événement à Paris sur le rôle de l'humain à l'ère de l'IA, organisé par The AI Collective.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "neurips-26-artifacts-as-data-x-weight-space-labs-x-latent-le-paris-2026",
+    "title": "NeurIPS '26 Artifacts As Data x Weight Space Labs x Latent Levers",
+    "date": "2026-12-12",
+    "time": "17:30–20:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "NeurIPS",
+      "Weight space"
+    ],
+    "organiser": "Weight Space Labs x Latent Levers",
+    "cost": "Not listed",
+    "url": "https://luma.com/3a6rspq1",
+    "source": "Luma",
+    "blurb": "Paris evening around NeurIPS 2026 on artifacts as data and weight space research, hosted by Weight Space Labs and Latent Levers.",
+    "blurb_en": "Paris evening around NeurIPS 2026 on artifacts as data and weight space research, hosted by Weight Space Labs and Latent Levers.",
+    "blurb_fr": "Soirée à Paris autour de NeurIPS 2026, consacrée aux artefacts traités comme données et à l'espace des poids, organisée par Weight Space Labs et Latent Levers.",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "open-vs-closed-who-owns-the-future-of-ai-w-the-ai-collective-paris-2026",
+    "title": "Open vs Closed: Who Owns the Future of AI? (w/ The AI Collective)",
+    "date": "2026-12-12",
+    "time": "08:00–10:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Open source AI",
+      "AI governance"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-na-12-12",
+    "source": "Luma",
+    "blurb": "Paris event on whether open or closed AI will shape its future, organised by The AI Collective.",
+    "blurb_en": "Paris event on whether open or closed AI will shape its future, organised by The AI Collective.",
+    "blurb_fr": "Événement parisien sur la question de savoir si l'IA ouverte ou fermée façonnera son avenir, organisé par The AI Collective.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "paris-ai-hackathon-paris-2026",
+    "title": "Paris AI Hackathon",
+    "date": "2026-12-12",
+    "time": "08:00–21:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Hackathon"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/59bj0lgf",
+    "source": "Luma",
+    "blurb": "An AI hackathon held in Paris on 12 December.",
+    "blurb_en": "An AI hackathon held in Paris on 12 December.",
+    "blurb_fr": "Hackathon consacré à l'IA, qui se tient à Paris le 12 décembre.",
+    "firstSeen": "2026-11-25"
   }
 ]

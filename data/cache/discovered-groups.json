@@ -482,6 +482,20 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-14"
+		},
+		"software-crafters-strasbourg": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"les-ambassadeurs-du-changement": {
+			"firstSeen": "2026-12-16",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
 		}
 	}
 }
