@@ -4392,7 +4392,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-14",
+			"lastSeen": "2026-12-16",
 			"end": "2027-01-13",
 			"sources": [
 				"eventbrite-online",
@@ -5161,7 +5161,7 @@
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
 			"lastSeen": "2026-12-16",
-			"end": "2026-12-16",
+			"end": "2026-12-23",
 			"sources": [
 				"brainberg-fr",
 				"briefia-meetups",
@@ -5188,7 +5188,7 @@
 			"decision": "rejected",
 			"reason": "duplicate",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-14",
+			"lastSeen": "2026-12-16",
 			"end": "2026-12-17",
 			"sources": [
 				"brainberg-fr",
@@ -11438,6 +11438,93 @@
 			"end": "2027-04-15",
 			"sources": [
 				"meetup:l-apero-de-l-ia"
+			],
+			"missingDays": 0
+		},
+		"t:ia votre alliee gagner temps developper votre projet|2027-01-27": {
+			"decision": "accepted",
+			"eventId": "l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-p-bordeaux-2027",
+			"firstSeen": "2026-12-09",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-27",
+			"sources": [
+				"meetup:le-wagon-bordeaux-coding-station-bootcamp",
+				"brainberg-fr",
+				"briefia-meetups"
+			],
+			"missingDays": 0
+		},
+		"t:ai tech startup night amsterdam|2026-12-23": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-16",
+			"end": "2026-12-23",
+			"sources": [
+				"brainberg-fr",
+				"briefia-meetups",
+				"meetup:nomad-founders-investorsamsterdam",
+				"luma-cal:Nomad_Global_Hub",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"t:ai tech startup night|2026-12-24": {
+			"decision": "rejected",
+			"reason": "duplicate",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-16",
+			"end": "2026-12-23",
+			"sources": [
+				"brainberg-fr",
+				"briefia-meetups",
+				"meetup:nomad-founders-investorsamsterdam",
+				"luma-cal:Nomad_Global_Hub",
+				"createwith-paris"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/aic-ab-1-20": {
+			"decision": "accepted",
+			"eventId": "make-ai-deliver-w-the-ai-collective-paris-2027",
+			"firstSeen": "2026-12-16",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-20",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"t:make ai deliver ai collective|2027-01-20": {
+			"decision": "accepted",
+			"eventId": "make-ai-deliver-w-the-ai-collective-paris-2027",
+			"firstSeen": "2026-12-16",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-20",
+			"sources": [
+				"luma-cal:genai-collective"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/le-wagon-lille-coding-station/events/317848951": {
+			"decision": "accepted",
+			"eventId": "creez-votre-premier-site-web-avec-l-ia-sans-savoir-coder-lille-2027",
+			"firstSeen": "2026-12-16",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-21",
+			"sources": [
+				"meetup:le-wagon-lille-coding-station"
+			],
+			"missingDays": 0
+		},
+		"t:creez votre premier site web ia sans savoir coder|2027-01-21": {
+			"decision": "accepted",
+			"eventId": "creez-votre-premier-site-web-avec-l-ia-sans-savoir-coder-lille-2027",
+			"firstSeen": "2026-12-16",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-21",
+			"sources": [
+				"meetup:le-wagon-lille-coding-station"
 			],
 			"missingDays": 0
 		}

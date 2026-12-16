@@ -1,15 +1,6 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
-			"merged": "AI Tech & Startup Night - Paris",
-			"date": "2026-12-16",
-			"sources": [
-				"meetup:nomad-founders-investorsamsterdam",
-				"meetup:nomad-founders-investorsamsterdam"
-			]
-		},
-		{
 			"kept": "AI Tech & Startup Night - Zurich",
 			"merged": "AI Tech & Startup Night — London",
 			"date": "2027-01-12",
@@ -30,7 +21,7 @@
 		{
 			"kept": "AI Tech & Startup Night - Amsterdam",
 			"merged": "AI Tech & Startup Night — Paris",
-			"date": "2026-12-16",
+			"date": "2026-12-23",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"luma-cal:Nomad_Global_Hub"
@@ -64,27 +55,18 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
+			"kept": "AI Tech & Startup Night - Paris",
 			"merged": "AI Tech & Startup Night I Paris",
-			"date": "2026-12-16",
+			"date": "2026-12-17",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"brainberg-fr"
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
-			"merged": "AI Tech & Startup Night - Paris",
-			"date": "2026-12-16",
-			"sources": [
-				"meetup:nomad-founders-investorsamsterdam",
-				"briefia-meetups"
-			]
-		},
-		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
+			"kept": "AI Tech & Startup Night - Paris",
 			"merged": "AI Tech & Startup Night I Paris",
-			"date": "2026-12-16",
+			"date": "2026-12-17",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"briefia-meetups"
@@ -109,9 +91,9 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Amsterdam",
+			"kept": "AI Tech & Startup Night - Paris",
 			"merged": "AI Tech & Startup Night | Paris",
-			"date": "2026-12-16",
+			"date": "2026-12-17",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"createwith-paris"
