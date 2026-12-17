@@ -19,12 +19,66 @@
 			]
 		},
 		{
+			"kept": "ROBOT ROCK ALIVE",
+			"merged": "Robot Rock Alive - Daft Punk Tribute",
+			"date": "2027-01-22",
+			"sources": [
+				"openagenda",
+				"openagenda"
+			]
+		},
+		{
+			"kept": "ROBOT ROCK ALIVE - DAFT PUNK TRIBUTE",
+			"merged": "Robot Rock Alive - Daft Punk Tribute",
+			"date": "2027-01-14",
+			"sources": [
+				"openagenda",
+				"openagenda"
+			]
+		},
+		{
+			"kept": "ROBOT ROCK ALIVE- DAFT PUNK TRIBUTE",
+			"merged": "Robot Rock Alive - Daft Punk Tribute",
+			"date": "2027-01-28",
+			"sources": [
+				"openagenda",
+				"openagenda"
+			]
+		},
+		{
+			"kept": "ROBOT ROCK ALIVE - DAFT PUNK TRIBUTE",
+			"merged": "Robot Rock Alive - Daft Punk Tribute",
+			"date": "2027-01-23",
+			"sources": [
+				"openagenda",
+				"openagenda"
+			]
+		},
+		{
+			"kept": "ROBOT ROCK ALIVE - DAFT PUNK TRIBUTE",
+			"merged": "Robot Rock Alive - Daft Punk Tribute",
+			"date": "2027-01-15",
+			"sources": [
+				"openagenda",
+				"openagenda"
+			]
+		},
+		{
 			"kept": "AI Tech & Startup Night - Amsterdam",
 			"merged": "AI Tech & Startup Night — Paris",
 			"date": "2026-12-23",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"luma-cal:Nomad_Global_Hub"
+			]
+		},
+		{
+			"kept": "Robot Rock Alive - Daft Punk Tribute",
+			"merged": "ROBOT ROCK ALIVE",
+			"date": "2027-01-20",
+			"sources": [
+				"openagenda",
+				"openagenda"
 			]
 		},
 		{
@@ -55,9 +109,9 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Paris",
+			"kept": "AI Tech & Startup Night - Amsterdam",
 			"merged": "AI Tech & Startup Night I Paris",
-			"date": "2026-12-17",
+			"date": "2026-12-23",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"brainberg-fr"
@@ -87,6 +141,15 @@
 			"date": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "World AI Cannes Festival",
+			"merged": "World AI Cannes Festival 2027",
+			"date": "2027-02-10",
+			"sources": [
+				"agentconfs",
 				"briefia-meetups"
 			]
 		},

@@ -5100,6 +5100,27 @@
     "firstSeen": "2026-12-08"
   },
   {
+    "id": "neurips-2026-workshop-foundations-of-llm-post-training-in-ch-paris-2026",
+    "title": "NeurIPS 2026 Workshop - Foundations of LLM Post-Training in Changing Environments",
+    "date": "2026-12-12",
+    "endDate": "2026-12-13",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Workshop",
+    "topics": [
+      "LLM",
+      "Post-training"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/neurips-2026-workshop-foundations-of-llm-post-training-in-changing-environments",
+    "source": "agentconfs.com",
+    "blurb": "Workshop in Paris on the foundations of LLM post-training in changing environments, part of NeurIPS 2026.",
+    "blurb_en": "Workshop in Paris on the foundations of LLM post-training in changing environments, part of NeurIPS 2026.",
+    "blurb_fr": "Atelier à Paris sur les fondements du post-entraînement des LLM dans des environnements changeants, dans le cadre de NeurIPS 2026.",
+    "firstSeen": "2026-11-27"
+  },
+  {
     "id": "neurips-26-artifacts-as-data-x-weight-space-labs-x-latent-le-paris-2026",
     "title": "NeurIPS '26 Artifacts As Data x Weight Space Labs x Latent Levers",
     "date": "2026-12-12",
@@ -5159,5 +5180,47 @@
     "blurb_en": "An AI hackathon held in Paris on 12 December.",
     "blurb_fr": "Hackathon consacré à l'IA, qui se tient à Paris le 12 décembre.",
     "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "first-batch-nice-2026-2026-12-13",
+    "title": "First batch",
+    "date": "2026-12-13",
+    "time": "16:00–18:00",
+    "city": "Nice",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "NLP",
+      "CUDA"
+    ],
+    "organiser": "Gradient Ascent Promenade (GAP) - Nice AI & ML",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/nice-natural-language-processing-meetup-group/events/317798414/",
+    "source": "Meetup",
+    "blurb": "Community meetup for machine learning researchers and engineers in Nice, discussing technical topics from core ML subfields to hardware-level implementations.",
+    "blurb_en": "Community meetup for machine learning researchers and engineers in Nice, discussing technical topics from core ML subfields to hardware-level implementations.",
+    "blurb_fr": "Groupe communautaire niçois pour chercheurs et ingénieurs en machine learning, qui échangent sur des sujets techniques allant des grands domaines du ML aux implémentations bas niveau comme CUDA.",
+    "firstSeen": "2026-12-12"
+  },
+  {
+    "id": "make-an-agent-safer-to-operate-permissions-tests-and-traces-online-fr-2026",
+    "title": "Make an agent safer to operate: permissions, tests and traces",
+    "date": "2026-12-13",
+    "time": "12:00–13:30",
+    "city": "Online (FR)",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Testing",
+      "Security"
+    ],
+    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317480867/",
+    "source": "Meetup",
+    "blurb": "A 90-minute live online workshop on setting permissions, tests and traces for AI agents.",
+    "blurb_en": "A 90-minute live online workshop on setting permissions, tests and traces for AI agents.",
+    "blurb_fr": "Atelier en ligne de 90 minutes sur la définition des droits, des tests et des traces pour les agents IA.",
+    "firstSeen": "2026-11-30"
   }
 ]
