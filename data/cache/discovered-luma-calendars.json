@@ -447,6 +447,22 @@
 			"via": "luma-cal:dust",
 			"firstSeen": "2026-12-16",
 			"trust": "noisy"
+		},
+		"cal-v1gaUIroyMZE7bW": {
+			"name": "Hexa",
+			"slug": "hexa",
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-18",
+			"trust": "noisy"
+		},
+		"cal-POlNEn1N0W67dZg": {
+			"name": "Women in Code FR",
+			"slug": "womenincodefr",
+			"city": null,
+			"via": "luma-cal:womenincode",
+			"firstSeen": "2026-12-18",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -736,6 +752,15 @@
 		"n8n-gjgl": "cal-rKZGvZjZWgFjKWW",
 		"m1vwe31k": "cal-nWMs45GZBmXxkFv",
 		"etat-de-l-art-comprendre-et-exploiter-les-donnees": "cal-5HpS5DjhfyP4hWY",
-		"n8n-9epk": "cal-rKZGvZjZWgFjKWW"
+		"n8n-9epk": "cal-rKZGvZjZWgFjKWW",
+		"hexa-skph": "cal-v1gaUIroyMZE7bW",
+		"notion-for-founders-youth-foundry": "cal-E74MDlDKBaeAwXK",
+		"build-with-codex-by-nerds-room": "cal-E74MDlDKBaeAwXK",
+		"aic-mu-12-22": "cal-E74MDlDKBaeAwXK",
+		"dznqlscg": "cal-POlNEn1N0W67dZg",
+		"t2o933zn": "cal-POlNEn1N0W67dZg",
+		"avxbto69": "cal-POlNEn1N0W67dZg",
+		"r2wb8ml7": "cal-POlNEn1N0W67dZg",
+		"clickh-nujq": "cal-gmMOid1Rsqc3Hih"
 	}
 }

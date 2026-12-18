@@ -21,150 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "61-paris-women-in-machine-learning-data-science-helsing-paris-2026",
-    "title": "61. Paris Women in Machine Learning & Data Science @Helsing",
-    "date": "2026-12-14",
-    "time": "19:00–21:15",
-    "city": "Paris",
-    "venue": "11-15 Rue Saint-Georges, Paris",
-    "format": "Meetup",
-    "topics": [
-      "Machine learning",
-      "Data science"
-    ],
-    "organiser": "WiMLDS Paris events",
-    "cost": "Not listed",
-    "url": "https://luma.com/yo5l9kgs",
-    "source": "Luma",
-    "blurb": "Edition 61 of the Paris Women in Machine Learning and Data Science meetup, hosted at Helsing.",
-    "blurb_en": "Edition 61 of the Paris Women in Machine Learning and Data Science meetup, hosted at Helsing.",
-    "blurb_fr": "61e édition de la rencontre parisienne Women in Machine Learning and Data Science, accueillie chez Helsing.",
-    "firstSeen": "2026-12-03"
-  },
-  {
-    "id": "ai-roundtable-30-what-actually-worked-the-most-useful-ai-use-paris-2026",
-    "title": "AI Roundtable #30: What Actually Worked: The Most Useful AI Use Cases of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)",
-    "date": "2026-12-14",
-    "time": "19:00–20:00",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Use cases"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-kc-roundtable30",
-    "source": "Luma",
-    "blurb": "AI Roundtable #30 by The AI Collective on the most useful AI use cases of 2026, with Kansas City and Voyage Consulting Group.",
-    "blurb_en": "AI Roundtable #30 by The AI Collective on the most useful AI use cases of 2026, with Kansas City and Voyage Consulting Group.",
-    "blurb_fr": "Table ronde AI Roundtable #30 de The AI Collective sur les cas d'usage de l'IA les plus utiles de 2026, avec The AI Collective Kansas City et Voyage Consulting Group.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "better-together-with-base44-w-the-ai-collective-paris-2026",
-    "title": "Better Together With Base44 (w/ The AI Collective)",
-    "date": "2026-12-14",
-    "time": "16:00–19:00",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "Base44",
-      "AI tools"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-sw-dec08",
-    "source": "Luma",
-    "blurb": "Paris evening titled 'Better Together With Base44', hosted by The AI Collective.",
-    "blurb_en": "Paris evening titled 'Better Together With Base44', hosted by The AI Collective.",
-    "blurb_fr": "Soirée à Paris intitulée « Better Together With Base44 », organisée par The AI Collective.",
-    "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "diner-machine-12-les-transformations-societales-liees-a-l-ia-paris-2026",
-    "title": "Dîner Machine, #12 : Les transformations sociétales liées à l'IA",
-    "date": "2026-12-14",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "77 Rue Saint-Martin, Paris",
-    "format": "Networking",
-    "topics": [
-      "AI and society"
-    ],
-    "organiser": "Nouvelle Machine",
-    "cost": "Not listed",
-    "url": "https://luma.com/mfe7fnh2",
-    "source": "Luma",
-    "blurb": "A dinner evening organised by Nouvelle Machine in Paris on 14 December 2026, on the societal changes linked to AI.",
-    "blurb_en": "A dinner evening organised by Nouvelle Machine in Paris on 14 December 2026, on the societal changes linked to AI.",
-    "blurb_fr": "Dîner organisé par Nouvelle Machine à Paris le 14 décembre 2026, consacré aux transformations de la société liées à l'IA.",
-    "firstSeen": "2026-12-10"
-  },
-  {
-    "id": "faster-inference-without-silent-accuracy-regressions-neurips-online-fr-2026",
-    "title": "Faster Inference Without Silent Accuracy Regressions + NeurIPS 2026 Recap",
-    "date": "2026-12-14",
-    "time": "18:00–19:00",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "AI inference",
-      "Performance",
-      "LLM"
-    ],
-    "organiser": "AI Performance Engineering Meetup (Paris)",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ai-performance-engineering-paris/events/315657078/",
-    "source": "Meetup",
-    "blurb": "Online talk from the AI Performance Engineering Meetup on measuring inference speedups and checking numerical parity, with a NeurIPS 2026 recap.",
-    "blurb_en": "Online talk from the AI Performance Engineering Meetup on measuring inference speedups and checking numerical parity, with a NeurIPS 2026 recap.",
-    "blurb_fr": "Rencontre en ligne du groupe AI Performance Engineering sur la mesure des gains d'inférence et la vérification de la parité numérique, avec un bilan de NeurIPS 2026.",
-    "firstSeen": "2026-12-12"
-  },
-  {
-    "id": "ia-et-artisans-les-outils-utiles-en-2026-les-pieges-a-eviter-online-fr-2026",
-    "title": "IA et artisans : les outils utiles en 2026, les pièges à éviter et les tendances 2027",
-    "date": "2026-12-14",
-    "time": "12:15–13:15",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "Applied AI",
-      "AI tools"
-    ],
-    "organiser": "Agenda France Num du numérique pour les TPE PME",
-    "cost": "Free",
-    "url": "https://openagenda.com/francenum/events/ia-et-artisans-les-outils-utiles-en-2026-les-pieges-a-eviter-et-les-tendances-2027",
-    "source": "OpenAgenda (Opendatasoft)",
-    "blurb": "Online review of AI tools useful to craftspeople in 2026, pitfalls to avoid and trends expected for 2027.",
-    "blurb_en": "Online review of AI tools useful to craftspeople in 2026, pitfalls to avoid and trends expected for 2027.",
-    "blurb_fr": "Webinaire de bilan sur les outils d'IA utiles aux artisans en 2026, les pièges à éviter et les tendances attendues pour 2027.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "le-rendez-vous-des-ai-builders-14-hosted-by-ever-t-groupe-wo-paris-2026",
-    "title": "Le rendez-vous des AI Builders #14 - Hosted by « ever-T | Groupe Wold »",
-    "date": "2026-12-14",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "ever-T | Group Wold, 10 rue Pergolèse",
-    "format": "Meetup",
-    "topics": [
-      "Generative AI",
-      "AI agents",
-      "No-code"
-    ],
-    "organiser": "AI FIRST",
-    "cost": "Free",
-    "url": "https://www.meetup.com/ai-first/events/317075135/",
-    "source": "Meetup",
-    "blurb": "Edition 14 of the AI Builders meetup, hosted by ever-T | Groupe Wold, about prototyping and building with AI, agents and automation.",
-    "blurb_en": "Edition 14 of the AI Builders meetup, hosted by ever-T | Groupe Wold, about prototyping and building with AI, agents and automation.",
-    "blurb_fr": "14e rendez-vous des AI Builders, accueilli chez ever-T | Groupe Wold, autour du prototypage avec l'IA, des agents et de l'automatisation.",
-    "firstSeen": "2026-11-21"
-  },
-  {
     "id": "recent-advances-in-chemistry-and-ai-paris-2026",
     "title": "Recent Advances in Chemistry and AI",
     "date": "2026-12-14",
@@ -890,6 +746,26 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "build-with-codex-paris-2026",
+    "title": "Build With Codex",
+    "date": "2026-12-20",
+    "time": "15:00–16:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Coding agents",
+      "Generative AI"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/build-with-codex-by-nerds-room",
+    "source": "Luma",
+    "blurb": "Paris event by The AI Collective on building with Codex.",
+    "blurb_en": "Paris event by The AI Collective on building with Codex.",
+    "blurb_fr": "Rencontre à Paris organisée par The AI Collective autour de la création avec Codex.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "open-source-ai-contribution-clinic-reproduce-review-and-impr-online-fr-2026",
     "title": "Open-source AI contribution clinic: reproduce, review and improve",
     "date": "2026-12-20",
@@ -990,6 +866,26 @@
     "blurb_en": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
     "blurb_fr": "Visite d'un musée consacré à la robotique et à l'IA, organisée par Enchanted Tools à Paris.",
     "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "the-future-we-re-building-people-community-artificial-intell-paris-2026",
+    "title": "The Future We're Building People, Community & Artificial Intelligence (w/ The AI Collective)",
+    "date": "2026-12-23",
+    "time": "00:30–03:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-mu-12-22",
+    "source": "Luma",
+    "blurb": "Paris event by The AI Collective on people, community and artificial intelligence.",
+    "blurb_en": "Paris event by The AI Collective on people, community and artificial intelligence.",
+    "blurb_fr": "Événement parisien de The AI Collective sur l'humain, la communauté et l'intelligence artificielle.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "aidatatech-connect-global-virtual-networking-event-for-ai-da-online-fr-2026-2026-12-24",
@@ -1095,6 +991,27 @@
     "blurb_en": "Paris session run by The AI Collective, the first Digital Tag event in the series.",
     "blurb_fr": "Rencontre parisienne organisée par The AI Collective, première édition de la série Digital Tag.",
     "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "nerds-winter-of-code-paris-2026",
+    "title": "Nerds Winter of Code",
+    "date": "2026-12-31",
+    "endDate": "2027-01-31",
+    "time": "19:30",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI",
+      "Hackathon"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/nerds-winter-of-code",
+    "source": "Luma",
+    "blurb": "Winter coding event in Paris organised by The AI Collective.",
+    "blurb_en": "Winter coding event in Paris organised by The AI Collective.",
+    "blurb_fr": "Événement de programmation d'hiver à Paris, organisé par The AI Collective.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "build-your-2027-vision-board-app-with-ai-free-live-workshop-paris-2027",
@@ -1781,6 +1698,26 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "cree-ton-premier-agent-ia-sans-coder-paris-2027",
+    "title": "Crée ton premier agent IA sans coder",
+    "date": "2027-01-17",
+    "time": "18:00–19:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "No-code"
+    ],
+    "organiser": "Women in Code FR",
+    "cost": "Not listed",
+    "url": "https://luma.com/dznqlscg",
+    "source": "Luma",
+    "blurb": "Workshop by Women in Code FR in Paris on creating a first AI agent without writing code.",
+    "blurb_en": "Workshop by Women in Code FR in Paris on creating a first AI agent without writing code.",
+    "blurb_fr": "Atelier de Women in Code FR à Paris pour créer un premier agent IA sans écrire de code.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "ai-tinkerers-paris-demo-night-jan-18-2027-paris-2027",
     "title": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
     "date": "2027-01-18",
@@ -1982,6 +1919,26 @@
     "firstSeen": "2026-12-16"
   },
   {
+    "id": "etat-de-l-art-comprendre-et-exploiter-les-donnees-geographiq-paris-2027",
+    "title": "État de l’art : comprendre et exploiter les données géographiques à l’ère du numérique",
+    "date": "2027-01-21",
+    "time": "18:00–20:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Geospatial data",
+      "Data"
+    ],
+    "organiser": "datacraft",
+    "cost": "Not listed",
+    "url": "https://luma.com/etat-de-l-art-comprendre-et-exploiter-les-donnees",
+    "source": "Luma",
+    "blurb": "Paris event by datacraft on understanding and using geographic data in the digital age.",
+    "blurb_en": "Paris event by datacraft on understanding and using geographic data in the digital age.",
+    "blurb_fr": "Événement parisien de datacraft sur la compréhension et l'usage des données géographiques à l'ère numérique.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "jan-21-ai-ml-and-computer-vision-meetup-online-fr-2027",
     "title": "Jan 21 - AI, ML and Computer Vision Meetup",
     "date": "2027-01-21",
@@ -2061,6 +2018,27 @@
     "blurb_en": "Evening at Leonard:Paris on the specifics of physical AI, part of a series with the Réseau Université de la Pluralité.",
     "blurb_fr": "Rencontre à Leonard:Paris sur les spécificités de l'IA physique, dans un cycle avec le Réseau Université de la Pluralité.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "atelier-exclusif-et-immersif-fais-ta-page-web-avec-l-ia-puis-paris-2027",
+    "title": "Atelier exclusif et immersif : fais ta page web avec l'IA, puis rencontre des femmes de la tech",
+    "date": "2027-01-26",
+    "time": "18:30–20:15",
+    "city": "Paris",
+    "venue": "9 Rue de Vaugirard, Paris",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Web development"
+    ],
+    "organiser": "Women in Code FR",
+    "cost": "Not listed",
+    "url": "https://luma.com/t2o933zn",
+    "source": "Luma",
+    "blurb": "Hands-on workshop in Paris by Women in Code FR on building a web page with AI, followed by a meeting with women in tech.",
+    "blurb_en": "Hands-on workshop in Paris by Women in Code FR on building a web page with AI, followed by a meeting with women in tech.",
+    "blurb_fr": "Atelier pratique à Paris, proposé par Women in Code FR, pour créer une page web avec l'IA, suivi d'une rencontre avec des femmes de la tech.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "ai-barcelona-community-virtual-gathering-2027-w-the-ai-colle-online-fr-2027",
@@ -2662,6 +2640,28 @@
     "blurb_en": "Discussion café at the Université de Rennes about our relationship with digital tools and AI and their impact on society.",
     "blurb_fr": "Café de réflexion à l'Université de Rennes sur notre rapport au numérique et à l'IA et sur leurs effets dans la société.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "creez-un-porte-parole-ia-pour-votre-entreprise-paris-2027",
+    "title": "Créez un porte-parole IA pour votre entreprise",
+    "date": "2027-02-24",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "Le Cargo",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "AI avatars",
+      "Marketing"
+    ],
+    "organiser": "99 SCHOOL",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/creez-un-porte-parole-ia-pour-votre-entreprise-tickets-2006489142037",
+    "source": "Brief IA",
+    "blurb": "Session in Paris at Le Cargo, organised by 99 SCHOOL, on creating an AI spokesperson for a company.",
+    "blurb_en": "Session in Paris at Le Cargo, organised by 99 SCHOOL, on creating an AI spokesperson for a company.",
+    "blurb_fr": "Session à Paris, au Cargo, organisée par 99 SCHOOL, pour créer un porte-parole IA destiné à une entreprise.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "feb-24-physical-ai-meetup-robotic-data-collection-online-fr-2027",

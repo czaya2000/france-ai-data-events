@@ -1,21 +1,21 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "AI Tech & Startup Night - Zurich",
-			"merged": "AI Tech & Startup Night — London",
-			"date": "2027-01-12",
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night - Paris",
+			"date": "2026-12-23",
 			"sources": [
 				"meetup:nomad-founders-investorsamsterdam",
 				"meetup:nomad-founders-investorsamsterdam"
 			]
 		},
 		{
-			"kept": "Labelia - Meetup #4: Learning from Unlabeled Test Data in Tabular Prediction",
-			"merged": "Meetup Labelia #4: Learning from Unlabeled Test Data in Tabular Prediction",
-			"date": "2026-12-17",
+			"kept": "AI Tech & Startup Night - Zurich",
+			"merged": "AI Tech & Startup Night — London",
+			"date": "2027-01-12",
 			"sources": [
-				"meetup:data-science-responsable-et-de-confiance",
-				"luma-cal:datacraft"
+				"meetup:nomad-founders-investorsamsterdam",
+				"meetup:nomad-founders-investorsamsterdam"
 			]
 		},
 		{
@@ -118,15 +118,6 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Paris",
-			"merged": "AI Tech & Startup Night I Paris",
-			"date": "2026-12-17",
-			"sources": [
-				"meetup:nomad-founders-investorsamsterdam",
-				"briefia-meetups"
-			]
-		},
-		{
 			"kept": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
 			"merged": "Bootcamp 26 semaines pour apprendre l’IA",
 			"date": "2027-01-06",
@@ -136,8 +127,17 @@
 			]
 		},
 		{
+			"kept": "Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en production",
+			"merged": "Meetup Agents IA #2 : ce qui marche (et ce qui coince) en production",
+			"date": "2027-01-14",
+			"sources": [
+				"luma-cal:datacraft",
+				"briefia-meetups"
+			]
+		},
+		{
 			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
-			"merged": "AI Tinkerers Paris — Demo Night (18. Januar 2027)",
+			"merged": "AI Tinkerers Paris : Demo Night",
 			"date": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
@@ -154,20 +154,20 @@
 			]
 		},
 		{
-			"kept": "AI Tech & Startup Night - Paris",
-			"merged": "AI Tech & Startup Night | Paris",
-			"date": "2026-12-17",
-			"sources": [
-				"meetup:nomad-founders-investorsamsterdam",
-				"createwith-paris"
-			]
-		},
-		{
 			"kept": "Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en production",
 			"merged": "AI Agents Meetup #2: What Works (and What Breaks) in Production",
 			"date": "2027-01-14",
 			"sources": [
 				"luma-cal:datacraft",
+				"createwith-paris"
+			]
+		},
+		{
+			"kept": "European Data Platform & AI Summit 2027",
+			"merged": "The European Data Platform and AI Summit",
+			"date": "2027-01-19",
+			"sources": [
+				"briefia-meetups",
 				"createwith-paris"
 			]
 		}
