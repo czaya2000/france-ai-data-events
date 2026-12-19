@@ -5366,5 +5366,274 @@
     "blurb_en": "Edition 14 of the AI Builders meetup, hosted by ever-T | Groupe Wold, about prototyping and building with AI, agents and automation.",
     "blurb_fr": "14e rendez-vous des AI Builders, accueilli chez ever-T | Groupe Wold, autour du prototypage avec l'IA, des agents et de l'automatisation.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "recent-advances-in-chemistry-and-ai-paris-2026",
+    "title": "Recent Advances in Chemistry and AI",
+    "date": "2026-12-14",
+    "endDate": "2026-12-15",
+    "city": "Paris",
+    "venue": "Paris, France",
+    "format": "Conference",
+    "topics": [
+      "AI for science",
+      "Chemistry"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/recent-advances-in-chemistry-and-ai-2026",
+    "source": "agentconfs.com",
+    "blurb": "Conference on recent advances in chemistry and AI, listed for Paris.",
+    "blurb_en": "Conference on recent advances in chemistry and AI, listed for Paris.",
+    "blurb_fr": "Conférence sur les avancées récentes de la chimie et de l'IA, organisée à Paris.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "atelier-introduction-au-harness-engineering-avec-aws-strands-lille-2026",
+    "title": "Atelier: Introduction au Harness Engineering avec AWS Strands Agents",
+    "date": "2026-12-15",
+    "time": "18:45–21:45",
+    "city": "Lille",
+    "venue": "SFEIR Lille, 74 Rue des Arts",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "AWS Strands",
+      "Harness engineering"
+    ],
+    "organiser": "Lille AWS (Amazon Web Services) User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/lille-aws-amazon-web-services-user-group/events/317584405/",
+    "source": "Meetup",
+    "blurb": "A hands-on workshop in Lille introducing harness engineering and building an AI agent with AWS Strands Agents, using an online-shop customer service case.",
+    "blurb_en": "A hands-on workshop in Lille introducing harness engineering and building an AI agent with AWS Strands Agents, using an online-shop customer service case.",
+    "blurb_fr": "Atelier pratique à Lille sur l'ingénierie de harnais pour agents IA : créer, déployer et évaluer un agent avec AWS Strands Agents, sur un cas de service client e-commerce.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "data-ia-a-lyon-projets-blocages-et-retours-terrain-table-ron-lyon-2026-2026-12-15",
+    "title": "Data & IA à Lyon : projets, blocages et retours terrain — Table ronde",
+    "date": "2026-12-15",
+    "time": "18:30–20:00",
+    "city": "Lyon",
+    "format": "Meetup",
+    "topics": [
+      "Data",
+      "AI",
+      "Peer discussion"
+    ],
+    "organiser": "Lyon Data Science — La communauté Data & IA à Lyon",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/lyondatascience/events/316566053/",
+    "source": "Meetup",
+    "blurb": "Participatory round table by Lyon Data Science where attendees bring data and AI projects or blockers to discuss, with no formal talks.",
+    "blurb_en": "Participatory round table by Lyon Data Science where attendees bring data and AI projects or blockers to discuss, with no formal talks.",
+    "blurb_fr": "Table ronde participative de Lyon Data Science où chacun apporte ses projets ou blocages en data et IA, sans conférence formelle.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "dirigeants-pharma-5-decisions-ia-critiques-pour-2027-online-fr-2026",
+    "title": "Dirigeants Pharma : 5 décisions IA critiques pour 2027",
+    "date": "2026-12-15",
+    "time": "14:00–15:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI strategy",
+      "Pharma"
+    ],
+    "organiser": "Muriel Gosnat AI Consulting",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-dirigeants-pharma-5-decisions-ia-critiques-pour-2027-2003669351969",
+    "source": "Brief IA",
+    "blurb": "Online webinar for pharma leaders on five critical AI decisions to make for 2027, led by Muriel Gosnat AI Consulting.",
+    "blurb_en": "Online webinar for pharma leaders on five critical AI decisions to make for 2027, led by Muriel Gosnat AI Consulting.",
+    "blurb_fr": "Webinaire en ligne destiné aux dirigeants du secteur pharmaceutique sur cinq décisions clés en IA pour 2027.",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "exposer-son-application-aux-agents-ia-avec-mcp-panorama-des--paris-2026",
+    "title": "Exposer son application aux agents IA avec MCP : panorama des solutions",
+    "date": "2026-12-15",
+    "time": "14:30–16:30",
+    "city": "Paris",
+    "venue": "5 Parv. Alan Turing, Paris",
+    "format": "Meetup",
+    "topics": [
+      "MCP",
+      "AI agents"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/84juxj4i",
+    "source": "Luma",
+    "blurb": "A Paris talk giving an overview of the main ways to expose an application to AI agents through MCP, hosted by Antoine Buhl.",
+    "blurb_en": "A Paris talk giving an overview of the main ways to expose an application to AI agents through MCP, hosted by Antoine Buhl.",
+    "blurb_fr": "Présentation à Paris faisant le tour des solutions pour exposer une application aux agents IA via MCP, animée par Antoine Buhl.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-15",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-15",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI assistants",
+      "Productivity"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988978026820",
+    "source": "Brainberg",
+    "blurb": "Two-hour in-person hands-on workshop in the Paris 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_en": "Two-hour in-person hands-on workshop in the Paris 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_fr": "Atelier pratique de deux heures en présentiel, dans le 2e arrondissement de Paris, pour configurer un assistant IA en direct. Places limitées à 20.",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "ia-allons-nous-devenir-des-esclaves-heureux-paris-2026",
+    "title": "IA : allons-nous devenir des esclaves heureux ?",
+    "date": "2026-12-15",
+    "time": "19:30–22:30",
+    "city": "Paris",
+    "venue": "Journey",
+    "format": "Meetup",
+    "topics": [
+      "AI and society",
+      "Ethics"
+    ],
+    "organiser": "Le Briefing",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/ia-allons-nous-devenir-des-esclaves-heureux-tickets-2005222375103",
+    "source": "Brief IA",
+    "blurb": "A Paris talk on whether AI could leave people content yet dependent.",
+    "blurb_en": "A Paris talk on whether AI could leave people content yet dependent.",
+    "blurb_fr": "Conférence à Paris qui interroge les effets de l'IA sur l'autonomie des individus.",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "institut-bull-15-12-2026-a-18h-puteaux-2026",
+    "title": "Institut Bull - 15/12/2026 à 18h",
+    "date": "2026-12-15",
+    "city": "Puteaux",
+    "venue": "Campus Cyber, 5 - 7 Rue Bellini",
+    "format": "Conference",
+    "topics": [
+      "AI critique",
+      "Society"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/institut-bull-15122026-a-18h-tickets-2005688396987",
+    "source": "Eventbrite",
+    "blurb": "Talk at Campus Cyber in Puteaux by Patrick Albert, offering a techno-critical view of artificial intelligence, as part of Institut Bull.",
+    "blurb_en": "Talk at Campus Cyber in Puteaux by Patrick Albert, offering a techno-critical view of artificial intelligence, as part of Institut Bull.",
+    "blurb_fr": "Conférence au Campus Cyber de Puteaux, par Patrick Albert, qui propose une lecture techno-critique de l'intelligence artificielle, dans le cadre de l'Institut Bull.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "l-ia-generative-en-agriculture-de-l-objet-de-curiosite-a-la--bordeaux-2026",
+    "title": "L'IA Générative en agriculture : de l'objet de curiosité à la réponse à un besoin concret. 1ers retours d'expérience",
+    "date": "2026-12-15",
+    "time": "09:00–16:30",
+    "city": "Bordeaux",
+    "venue": "Bordeaux Sciences Agro, Gradignan",
+    "format": "Conference",
+    "topics": [
+      "Generative AI",
+      "Agriculture"
+    ],
+    "organiser": "Agenda France Num du numérique pour les TPE PME",
+    "cost": "Free",
+    "url": "https://openagenda.com/francenum/events/lia-generative-en-agriculture-de-lobjet-de-curiosite-a-la-reponse-a-un-besoin-concret-1ers-retours-dexperience",
+    "source": "OpenAgenda (Opendatasoft)",
+    "blurb": "Event at Bordeaux Sciences Agro sharing first feedback on generative AI use in agriculture.",
+    "blurb_en": "Event at Bordeaux Sciences Agro sharing first feedback on generative AI use in agriculture.",
+    "blurb_fr": "Rencontre à Bordeaux Sciences Agro présentant les premiers retours d'expérience sur l'IA générative en agriculture.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "let-s-talk-tech-building-and-managing-multi-agent-systems-paris-2026",
+    "title": "Let’s Talk Tech: Building and managing multi-agent systems",
+    "date": "2026-12-15",
+    "time": "18:30–21:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Multi-agent systems",
+      "LLM",
+      "AI agents"
+    ],
+    "organiser": "AI Agent Builders Paris powered by Dataiku",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-agent-builders-paris-by-dataiku/events/317591127/",
+    "source": "Meetup",
+    "blurb": "An evening at Dataiku's Paris office on managing fleets of AI agents: monitoring, performance measurement and the move from a single LLM call to multi-agent architectures.",
+    "blurb_en": "An evening at Dataiku's Paris office on managing fleets of AI agents: monitoring, performance measurement and the move from a single LLM call to multi-agent architectures.",
+    "blurb_fr": "Soirée dans les locaux parisiens de Dataiku sur la gestion de systèmes multi-agents : supervision, mesure des performances et passage d'un appel LLM unique à une architecture multi-agents.",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "sols-et-sons-science-des-donnees-pour-l-agriculture-et-l-aco-strasbourg-2026",
+    "title": "Sols et sons : Science des données pour l'agriculture et l'acoustique",
+    "date": "2026-12-15",
+    "time": "19:00–21:00",
+    "city": "Strasbourg",
+    "format": "Meetup",
+    "topics": [
+      "Data science",
+      "Audio signal processing",
+      "AI"
+    ],
+    "organiser": "Data Science Strasbourg",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/data-science-strasbourg/events/317633374/",
+    "source": "Meetup",
+    "blurb": "Data Science Strasbourg evening with experience talks on data science for agriculture and acoustics, followed by a free aperitif.",
+    "blurb_en": "Data Science Strasbourg evening with experience talks on data science for agriculture and acoustics, followed by a free aperitif.",
+    "blurb_fr": "Soirée de retours d'expérience à Strasbourg sur la science des données appliquée à l'agriculture et à l'acoustique, suivie d'un apéritif offert.",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "webinaire-grc-conformite-ia-en-mode-agent-online-fr-2026",
+    "title": "WEBINAIRE GRC – Conformité IA “en mode agent”",
+    "date": "2026-12-15",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI compliance",
+      "Governance"
+    ],
+    "organiser": "Hub France IA",
+    "cost": "Not listed",
+    "url": "https://www.hub-franceia.fr/evenements-v2/jordan.fleurier@hub-franceia.fr",
+    "source": "hub-franceia",
+    "blurb": "Online GRC webinar by Hub France IA on the compliance of AI systems operating in agent mode.",
+    "blurb_en": "Online GRC webinar by Hub France IA on the compliance of AI systems operating in agent mode.",
+    "blurb_fr": "Webinaire en ligne du Hub France IA sur la conformité des systèmes d'IA fonctionnant « en mode agent ».",
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "webinaire-osez-l-ia-hub-france-ia-x-araiko-transmettre-le-sa-online-fr-2026",
+    "title": "Webinaire “Osez l’IA” Hub France IA x Araïko – Transmettre le savoir-faire industriel grâce à l’IA : capter, capitaliser",
+    "date": "2026-12-15",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Industrial AI",
+      "Knowledge capture"
+    ],
+    "organiser": "Hub France IA",
+    "cost": "Not listed",
+    "url": "https://events.teams.microsoft.com/event/aedf0120-2cb7-4c17-ab04-3a60cae7ba4e@e559c784-c763-4655-8d99-0f865680faf8?source=copyLinkLegacyShareLinkDialog",
+    "source": "hub-franceia",
+    "blurb": "Online Osez l'IA webinar by Hub France IA with Araïko on using AI to capture and pass on industrial know-how.",
+    "blurb_en": "Online Osez l'IA webinar by Hub France IA with Araïko on using AI to capture and pass on industrial know-how.",
+    "blurb_fr": "Webinaire en ligne « Osez l'IA » du Hub France IA avec Araïko sur l'usage de l'IA pour capter et transmettre le savoir-faire industriel.",
+    "firstSeen": "2026-12-14"
   }
 ]

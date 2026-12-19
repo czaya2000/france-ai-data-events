@@ -496,6 +496,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-16"
+		},
+		"software-crafters-rennes": {
+			"firstSeen": "2026-12-19",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-19"
 		}
 	}
 }
