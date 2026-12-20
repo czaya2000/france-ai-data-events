@@ -21,174 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "comment-integrer-mon-1er-agent-ia-ateliers-a-caen-15-et-16-d-caen-2026",
-    "title": "Comment intégrer mon 1er agent IA ? Ateliers à Caen, 15 et 16 décembre",
-    "date": "2026-12-15",
-    "endDate": "2026-12-16",
-    "time": "09:30",
-    "city": "Caen",
-    "venue": "MoHo",
-    "format": "Workshop",
-    "topics": [
-      "AI agents",
-      "Hands-on"
-    ],
-    "organiser": "9Squad",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/billets-comment-integrer-mon-1er-agent-ia-ateliers-a-caen-15-et-16-decembre-2005373947460",
-    "source": "Brief IA",
-    "blurb": "Hands-on workshops in Caen on 15 and 16 December on integrating a first AI agent.",
-    "blurb_en": "Hands-on workshops in Caen on 15 and 16 December on integrating a first AI agent.",
-    "blurb_fr": "Ateliers pratiques à Caen les 15 et 16 décembre pour intégrer un premier agent IA.",
-    "firstSeen": "2026-11-30"
-  },
-  {
-    "id": "agentic-ai-multimodal-monthlymixer-where-agents-minds-meet-online-fr-2026",
-    "title": "Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet",
-    "date": "2026-12-16",
-    "time": "17:00–19:00",
-    "city": "Online (FR)",
-    "format": "Networking",
-    "topics": [
-      "Agentic AI",
-      "Multimodal AI",
-      "Networking"
-    ],
-    "organiser": "Analytics.Club Paris",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ac-cdg/events/317483533/",
-    "source": "Meetup",
-    "blurb": "Monthly online networking mixer for AI builders and researchers interested in agentic and multimodal systems.",
-    "blurb_en": "Monthly online networking mixer for AI builders and researchers interested in agentic and multimodal systems.",
-    "blurb_fr": "Rencontre mensuelle en ligne pour échanger entre professionnels et chercheurs de l'IA agentique et multimodale.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "conference-lecture-ia-et-hypertrucages-en-francais-online-fr-2026",
-    "title": "Conférence | Lecture — IA et hypertrucages (en français)",
-    "date": "2026-12-16",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "AI",
-      "Deepfakes"
-    ],
-    "organiser": "Bibliothèque de Westmount|Westmount Public Library",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.ca/e/conference-lecture-ia-et-hypertrucages-en-francais-registration-2004738316270",
-    "source": "Brief IA",
-    "blurb": "French-language lecture on AI and deepfakes offered by the Westmount Public Library.",
-    "blurb_en": "French-language lecture on AI and deepfakes offered by the Westmount Public Library.",
-    "blurb_fr": "Conférence en français sur l'IA et les hypertrucages, proposée par la bibliothèque publique de Westmount.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "open-source-us-chine-ou-france-quelle-ia-pour-toi-paris-2026",
-    "title": "Open Source, US, Chine ou France : quelle IA pour toi ?",
-    "date": "2026-12-16",
-    "time": "19:30–21:30",
-    "city": "Paris",
-    "venue": "Le Stendhal Paris 20",
-    "format": "Meetup",
-    "topics": [
-      "AI models",
-      "Open source"
-    ],
-    "organiser": "ksur prod",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/open-source-us-chine-ou-france-quelle-ia-pour-toi-tickets-2001250492094",
-    "source": "Brief IA",
-    "blurb": "Paris evening comparing open source, US, Chinese and French AI options.",
-    "blurb_en": "Paris evening comparing open source, US, Chinese and French AI options.",
-    "blurb_fr": "Soirée à Paris pour comparer les options d'IA open source, américaines, chinoises et françaises, au Stendhal Paris 20.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "quelle-place-pour-l-ia-dans-la-litterature-et-nos-vies-paris-2026",
-    "title": "Quelle place pour l’IA dans la littérature et nos vies ?",
-    "date": "2026-12-16",
-    "time": "19:30–21:30",
-    "city": "Paris",
-    "venue": "12 Espl. Nathalie Sarraute",
-    "format": "Meetup",
-    "topics": [
-      "AI and society",
-      "Culture"
-    ],
-    "organiser": "des liens",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/quelle-place-pour-lia-dans-la-litterature-et-nos-vies-tickets-2004666092246",
-    "source": "Brief IA",
-    "blurb": "A Paris event on the place of artificial intelligence in literature and everyday life, organised by des liens.",
-    "blurb_en": "A Paris event on the place of artificial intelligence in literature and everyday life, organised by des liens.",
-    "blurb_fr": "Événement à Paris sur la place de l'intelligence artificielle dans la littérature et le quotidien, organisé par des liens.",
-    "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "serverless-ia-du-code-assiste-aux-apis-managees-lyon-2026",
-    "title": "Serverless & IA : Du code assisté aux APIs managées",
-    "date": "2026-12-16",
-    "time": "19:00–21:00",
-    "city": "Lyon",
-    "venue": "Devoteam Lyon, 26 Rue du Général Mouton-Duvernet, 69003 Lyon, France",
-    "format": "Meetup",
-    "topics": [
-      "AWS",
-      "Serverless",
-      "AI coding tools"
-    ],
-    "organiser": "Lyon AWS User Group - LAWS",
-    "cost": "Free",
-    "url": "https://www.meetup.com/aws-lyon-amazon-web-services-user-group/events/317483835/",
-    "source": "Meetup",
-    "blurb": "Lyon AWS User Group evening with talks on the Kiro AI IDE, Go Lambdas with coding agents and Lambda Web Function.",
-    "blurb_en": "Lyon AWS User Group evening with talks on the Kiro AI IDE, Go Lambdas with coding agents and Lambda Web Function.",
-    "blurb_fr": "Soirée du Lyon AWS User Group avec trois interventions : l'IDE Kiro d'AWS, Lambdas en Go avec agents de code et Lambda Web Function.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "the-mid-call-switch-synthetic-voice-detection-and-routing-fo-online-fr-2026",
-    "title": "The Mid-Call Switch: Synthetic Voice Detection and Routing for Voice AI",
-    "date": "2026-12-16",
-    "time": "19:00–20:00",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "Voice AI",
-      "Synthetic voice detection"
-    ],
-    "organiser": "ODSC AI Paris",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/paris-data-science-odsc/events/317565537/",
-    "source": "Meetup",
-    "blurb": "Live online session by ODSC AI Paris on detecting synthetic voices mid-call and routing them in voice AI pipelines.",
-    "blurb_en": "Live online session by ODSC AI Paris on detecting synthetic voices mid-call and routing them in voice AI pipelines.",
-    "blurb_fr": "Session en direct d'ODSC AI Paris sur la détection des voix synthétiques en cours d'appel et leur routage dans les chaînes de voix par IA.",
-    "firstSeen": "2026-12-14"
-  },
-  {
-    "id": "une-data-plateforme-cloud-agnostique-c-est-possible-paris-2026",
-    "title": "Une data plateforme cloud agnostique, c’est possible ?",
-    "date": "2026-12-16",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "Dcube, 4 avenue desfeux,",
-    "format": "Meetup",
-    "topics": [
-      "Data platform",
-      "Lakehouse",
-      "Open source"
-    ],
-    "organiser": "Data Cloud Paris",
-    "cost": "Free",
-    "url": "https://www.meetup.com/data-cloud-paris/events/317542663/",
-    "source": "Meetup",
-    "blurb": "Three speakers share how they assembled open-source components into a data platform deployable locally or on several clouds, covering lakehouse formats and data contracts.",
-    "blurb_en": "Three speakers share how they assembled open-source components into a data platform deployable locally or on several clouds, covering lakehouse formats and data contracts.",
-    "blurb_fr": "Trois intervenants présentent comment ils ont assemblé des briques open source en une plateforme data déployable en local ou sur plusieurs clouds, avec formats lakehouse et data contracts.",
-    "firstSeen": "2026-11-25"
-  },
-  {
     "id": "ai-and-audit-prospects-risks-and-what-comes-next-paris-2026",
     "title": "AI and Audit: Prospects, Risks and What Comes Next",
     "date": "2026-12-17",
@@ -3115,5 +2947,26 @@
     "blurb_en": "A seminar in the Hi! PARIS and ELLIS cycle, with a talk by Nuria Oliver on AI research; the talk title is still to be announced.",
     "blurb_fr": "Séance du cycle de séminaires Hi! PARIS et ELLIS consacrée à l'IA, avec Nuria Oliver ; le titre de l'intervention reste à annoncer.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "gpu-cuda-and-pytorch-performance-optimizations-paris-2027-2027-04-19",
+    "title": "GPU, CUDA, and PyTorch Performance Optimizations",
+    "date": "2027-04-19",
+    "time": "18:00–19:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "GPU performance",
+      "PyTorch",
+      "CUDA"
+    ],
+    "organiser": "AI Performance Engineering Meetup (Paris)",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-performance-engineering-paris/events/smtfcvykcgbzb/",
+    "source": "Meetup",
+    "blurb": "Community talks on making AI workloads faster, from CUDA kernels to PyTorch training and inference, followed by Q&A; speaker details are still to be confirmed.",
+    "blurb_en": "Community talks on making AI workloads faster, from CUDA kernels to PyTorch training and inference, followed by Q&A; speaker details are still to be confirmed.",
+    "blurb_fr": "Présentations sur l'accélération des charges de travail IA, des noyaux CUDA à l'entraînement et à l'inférence avec PyTorch, suivies de questions-réponses. Les intervenants restent à confirmer.",
+    "firstSeen": "2026-12-20"
   }
 ]
