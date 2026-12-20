@@ -1,9 +1,9 @@
 # Prepare run report
 
 - Date: 2026-12-20 (window 120 days), mode: daily
-- Feed sources: 191/192 reachable (99%), 18 disabled
-- Totals: fetched 1958, in-window France 463, after keyword filter 313, after dedupe 236, known 234, new 2, sent to Claude 2, deferred by cap 0
-- Ledger: 873 entries, 35 pruned
+- Feed sources: 190/191 reachable (99%), 18 disabled
+- Totals: fetched 1952, in-window France 459, after keyword filter 312, after dedupe 235, known 235, new 0, sent to Claude 0, deferred by cap 0
+- Ledger: 877 entries, 0 pruned
 
 ## Per source (feed)
 
@@ -11,142 +11,141 @@ Columns: fetched = items parsed and normalised; in-window FR = passed country, w
 
 | source | trust | fetched | in-window FR | kept | dedupe | primary | errors | ms | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| agentconfs | curated | 1014 | 14 | 14 | 14 | 14 | 0 | 204 | ok |
-| aieventlist-europe | curated | 168 | 4 | 4 | 4 | 0 | 0 | 1060 | ok |
-| confstech | noisy | 138 | 0 | 0 | 0 | 0 | 0 | 1080 | ok |
-| brainberg-fr | noisy | 133 | 96 | 33 | 33 | 24 | 0 | 2025 | ok |
-| openagenda | noisy | 86 | 86 | 71 | 64 | 64 | 0 | 8412 | ok |
-| briefia-meetups | curated | 50 | 50 | 46 | 43 | 19 | 0 | 576 | ok |
-| devevents | noisy | 28 | 0 | 0 | 0 | 0 | 0 | 334 | ok |
-| luma-cal:genai-collective | curated | 26 | 15 | 15 | 15 | 15 | 0 | 13944 | ok |
-| luma-cal:n8n-events | noisy | 24 | 12 | 1 | 1 | 1 | 0 | 11952 | ok |
-| luma-paris | noisy | 20 | 20 | 6 | 6 | 6 | 0 | 279 | ok |
-| luma-cal:clickhouse-events | noisy | 18 | 7 | 7 | 7 | 7 | 0 | 7974 | ok |
-| afia | curated | 14 | 1 | 1 | 1 | 1 | 0 | 1495 | ok |
-| meetup:health-data-hub | curated | 10 | 6 | 6 | 6 | 6 | 0 | 8240 | ok |
-| createwith-paris | noisy | 10 | 6 | 5 | 5 | 0 | 0 | 1514 | ok |
-| meetup:computer-vision-israel-meetup | noisy | 10 | 10 | 10 | 10 | 10 | 0 | 7148 | ok |
-| meetup:ai-performance-engineering-paris | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 6763 | ok |
-| meetup:duc-bitcoin-meetup-paris | noisy | 10 | 6 | 0 | 0 | 0 | 0 | 7843 | ok |
-| meetup:game-dev-idf | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 6147 | ok |
-| meetup:paris-ai-machine-learning-and-computer-vision-meetup | noisy | 10 | 10 | 10 | 10 | 0 | 0 | 9167 | ok |
-| meetup:l-apero-de-l-ia | noisy | 10 | 8 | 8 | 8 | 8 | 0 | 8629 | ok |
-| meetup:aperos-agiles-montpellier | noisy | 10 | 3 | 0 | 0 | 0 | 0 | 7541 | ok |
-| meetup:digital-nomads-remote-workers-montpellier | noisy | 10 | 8 | 8 | 8 | 8 | 0 | 8723 | ok |
-| aieventlist-paris | curated | 8 | 3 | 3 | 3 | 0 | 0 | 480 | ok |
-| luma-cal:Nomad_Global_Hub | noisy | 8 | 1 | 1 | 1 | 0 | 0 | 3006 | ok |
-| luma-cal:womenincode | noisy | 7 | 7 | 7 | 7 | 7 | 0 | 7082 | ok |
-| meetup:ai-growth-circle | noisy | 7 | 7 | 6 | 6 | 6 | 0 | 8630 | ok |
-| meetup:le-wagon-lille-coding-station | curated | 6 | 6 | 3 | 3 | 3 | 0 | 8223 | ok |
-| aitinkerers-paris | curated | 6 | 1 | 1 | 1 | 1 | 0 | 1303 | ok |
-| meetup:hacksxb | noisy | 6 | 3 | 0 | 0 | 0 | 0 | 8515 | ok |
-| luma-cal:womenincodefr | noisy | 6 | 1 | 1 | 1 | 0 | 0 | 1147 | ok |
-| luma-cal:clayclubs | noisy | 6 | 0 | 0 | 0 | 0 | 0 | 6906 | ok |
-| toulouse-tech-hub | noisy | 5 | 5 | 1 | 1 | 0 | 0 | 265 | ok |
-| meetup:yeeso-itwomen-network | noisy | 5 | 5 | 0 | 0 | 0 | 0 | 8667 | ok |
-| luma-cal:datacraft | curated | 4 | 4 | 4 | 4 | 4 | 0 | 860 | ok |
-| meetup:software-crafters-strasbourg | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 1068 | ok |
-| meetup:nomad-founders-investorsamsterdam | noisy | 4 | 4 | 4 | 2 | 2 | 0 | 8546 | ok |
-| luma-cal:mistral.ai | noisy | 4 | 1 | 1 | 1 | 1 | 0 | 7987 | ok |
-| meetup:le-wagon-bordeaux-coding-station-bootcamp | curated | 3 | 3 | 1 | 1 | 1 | 0 | 8106 | ok |
-| luma-cal:airstreet | noisy | 3 | 0 | 0 | 0 | 0 | 0 | 2093 | ok |
-| numerique-gouv | curated | 3 | 2 | 0 | 0 | 0 | 0 | 1053 | ok |
-| meetup:theproductcrew | noisy | 3 | 3 | 2 | 2 | 2 | 0 | 8543 | ok |
-| meetup:ai-first | curated | 2 | 2 | 2 | 2 | 2 | 0 | 8170 | ok |
-| hi-paris-ics | curated | 2 | 2 | 2 | 2 | 2 | 0 | 1688 | ok |
-| meetup:cafes-debats-nantais | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 4313 | ok |
-| meetup:paris-data-science-odsc | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 5635 | ok |
-| luma-cal:hexa | noisy | 2 | 2 | 1 | 1 | 0 | 0 | 108 | ok |
-| luma-cal:generathon | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 8010 | ok |
-| meetup:paris-big-data | curated | 1 | 1 | 1 | 1 | 1 | 0 | 6144 | ok |
-| meetup:lyon-data-science | curated | 1 | 0 | 0 | 0 | 0 | 0 | 8105 | ok |
-| meetup:ianancy | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8022 | ok |
-| meetup:les-meetups-de-l-ia | curated | 1 | 1 | 1 | 1 | 1 | 0 | 7987 | ok |
-| luma-cal:dust | curated | 1 | 1 | 1 | 1 | 0 | 0 | 3066 | ok |
-| luma-cal:nouvellemachine | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7809 | ok |
-| luma-cal:machina | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8005 | ok |
-| luma-cal:neo4j | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8006 | ok |
-| luma-cal:hub-france-ia | curated | 1 | 1 | 1 | 1 | 1 | 0 | 7997 | ok |
-| meetup:software-crafters-rennes | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 159 | ok |
-| meetup:grenoble-conversational-english | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 5234 | ok |
-| meetup:paris-transhumanisme | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8410 | ok |
-| meetup:postgresql-user-group-paris | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8520 | ok |
-| meetup:aumos-paris-ai-builders-open-source | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8519 | ok |
-| meetup:code-is-art | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8453 | ok |
-| meetup:mug-toulouse-mobile-user-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8497 | ok |
-| meetup:ac-cdg | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 8617 | ok |
-| meetup:lyondatascience | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8806 | ok |
-| meetup:solutiontech | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7959 | ok |
-| meetup:android-paris | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8556 | ok |
-| luma-cal:googleforstartupsfrance | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 1113 | ok |
-| luma-cal:cal-jtrIoPnuMQa2RBA | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 1825 | ok |
-| luma-cal:aitinkerers | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 2421 | ok |
-| luma-cal:cal-k6udONLxrwDvKPr | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 3010 | ok |
-| luma-cal:cal-TkcoSrJzwXc0OoH | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 6003 | ok |
-| luma-cal:cal-rbLFY5RPeY737h0 | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 7930 | ok |
-| luma-cal:cal-qFg6R8OBKsMjMhr | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8025 | ok |
-| luma-cal:ai-circle | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 7937 | ok |
-| luma-cal:thunders | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 0 | ok |
-| meetup:pydata-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 366 | empty |
-| meetup:compute-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 1121 | empty |
-| meetup:paris-dataladies | curated | 0 | 0 | 0 | 0 | 0 | 0 | 2136 | empty |
-| meetup:paris-ai-tech-talk | curated | 0 | 0 | 0 | 0 | 0 | 0 | 3117 | empty |
-| meetup:paris-ai | curated | 0 | 0 | 0 | 0 | 0 | 0 | 4094 | empty |
-| meetup:artificial-intelligence-meetup-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 5114 | empty |
-| meetup:paris-big-data-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7160 | empty |
-| meetup:paris-dbt-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7749 | empty |
-| meetup:paris-apache-airflow-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7971 | empty |
-| meetup:paris-machine-learning-study-group-in-english-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7999 | empty |
-| meetup:paris-women-in-machine-learning-data-science | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8044 | empty |
-| meetup:mlops-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8190 | empty |
-| meetup:paris-dataops | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7995 | empty |
-| meetup:paris-nlp | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7969 | empty |
-| meetup:generative-ai-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7936 | empty |
-| meetup:data-science-leaders | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7999 | empty |
-| meetup:search-and-data | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8003 | empty |
-| meetup:data-for-good-france | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7976 | empty |
-| meetup:ia-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7954 | empty |
-| meetup:rladies-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7809 | empty |
-| meetup:french-aws-ug | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8008 | empty |
-| meetup:gdg-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7995 | empty |
-| meetup:semweb-pro | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8150 | empty |
-| meetup:lyon-ia | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8004 | empty |
-| meetup:lyon-dataviz | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8256 | empty |
-| meetup:aws-lyon-amazon-web-services-user-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8033 | empty |
-| meetup:tlse-data-science | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7979 | empty |
-| meetup:meetup-visualisation-des-donnees-toulouse | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7986 | empty |
-| meetup:ia-innovateurs | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7848 | empty |
-| meetup:postgres-toulouse | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7761 | empty |
-| meetup:python-toulouse | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7896 | empty |
-| meetup:latoulboxducloudnatif | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7982 | empty |
-| meetup:intelligence-artificielle-aix-marseille | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7727 | empty |
-| meetup:google-developer-group-aix-en-provence | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7973 | empty |
-| meetup:bordeaux-ia | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8000 | empty |
-| meetup:meetup-postgresql-lille | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8003 | empty |
-| meetup:groupe-meetup-nice-data | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8001 | empty |
-| meetup:nice-natural-language-processing-meetup-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8055 | empty |
-| meetup:generative-ai-rennes | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8029 | empty |
-| meetup:python-rennes | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8022 | empty |
-| meetup:strasbourg-deep-learning-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8014 | empty |
-| meetup:strasbourg-dev | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7910 | empty |
-| meetup:strasbourg-aws-user-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7796 | empty |
-| meetup:afterwork-ia-montpellier | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7995 | empty |
-| meetup:cfdatalovers | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8004 | empty |
-| meetup:ai-for-dev | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8004 | empty |
-| meetup:it-business-club-data-cloud-dev | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8007 | empty |
-| luma-cal:bond-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 1087 | empty |
-| luma-cal:doctolib-ai-community | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 2993 | empty |
-| luma-cal:hcompany.ai | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4287 | empty |
-| luma-cal:amilabs | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4980 | empty |
-| luma-cal:notionparis | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5030 | empty |
-| luma-cal:aificionados | curated | 0 | 0 | 0 | 0 | 0 | 0 | 5958 | empty |
-| luma-cal:cto-de-lyon | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6074 | empty |
-| luma-cal:genainetwork | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6972 | empty |
-| luma-cal:ai-automations-make-global-calendar | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8001 | empty |
-| eventbrite-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 262 | disabled: Eventbrite answered HTTP 405; disabled for the rest of this run |
+| agentconfs | curated | 1014 | 14 | 14 | 14 | 14 | 0 | 302 | ok |
+| aieventlist-europe | curated | 168 | 4 | 4 | 4 | 0 | 0 | 1067 | ok |
+| confstech | noisy | 138 | 0 | 0 | 0 | 0 | 0 | 1009 | ok |
+| brainberg-fr | noisy | 133 | 96 | 33 | 33 | 24 | 0 | 1785 | ok |
+| openagenda | noisy | 86 | 86 | 71 | 64 | 64 | 0 | 8339 | ok |
+| briefia-meetups | curated | 50 | 50 | 46 | 43 | 19 | 0 | 365 | ok |
+| devevents | noisy | 28 | 0 | 0 | 0 | 0 | 0 | 103 | ok |
+| luma-cal:genai-collective | curated | 25 | 14 | 14 | 14 | 14 | 0 | 12987 | ok |
+| luma-cal:n8n-events | noisy | 23 | 11 | 1 | 1 | 1 | 0 | 12012 | ok |
+| luma-paris | noisy | 18 | 18 | 6 | 6 | 6 | 0 | 249 | ok |
+| luma-cal:clickhouse-events | noisy | 18 | 7 | 7 | 7 | 7 | 0 | 8011 | ok |
+| afia | curated | 14 | 1 | 1 | 1 | 1 | 0 | 1274 | ok |
+| meetup:health-data-hub | curated | 10 | 6 | 6 | 6 | 6 | 0 | 8283 | ok |
+| createwith-paris | noisy | 10 | 6 | 5 | 5 | 0 | 0 | 651 | ok |
+| meetup:computer-vision-israel-meetup | noisy | 10 | 10 | 10 | 10 | 10 | 0 | 6291 | ok |
+| meetup:ai-performance-engineering-paris | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 5865 | ok |
+| meetup:duc-bitcoin-meetup-paris | noisy | 10 | 6 | 0 | 0 | 0 | 0 | 6317 | ok |
+| meetup:game-dev-idf | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 6268 | ok |
+| meetup:paris-ai-machine-learning-and-computer-vision-meetup | noisy | 10 | 10 | 10 | 10 | 0 | 0 | 9161 | ok |
+| meetup:l-apero-de-l-ia | noisy | 10 | 8 | 8 | 8 | 8 | 0 | 8750 | ok |
+| meetup:aperos-agiles-montpellier | noisy | 10 | 3 | 0 | 0 | 0 | 0 | 8743 | ok |
+| meetup:digital-nomads-remote-workers-montpellier | noisy | 10 | 8 | 8 | 8 | 8 | 0 | 7321 | ok |
+| aieventlist-paris | curated | 8 | 3 | 3 | 3 | 0 | 0 | 404 | ok |
+| luma-cal:Nomad_Global_Hub | noisy | 8 | 1 | 1 | 1 | 0 | 0 | 3880 | ok |
+| luma-cal:womenincode | noisy | 7 | 7 | 7 | 7 | 7 | 0 | 7819 | ok |
+| meetup:ai-growth-circle | noisy | 7 | 7 | 6 | 6 | 6 | 0 | 9015 | ok |
+| meetup:le-wagon-lille-coding-station | curated | 6 | 6 | 3 | 3 | 3 | 0 | 8323 | ok |
+| aitinkerers-paris | curated | 6 | 1 | 1 | 1 | 1 | 0 | 1372 | ok |
+| meetup:hacksxb | noisy | 6 | 3 | 0 | 0 | 0 | 0 | 8607 | ok |
+| luma-cal:womenincodefr | noisy | 6 | 1 | 1 | 1 | 0 | 0 | 1040 | ok |
+| toulouse-tech-hub | noisy | 5 | 5 | 1 | 1 | 0 | 0 | 365 | ok |
+| meetup:yeeso-itwomen-network | noisy | 5 | 5 | 0 | 0 | 0 | 0 | 8739 | ok |
+| luma-cal:clayclubs | noisy | 5 | 0 | 0 | 0 | 0 | 0 | 6997 | ok |
+| luma-cal:datacraft | curated | 4 | 4 | 4 | 4 | 4 | 0 | 845 | ok |
+| meetup:software-crafters-strasbourg | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 1003 | ok |
+| meetup:nomad-founders-investorsamsterdam | noisy | 4 | 4 | 4 | 2 | 2 | 0 | 7196 | ok |
+| luma-cal:mistral.ai | noisy | 4 | 1 | 1 | 1 | 1 | 0 | 8001 | ok |
+| meetup:le-wagon-bordeaux-coding-station-bootcamp | curated | 3 | 3 | 1 | 1 | 1 | 0 | 8059 | ok |
+| luma-cal:airstreet | noisy | 3 | 0 | 0 | 0 | 0 | 0 | 2047 | ok |
+| numerique-gouv | curated | 3 | 2 | 0 | 0 | 0 | 0 | 634 | ok |
+| meetup:theproductcrew | noisy | 3 | 3 | 2 | 2 | 2 | 0 | 8656 | ok |
+| meetup:ai-first | curated | 2 | 2 | 2 | 2 | 2 | 0 | 8196 | ok |
+| hi-paris-ics | curated | 2 | 2 | 2 | 2 | 2 | 0 | 1807 | ok |
+| meetup:cafes-debats-nantais | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 3656 | ok |
+| meetup:paris-data-science-odsc | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 5555 | ok |
+| luma-cal:hexa | noisy | 2 | 2 | 1 | 1 | 0 | 0 | 986 | ok |
+| luma-cal:generathon | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 8033 | ok |
+| meetup:paris-big-data | curated | 1 | 1 | 1 | 1 | 1 | 0 | 6145 | ok |
+| meetup:lyon-data-science | curated | 1 | 0 | 0 | 0 | 0 | 0 | 8063 | ok |
+| meetup:ianancy | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8059 | ok |
+| meetup:les-meetups-de-l-ia | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8083 | ok |
+| luma-cal:dust | curated | 1 | 1 | 1 | 1 | 0 | 0 | 3070 | ok |
+| luma-cal:nouvellemachine | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8041 | ok |
+| luma-cal:machina | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8010 | ok |
+| luma-cal:neo4j | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8004 | ok |
+| luma-cal:hub-france-ia | curated | 1 | 1 | 1 | 1 | 1 | 0 | 7995 | ok |
+| meetup:software-crafters-rennes | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 154 | ok |
+| meetup:grenoble-conversational-english | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 4526 | ok |
+| meetup:paris-transhumanisme | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8281 | ok |
+| meetup:postgresql-user-group-paris | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 6957 | ok |
+| meetup:aumos-paris-ai-builders-open-source | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8544 | ok |
+| meetup:code-is-art | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8322 | ok |
+| meetup:mug-toulouse-mobile-user-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8558 | ok |
+| meetup:ac-cdg | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 7035 | ok |
+| meetup:lyondatascience | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8566 | ok |
+| meetup:solutiontech | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8336 | ok |
+| meetup:android-paris | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8525 | ok |
+| luma-cal:thunders | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 104 | ok |
+| luma-cal:googleforstartupsfrance | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 1988 | ok |
+| luma-cal:cal-jtrIoPnuMQa2RBA | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 1965 | ok |
+| luma-cal:aitinkerers | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 2929 | ok |
+| luma-cal:cal-k6udONLxrwDvKPr | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 3000 | ok |
+| luma-cal:cal-TkcoSrJzwXc0OoH | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 6005 | ok |
+| luma-cal:cal-rbLFY5RPeY737h0 | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 8011 | ok |
+| luma-cal:cal-qFg6R8OBKsMjMhr | noisy | 1 | 0 | 0 | 0 | 0 | 0 | 7998 | ok |
+| meetup:pydata-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 210 | empty |
+| meetup:compute-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 1082 | empty |
+| meetup:paris-dataladies | curated | 0 | 0 | 0 | 0 | 0 | 0 | 2099 | empty |
+| meetup:paris-ai-tech-talk | curated | 0 | 0 | 0 | 0 | 0 | 0 | 3077 | empty |
+| meetup:paris-ai | curated | 0 | 0 | 0 | 0 | 0 | 0 | 4075 | empty |
+| meetup:artificial-intelligence-meetup-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 5117 | empty |
+| meetup:paris-big-data-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7079 | empty |
+| meetup:paris-dbt-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7890 | empty |
+| meetup:paris-apache-airflow-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8019 | empty |
+| meetup:paris-machine-learning-study-group-in-english-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8119 | empty |
+| meetup:paris-women-in-machine-learning-data-science | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7995 | empty |
+| meetup:mlops-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8162 | empty |
+| meetup:paris-dataops | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7979 | empty |
+| meetup:paris-nlp | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7957 | empty |
+| meetup:generative-ai-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7994 | empty |
+| meetup:data-science-leaders | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7982 | empty |
+| meetup:search-and-data | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8020 | empty |
+| meetup:data-for-good-france | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7957 | empty |
+| meetup:ia-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8028 | empty |
+| meetup:rladies-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7853 | empty |
+| meetup:french-aws-ug | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7983 | empty |
+| meetup:gdg-paris | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7974 | empty |
+| meetup:semweb-pro | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8055 | empty |
+| meetup:lyon-ia | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7896 | empty |
+| meetup:lyon-dataviz | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7978 | empty |
+| meetup:aws-lyon-amazon-web-services-user-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8010 | empty |
+| meetup:tlse-data-science | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8008 | empty |
+| meetup:meetup-visualisation-des-donnees-toulouse | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7997 | empty |
+| meetup:ia-innovateurs | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8015 | empty |
+| meetup:postgres-toulouse | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7706 | empty |
+| meetup:python-toulouse | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7956 | empty |
+| meetup:latoulboxducloudnatif | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8034 | empty |
+| meetup:intelligence-artificielle-aix-marseille | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7999 | empty |
+| meetup:google-developer-group-aix-en-provence | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7975 | empty |
+| meetup:bordeaux-ia | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7985 | empty |
+| meetup:meetup-postgresql-lille | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8030 | empty |
+| meetup:groupe-meetup-nice-data | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7936 | empty |
+| meetup:nice-natural-language-processing-meetup-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7973 | empty |
+| meetup:generative-ai-rennes | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8019 | empty |
+| meetup:python-rennes | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7995 | empty |
+| meetup:strasbourg-deep-learning-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7999 | empty |
+| meetup:strasbourg-dev | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7944 | empty |
+| meetup:strasbourg-aws-user-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7610 | empty |
+| meetup:afterwork-ia-montpellier | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8098 | empty |
+| meetup:cfdatalovers | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8034 | empty |
+| meetup:ai-for-dev | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8028 | empty |
+| meetup:it-business-club-data-cloud-dev | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8284 | empty |
+| luma-cal:bond-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 1001 | empty |
+| luma-cal:doctolib-ai-community | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 2999 | empty |
+| luma-cal:hcompany.ai | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4003 | empty |
+| luma-cal:amilabs | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4985 | empty |
+| luma-cal:notionparis | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4994 | empty |
+| luma-cal:aificionados | curated | 0 | 0 | 0 | 0 | 0 | 0 | 5898 | empty |
+| luma-cal:cto-de-lyon | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6066 | empty |
+| luma-cal:genainetwork | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6987 | empty |
+| luma-cal:ai-automations-make-global-calendar | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8015 | empty |
+| eventbrite-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 297 | disabled: Eventbrite answered HTTP 405; disabled for the rest of this run |
 | eventbrite-lyon | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
 | eventbrite-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
-| eventbrite-marseille | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
+| eventbrite-marseille | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 1 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
 | eventbrite-aix-en-provence | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
 | eventbrite-nantes | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
 | eventbrite-bordeaux | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
@@ -158,69 +157,69 @@ Columns: fetched = items parsed and normalised; in-window FR = passed country, w
 | eventbrite-montpellier | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
 | eventbrite-online | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite blocked this run (HTTP 405); not retried |
 | hackevents-fr | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Returns an empty calendar (0 VEVENT) for country=fr on 2026-11-21. Re-test later. |
-| meetup-city-pages | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 81283 | empty |
+| meetup-city-pages | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 80323 | empty |
 | aniti-rss | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: News feed, not an event calendar: its dates are publication dates, so it would list news as events. Kept for reference. |
 | saclay-rss | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: News feed, not an event calendar: its dates are publication dates, so it would list news as events. Kept for reference. |
 | actuia-events | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: News feed, not an event calendar: its dates are publication dates, so it would list news as events. Kept for reference. |
-| meetup:les-ambassadeurs-du-changement | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 1953 | empty |
-| meetup:generative-ai-nantes | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5981 | empty |
-| meetup:paris-power-bi-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6893 | empty |
-| meetup:finistai-club | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7837 | empty |
-| meetup:frenchproduit-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8284 | empty |
-| meetup:data-science-responsable-et-de-confiance | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8176 | empty |
-| meetup:grenoble-open-artificial-intelligence-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8269 | empty |
-| meetup:nantes-java-user-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8465 | empty |
-| meetup:aws-sbg-at-polytechnic-institute-of-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7026 | empty |
-| meetup:nocode-france | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7106 | empty |
-| meetup:groupe-dutilisateurs-python-grenoble | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8497 | empty |
-| meetup:data-science-strasbourg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8474 | empty |
-| meetup:lille-aws-amazon-web-services-user-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8376 | empty |
-| meetup:alpescraft-grenoble-meetup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6987 | empty |
-| meetup:agile-testing-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7850 | empty |
-| meetup:afup-lorraine-php | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8387 | empty |
-| meetup:ai-agent-builders-paris-by-dataiku | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8507 | empty |
-| meetup:agile-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8522 | empty |
-| meetup:data-cloud-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8519 | empty |
-| meetup:mindstone-lyon-ai-meetup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8488 | empty |
-| meetup:afterwork | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6991 | empty |
-| meetup:golang-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6985 | empty |
-| meetup:wptoulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8517 | empty |
-| meetup:rencontres-tech-innovation | noisy | 0 | 0 | 0 | 0 | 0 | 1 | 8499 | FAILED: HTTP 404 |
-| meetup:chtijug | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8469 | empty |
-| meetup:paris-tech-afterwork-talks-networking | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8438 | empty |
-| meetup:gdg-rennes | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8386 | empty |
-| meetup:finistdevs | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8395 | empty |
-| meetup:staff42 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8194 | empty |
-| meetup:proxiadnord | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8552 | empty |
-| meetup:parisapi | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8468 | empty |
-| meetup:alpesjug | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8501 | empty |
-| meetup:lyonjs | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8465 | empty |
-| luma-cal:cal-ffRVBGHY7mTYyo2 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 3975 | empty |
-| luma-cal:frenchproduit-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4133 | empty |
-| luma-cal:softpyramid | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4736 | empty |
-| luma-cal:generaldata | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5126 | empty |
-| luma-cal:cal-nmlSbgrgUcSc38s | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5988 | empty |
-| luma-cal:innodata | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6997 | empty |
-| luma-cal:cal-xnDQkTnb7w62AMf | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6987 | empty |
-| luma-cal:sf-hackersquad | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6985 | empty |
-| luma-cal:bioptimus | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7006 | empty |
-| luma-cal:cal-TuVMkyvAzpvdxMP | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6983 | empty |
-| luma-cal:cal-REHoVKcirC6ap3b | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7020 | empty |
-| luma-cal:cal-2RFnNXsSmBv6jxb | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7147 | empty |
-| luma-cal:cal-qudVygmQRdEbrKC | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7097 | empty |
-| luma-cal:complexintelligence | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7876 | empty |
-| luma-cal:wimlds_paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8020 | empty |
-| luma-cal:blackboxai | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8013 | empty |
-| luma-cal:cal-TrGiVjKetTXeMC9 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8003 | empty |
-| luma-cal:cal-VZFH4S41YBw5OUR | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7987 | empty |
-| luma-cal:cal-yIoKkTuN36JIt3B | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7859 | empty |
-| luma-cal:cal-KKIuOnJM0JzdhFo | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7993 | empty |
-| luma-cal:corgiparis | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8058 | empty |
-| luma-cal:exapto | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7993 | empty |
-| luma-cal:cal-SAUG6EzjYA1R4M7 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8000 | empty |
-| luma-cal:cal-SqDwK6XAVF8AiZh | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8002 | empty |
-| luma-cal:alpic | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7977 | empty |
-| luma-cal:cal-3G8iH6OhKXzkwOU | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7982 | empty |
+| meetup:les-ambassadeurs-du-changement | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 2948 | empty |
+| meetup:generative-ai-nantes | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7455 | empty |
+| meetup:paris-power-bi-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7720 | empty |
+| meetup:finistai-club | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7775 | empty |
+| meetup:frenchproduit-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8235 | empty |
+| meetup:data-science-responsable-et-de-confiance | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8179 | empty |
+| meetup:grenoble-open-artificial-intelligence-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8182 | empty |
+| meetup:nantes-java-user-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6971 | empty |
+| meetup:aws-sbg-at-polytechnic-institute-of-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8434 | empty |
+| meetup:nocode-france | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8540 | empty |
+| meetup:groupe-dutilisateurs-python-grenoble | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8487 | empty |
+| meetup:data-science-strasbourg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8551 | empty |
+| meetup:lille-aws-amazon-web-services-user-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8465 | empty |
+| meetup:alpescraft-grenoble-meetup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8480 | empty |
+| meetup:agile-testing-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7861 | empty |
+| meetup:afup-lorraine-php | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7937 | empty |
+| meetup:ai-agent-builders-paris-by-dataiku | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8423 | empty |
+| meetup:agile-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8491 | empty |
+| meetup:data-cloud-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7008 | empty |
+| meetup:mindstone-lyon-ai-meetup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8501 | empty |
+| meetup:afterwork | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8481 | empty |
+| meetup:golang-paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8547 | empty |
+| meetup:wptoulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8522 | empty |
+| meetup:rencontres-tech-innovation | noisy | 0 | 0 | 0 | 0 | 0 | 1 | 8469 | FAILED: HTTP 404 |
+| meetup:chtijug | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8404 | empty |
+| meetup:paris-tech-afterwork-talks-networking | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8344 | empty |
+| meetup:gdg-rennes | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8269 | empty |
+| meetup:finistdevs | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8462 | empty |
+| meetup:staff42 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6924 | empty |
+| meetup:proxiadnord | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7018 | empty |
+| meetup:parisapi | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8650 | empty |
+| meetup:alpesjug | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8509 | empty |
+| meetup:lyonjs | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8486 | empty |
+| luma-cal:cal-ffRVBGHY7mTYyo2 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4083 | empty |
+| luma-cal:frenchproduit-toulouse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5001 | empty |
+| luma-cal:softpyramid | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5084 | empty |
+| luma-cal:generaldata | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5990 | empty |
+| luma-cal:cal-nmlSbgrgUcSc38s | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6696 | empty |
+| luma-cal:innodata | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7008 | empty |
+| luma-cal:cal-xnDQkTnb7w62AMf | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6996 | empty |
+| luma-cal:sf-hackersquad | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7035 | empty |
+| luma-cal:bioptimus | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7000 | empty |
+| luma-cal:cal-TuVMkyvAzpvdxMP | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6989 | empty |
+| luma-cal:cal-REHoVKcirC6ap3b | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6995 | empty |
+| luma-cal:cal-2RFnNXsSmBv6jxb | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7037 | empty |
+| luma-cal:cal-qudVygmQRdEbrKC | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7830 | empty |
+| luma-cal:complexintelligence | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7996 | empty |
+| luma-cal:wimlds_paris | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8001 | empty |
+| luma-cal:blackboxai | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8008 | empty |
+| luma-cal:cal-TrGiVjKetTXeMC9 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8004 | empty |
+| luma-cal:cal-VZFH4S41YBw5OUR | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8003 | empty |
+| luma-cal:cal-yIoKkTuN36JIt3B | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7973 | empty |
+| luma-cal:cal-KKIuOnJM0JzdhFo | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8024 | empty |
+| luma-cal:corgiparis | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7999 | empty |
+| luma-cal:exapto | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7938 | empty |
+| luma-cal:cal-SAUG6EzjYA1R4M7 | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7995 | empty |
+| luma-cal:cal-SqDwK6XAVF8AiZh | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7991 | empty |
+| luma-cal:alpic | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7993 | empty |
+| luma-cal:cal-3G8iH6OhKXzkwOU | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7971 | empty |
 
 ## Scrape sources
 
@@ -249,7 +248,7 @@ Columns: fetched = items parsed and normalised; in-window FR = passed country, w
 
 | city group | clusters | known | new |
 | --- | --- | --- | --- |
-| Paris | 125 | 123 | 2 |
+| Paris | 124 | 124 | 0 |
 | Other France | 31 | 31 | 0 |
 | Unknown | 24 | 24 | 0 |
 | Rennes | 11 | 11 | 0 |
@@ -270,8 +269,8 @@ Places inside "Other France" (after dedupe): Rouen 7, Other France 2, Labouheyre
 
 | reason | count |
 | --- | --- |
-| country | 1371 |
-| keyword | 149 |
+| country | 1369 |
+| keyword | 146 |
 | window | 121 |
 | cancelled | 3 |
 | excluded | 1 |
@@ -351,10 +350,6 @@ Places inside "Other France" (after dedupe): Rouen 7, Other France 2, Labouheyre
 - luma-cal:genainetwork: empty (0 items) - Fetch via https://api.lu.ma/calendar/get-items?calendar_api_id=<id>&period=future&pagination_limit=50 (id from the page's __NEXT_DATA__ props.pageProps.initialData.data.calendar.api_id), or the ICS https://api.lu.ma/ics/get?entity=calendar&id=<id>. Global calendars: keep only events whose geo_address_info.city is French.
 - luma-cal:ai-automations-make-global-calendar: empty (0 items) - Fetch via https://api.lu.ma/calendar/get-items?calendar_api_id=<id>&period=future&pagination_limit=50 (id from the page's __NEXT_DATA__ props.pageProps.initialData.data.calendar.api_id), or the ICS https://api.lu.ma/ics/get?entity=calendar&id=<id>. Global calendars: keep only events whose geo_address_info.city is French.
 
-## Discovery (Meetup groups and Luma calendars)
-
-- luma thunders: ok, polled from now on
-
 ## Notes
 
-- Ledger/ health/ cache files written; elapsed 172 s.
+- Ledger/ health/ cache files written; elapsed 170 s.

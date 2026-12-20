@@ -1246,7 +1246,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 20,
+			"lastCount": 18,
 			"lastCountDate": "2026-12-20"
 		},
 		"luma-cal:datacraft": {
@@ -1312,7 +1312,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 26,
+			"lastCount": 25,
 			"lastCountDate": "2026-12-20"
 		},
 		"luma-cal:airstreet": {
@@ -1620,7 +1620,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 24,
+			"lastCount": 23,
 			"lastCountDate": "2026-12-20"
 		},
 		"luma-cal:neo4j": {
@@ -2244,7 +2244,7 @@
 				0,
 				0
 			],
-			"consecutiveFailures": 19,
+			"consecutiveFailures": 20,
 			"lastSuccess": "2026-12-03",
 			"lastCount": 0,
 			"lastCountDate": "2026-12-03",
@@ -4603,7 +4603,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 6,
+			"lastCount": 5,
 			"lastCountDate": "2026-12-20"
 		},
 		"meetup:duc-bitcoin-meetup-paris": {
@@ -4921,50 +4921,50 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://www.briefia.fr/meetups": {
-			"etag": "W/\"1eh5r47l9c9iti\""
+			"etag": "W/\"n7uhr5jfl69itd\""
 		},
 		"https://toulouse-tech-hub.fr/": {
-			"etag": "W/\"6b26e3ca-a83f0\"",
-			"lastModified": "Sat, 19 Dec 2026 20:06:34 GMT"
+			"etag": "W/\"6b27ef88-a83f0\"",
+			"lastModified": "Sun, 20 Dec 2026 15:08:56 GMT"
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/paris/events/": {
-			"etag": "W/\"rv2HTYvoqAr4NECUo_r3_zFjEk5BixZy\""
+			"etag": "W/\"foBD5vN_V-ec6NSm1_22WPLpJ33ZAM81\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lyon/events/": {
-			"etag": "W/\"IjNxZeCRjSTfK6XzlhEeT48UA3ECfEhY\""
+			"etag": "W/\"jwapdJ4MQ2anLZF1aQlw8YNe07qMbcEI\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/toulouse/events/": {
-			"etag": "W/\"c-Z6tvDZxOQsMIgFYR_wkdoUXEE1NGzR\""
+			"etag": "W/\"rcGHiUrSsqW9NJFVz9ckUvADX4WQqcZZ\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/marseille/events/": {
-			"etag": "W/\"4YHoerXOg8a-zgUPPXvwQYCnx43pbncS\""
+			"etag": "W/\"JEn3Ys_XB0Wk5cf1_Rtbupij2ky-0XgV\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nice/events/": {
-			"etag": "W/\"wWoPLBREcgzQeJuodoZzol-3WLQ5uSu5\""
+			"etag": "W/\"o34I1HLrNpfQawlqeqdBnEhFx8O155UP\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/bordeaux/events/": {
-			"etag": "W/\"7tgLbyjjH3jd24KctzqpbGWqNBHBgkfe\""
+			"etag": "W/\"J2EMWvpyaO6F92hAvaobRzgc7_OsUJ7i\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/lille/events/": {
-			"etag": "W/\"B3TktBBLrbQ-zKHJOv7xE_UW6mXzd1VR\""
+			"etag": "W/\"p32ILrA73jpNHs4X9BQAyD4cwbiWFpzR\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/nantes/events/": {
-			"etag": "W/\"Pq0ufhvsT_cLZE-0tckP115avtP_Umwg\""
+			"etag": "W/\"rFhywFwYt4wtKDEDAE5ruAueQONxNkxm\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/rennes/events/": {
-			"etag": "W/\"kAilKe6IS8u5ANGvZQf3nwfSM618-sdD\""
+			"etag": "W/\"n-mqkBC5SqRunPjPYAFAX5r_R6-0xLFB\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/grenoble/events/": {
-			"etag": "W/\"9rFyqPNXID83gQ7GzG9shjjXp9BPgqjz\""
+			"etag": "W/\"LXdFsfoN7AYnvCgojdsXbtbNzwsN9TIo\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/strasbourg/events/": {
-			"etag": "W/\"xVLaEBSPqVzhBR_h9fOhS35-BY9YjdvO\""
+			"etag": "W/\"hiIKVIvDBAMqO0wHPiyxBqdoRU47v1Ez\""
 		},
 		"https://www.meetup.com/fr-FR/cities/fr/montpellier/events/": {
-			"etag": "W/\"-SRHV4ou23xcoP5rSXI2FGrdiw1Xz5z5\""
+			"etag": "W/\"9gzK1Kptp1yBdwGHX3HtK-q29LT5c7Qs\""
 		},
 		"https://dev.events/rss.xml": {
-			"lastModified": "Sun, 20 Dec 2026 10:50:28 GMT"
+			"lastModified": "Sun, 20 Dec 2026 20:22:08 GMT"
 		}
 	},
 	"pageHashes": {
