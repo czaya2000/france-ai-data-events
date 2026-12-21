@@ -471,6 +471,54 @@
 			"via": "luma-paris",
 			"firstSeen": "2026-12-20",
 			"trust": "noisy"
+		},
+		"cal-JaujTz7KvfWH66E": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-21",
+			"trust": "noisy"
+		},
+		"cal-6jcDoaSnJDpPXn5": {
+			"name": "KIND AI",
+			"slug": "wearekindai",
+			"city": "Puteaux",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-21",
+			"trust": "noisy"
+		},
+		"cal-MrHdV7h3xlVkwwz": {
+			"name": "Station F | Snowflake Mentorship Office",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-21",
+			"trust": "noisy"
+		},
+		"cal-mjXUX2mIQ3TvGTe": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-21",
+			"trust": "noisy"
+		},
+		"cal-ttjzhTrWXirYmEF": {
+			"name": "Education Futures",
+			"slug": "educationfuturesai",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-21",
+			"trust": "noisy"
+		},
+		"cal-kl6JikwI1Fq69J5": {
+			"name": "Data AI Sovereignty Summit",
+			"slug": "DAISS",
+			"city": "Paris",
+			"via": "luma-cal:bond-paris",
+			"firstSeen": "2026-12-21",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -772,6 +820,12 @@
 		"clickh-nujq": "cal-gmMOid1Rsqc3Hih",
 		"clickh-yrch": "cal-gmMOid1Rsqc3Hih",
 		"6svc5ya3": "cal-xpnypCkGRQUAEjo",
-		"p7en2ff5": "cal-XTKDNhOAQfBY8Ju"
+		"p7en2ff5": "cal-XTKDNhOAQfBY8Ju",
+		"i1k86sf5": "cal-JaujTz7KvfWH66E",
+		"dsw7p38w": "cal-6jcDoaSnJDpPXn5",
+		"8v30kkmp": "cal-MrHdV7h3xlVkwwz",
+		"mmwzota8": "cal-mjXUX2mIQ3TvGTe",
+		"bdzv5oqf": "cal-ttjzhTrWXirYmEF",
+		"DAISS_Billetterie2027": "cal-kl6JikwI1Fq69J5"
 	}
 }

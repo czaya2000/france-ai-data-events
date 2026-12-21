@@ -73,6 +73,15 @@
 			]
 		},
 		{
+			"kept": "AI Tinkerers Paris: Demo Night (Jan 18, 2027)",
+			"merged": "AI Tinkerers Paris: Demo Night",
+			"date": "2027-01-18",
+			"sources": [
+				"aitinkerers-paris",
+				"luma-cal:bond-paris"
+			]
+		},
+		{
 			"kept": "Robot Rock Alive - Daft Punk Tribute",
 			"merged": "ROBOT ROCK ALIVE",
 			"date": "2027-01-20",

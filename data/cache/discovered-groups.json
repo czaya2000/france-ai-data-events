@@ -503,6 +503,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-19"
+		},
+		"ekitup": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
 		}
 	}
 }

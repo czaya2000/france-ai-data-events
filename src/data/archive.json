@@ -5803,5 +5803,229 @@
     "blurb_en": "Three speakers share how they assembled open-source components into a data platform deployable locally or on several clouds, covering lakehouse formats and data contracts.",
     "blurb_fr": "Trois intervenants présentent comment ils ont assemblé des briques open source en une plateforme data déployable en local ou sur plusieurs clouds, avec formats lakehouse et data contracts.",
     "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "ai-and-audit-prospects-risks-and-what-comes-next-paris-2026",
+    "title": "AI and Audit: Prospects, Risks and What Comes Next",
+    "date": "2026-12-17",
+    "time": "16:00–18:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI audit",
+      "AI risk",
+      "AI governance"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aiaudit",
+    "source": "Luma",
+    "blurb": "A Paris event on the prospects and risks of AI in auditing and what may follow, organised by The AI Collective.",
+    "blurb_en": "A Paris event on the prospects and risks of AI in auditing and what may follow, organised by The AI Collective.",
+    "blurb_fr": "Événement à Paris sur les perspectives et les risques de l'IA dans l'audit, et sur les suites possibles, organisé par The AI Collective.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "ai-tech-startup-night-i-paris-paris-2026",
+    "title": "AI Tech & Startup Night I Paris",
+    "date": "2026-12-17",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "venue": "Pub St Germain, 17 Rue de l'Ancienne Comédie, 75006 Paris",
+    "format": "Networking",
+    "topics": [
+      "AI startups",
+      "Networking"
+    ],
+    "organiser": "Nomad Global Hub",
+    "cost": "Free",
+    "url": "https://www.eventbrite.com/e/ai-tech-startup-night-i-paris-tickets-2004860111563",
+    "source": "Brainberg",
+    "blurb": "Networking night in Paris for AI and startup founders, investors and builders, with short introductions.",
+    "blurb_en": "Networking night in Paris for AI and startup founders, investors and builders, with short introductions.",
+    "blurb_fr": "Soirée de réseautage à Paris pour fondateurs, investisseurs et développeurs de l'IA et des startups, avec de courtes présentations.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "building-with-ai-december-16-w-the-ai-collective-paris-2026",
+    "title": "Building with AI - December 16 (w/ The AI Collective)",
+    "date": "2026-12-17",
+    "time": "00:00–02:30",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-st-12-16",
+    "source": "Luma",
+    "blurb": "Building with AI session in Paris, organised by The AI Collective and listed on Luma.",
+    "blurb_en": "Building with AI session in Paris, organised by The AI Collective and listed on Luma.",
+    "blurb_fr": "Séance « Building with AI » à Paris, organisée par The AI Collective et annoncée sur Luma.",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "clay-in-paris-let-agents-do-the-heavy-lifting-paris-2026",
+    "title": "Clay in Paris: Let Agents Do The Heavy Lifting",
+    "date": "2026-12-17",
+    "time": "18:00–21:00",
+    "city": "Paris",
+    "venue": "5 Parv. Alan Turing, Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Automation"
+    ],
+    "organiser": "Clay Clubs",
+    "cost": "Not listed",
+    "url": "https://luma.com/rdfpoexp",
+    "source": "Luma",
+    "blurb": "Community evening in Paris, hosted by Clay Clubs, on letting AI agents take on the heavy lifting of work.",
+    "blurb_en": "Community evening in Paris, hosted by Clay Clubs, on letting AI agents take on the heavy lifting of work.",
+    "blurb_fr": "Soirée communautaire à Paris, organisée par Clay Clubs, autour de la délégation de tâches lourdes à des agents IA.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "clickhouse-fundamentals-getting-started-with-clickhouse-on-a-paris-2026",
+    "title": "ClickHouse Fundamentals: Getting Started with ClickHouse on AWS",
+    "date": "2026-12-17",
+    "time": "19:00–20:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "ClickHouse",
+      "Analytics databases"
+    ],
+    "organiser": "ClickHouse Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/clickh-0wf7",
+    "source": "Luma",
+    "blurb": "An introductory ClickHouse session on getting started with ClickHouse on AWS, in Paris on 17 December 2026.",
+    "blurb_en": "An introductory ClickHouse session on getting started with ClickHouse on AWS, in Paris on 17 December 2026.",
+    "blurb_fr": "Session d'initiation à ClickHouse sur AWS, à Paris le 17 décembre 2026, organisée par ClickHouse Events.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "fresque-de-l-ia-en-sante-by-future4care-paris-2026",
+    "title": "Fresque de l'IA en santé by Future4care",
+    "date": "2026-12-17",
+    "city": "Paris",
+    "venue": "Future4care, 8 Rue Jean Antoine de Baïf",
+    "format": "Workshop",
+    "topics": [
+      "AI in health",
+      "Collective intelligence"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-fresque-de-lia-en-sante-by-future4care-1993595056480",
+    "source": "Eventbrite",
+    "blurb": "Collective-intelligence workshop in Paris by Future4care, covering the health value chain, technology, use cases and regulation.",
+    "blurb_en": "Collective-intelligence workshop in Paris by Future4care, covering the health value chain, technology, use cases and regulation.",
+    "blurb_fr": "Atelier d'intelligence collective à Paris, organisé par Future4care, sur la chaîne de valeur de la santé, les technologies, les cas d'usage et la réglementation.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "l-ia-code-vite-mais-code-t-elle-pour-tout-le-monde-nancy-2026",
+    "title": "L'IA code vite ... mais code-t-elle pour tout le monde ?",
+    "date": "2026-12-17",
+    "time": "19:00–22:00",
+    "city": "Nancy",
+    "venue": "EPITECH Nancy, 80, rue Saint-Georges",
+    "format": "Meetup",
+    "topics": [
+      "Accessibilité",
+      "IA générative"
+    ],
+    "organiser": "Antenne AFUP Lorraine : PHP",
+    "cost": "Free",
+    "url": "https://www.meetup.com/afup-lorraine-php/events/317565802/",
+    "source": "Meetup",
+    "blurb": "PHP user-group meetup in Nancy with a 40-minute talk on whether AI-generated code is accessible to everyone.",
+    "blurb_en": "PHP user-group meetup in Nancy with a 40-minute talk on whether AI-generated code is accessible to everyone.",
+    "blurb_fr": "Rencontre du groupe PHP de Nancy avec une conférence de 40 minutes sur l'accessibilité du code produit par l'IA.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "les-opportunites-entrepreneuriales-de-demain-grace-a-l-ia-paris-2026-2026-12-17",
+    "title": "Les opportunités entrepreneuriales de demain grâce à l'ia",
+    "date": "2026-12-17",
+    "time": "19:30–22:30",
+    "city": "Paris",
+    "format": "Networking",
+    "topics": [
+      "Entrepreneuriat",
+      "IA"
+    ],
+    "organiser": "Les opportunités de demain grâce à l'IA",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/agile-testing-paris/events/dzkrxtyjcqbwb/",
+    "source": "Meetup",
+    "blurb": "Networking event in Paris on entrepreneurial opportunities created by AI; attendees are asked to confirm their presence in advance.",
+    "blurb_en": "Networking event in Paris on entrepreneurial opportunities created by AI; attendees are asked to confirm their presence in advance.",
+    "blurb_fr": "Événement de réseautage à Paris sur les opportunités entrepreneuriales ouvertes par l'IA, avec confirmation de présence demandée à l'avance.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "meetup-labelia-4-amortizing-label-shift-in-tabular-foundatio-paris-2026",
+    "title": "Meetup Labelia #4 : Amortizing Label Shift in Tabular Foundation Models",
+    "date": "2026-12-17",
+    "time": "17:30–20:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "Tabular foundation models"
+    ],
+    "organiser": "datacraft",
+    "cost": "Not listed",
+    "url": "https://luma.com/datacraft-uy31",
+    "source": "Luma",
+    "blurb": "Labelia meetup #4 hosted by datacraft on amortizing label shift in tabular foundation models.",
+    "blurb_en": "Labelia meetup #4 hosted by datacraft on amortizing label shift in tabular foundation models.",
+    "blurb_fr": "Meetup Labelia n°4, accueilli par datacraft, sur la correction du décalage de labels dans les modèles de fondation tabulaires.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "off-your-plate-let-ai-handle-it-w-the-ai-collective-paris-2026",
+    "title": "Off Your Plate: Let AI Handle It (w/ The AI Collective)",
+    "date": "2026-12-17",
+    "time": "16:00–18:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI agents"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-du-12-17",
+    "source": "Luma",
+    "blurb": "Community evening in Paris organised by The AI Collective, titled Let AI Handle It, on delegating everyday tasks to AI.",
+    "blurb_en": "Community evening in Paris organised by The AI Collective, titled Let AI Handle It, on delegating everyday tasks to AI.",
+    "blurb_fr": "Soirée communautaire organisée à Paris par The AI Collective, autour de la délégation de tâches du quotidien à l'IA.",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "webinaire-optimisez-votre-gestion-des-stocks-grace-a-l-ia-online-fr-2026",
+    "title": "Webinaire - Optimisez votre gestion des stocks grâce à l’IA",
+    "date": "2026-12-17",
+    "time": "15:00–16:30",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Applied AI",
+      "Inventory management"
+    ],
+    "organiser": "Odoo",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/webinaire-optimisez-votre-gestion-des-stocks-grace-a-lia-tickets-2004763198694",
+    "source": "Brief IA",
+    "blurb": "Odoo webinar on optimising stock management with AI.",
+    "blurb_en": "Odoo webinar on optimising stock management with AI.",
+    "blurb_fr": "Webinaire d'Odoo sur l'optimisation de la gestion des stocks grâce à l'IA.",
+    "firstSeen": "2026-11-21"
   }
 ]
