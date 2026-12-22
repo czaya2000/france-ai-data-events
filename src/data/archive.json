@@ -6027,5 +6027,49 @@
     "blurb_en": "Odoo webinar on optimising stock management with AI.",
     "blurb_fr": "Webinaire d'Odoo sur l'optimisation de la gestion des stocks grâce à l'IA.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "marseille-tech-mixer-and-social-tech-ai-data-it-marseille-2026",
+    "title": "Marseille Tech Mixer and Social (Tech / AI / Data / IT)",
+    "date": "2026-12-18",
+    "time": "18:00–21:00",
+    "city": "Marseille",
+    "venue": "LOCHNESS",
+    "format": "Networking",
+    "topics": [
+      "Tech",
+      "AI",
+      "Data"
+    ],
+    "organiser": "Marseille Tech Social",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/marseille-tech-mixer-and-social-tech-ai-data-it-tickets-1989646113084",
+    "source": "Brief IA",
+    "blurb": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
+    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
+    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Marseille, au LOCHNESS.",
+    "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "paris-tech-mixer-and-social-tech-ai-data-it-paris-2026",
+    "title": "Paris Tech Mixer and Social (Tech / AI / Data / IT)",
+    "date": "2026-12-18",
+    "time": "19:00–22:00",
+    "city": "Paris",
+    "venue": "O’Sullivans - Champs-Élysées",
+    "format": "Networking",
+    "topics": [
+      "Tech",
+      "AI",
+      "Data"
+    ],
+    "organiser": "Paris Tech Social",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/paris-tech-mixer-and-social-tech-ai-data-it-tickets-1986014617182",
+    "source": "Brief IA",
+    "blurb": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
+    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
+    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
+    "firstSeen": "2026-12-13"
   }
 ]

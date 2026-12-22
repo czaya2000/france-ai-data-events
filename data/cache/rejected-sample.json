@@ -127,8 +127,35 @@
 			]
 		},
 		{
-			"kept": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
-			"merged": "Bootcamp 26 semaines pour apprendre l’IA",
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night - Paris",
+			"date": "2026-12-23",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night - Paris",
+			"date": "2026-12-23",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "AI Tech & Startup Night - Amsterdam",
+			"merged": "AI Tech & Startup Night I Paris",
+			"date": "2026-12-23",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "Bootcamp 26 semaines pour apprendre l’IA",
+			"merged": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
 			"date": "2027-01-06",
 			"sources": [
 				"briefia-meetups",
@@ -150,15 +177,6 @@
 			"date": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
-				"briefia-meetups"
-			]
-		},
-		{
-			"kept": "World AI Cannes Festival",
-			"merged": "World AI Cannes Festival 2027",
-			"date": "2027-02-10",
-			"sources": [
-				"agentconfs",
 				"briefia-meetups"
 			]
 		},

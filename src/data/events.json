@@ -21,50 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "marseille-tech-mixer-and-social-tech-ai-data-it-marseille-2026",
-    "title": "Marseille Tech Mixer and Social (Tech / AI / Data / IT)",
-    "date": "2026-12-18",
-    "time": "18:00–21:00",
-    "city": "Marseille",
-    "venue": "LOCHNESS",
-    "format": "Networking",
-    "topics": [
-      "Tech",
-      "AI",
-      "Data"
-    ],
-    "organiser": "Marseille Tech Social",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.com/e/marseille-tech-mixer-and-social-tech-ai-data-it-tickets-1989646113084",
-    "source": "Brief IA",
-    "blurb": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
-    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
-    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Marseille, au LOCHNESS.",
-    "firstSeen": "2026-12-13"
-  },
-  {
-    "id": "paris-tech-mixer-and-social-tech-ai-data-it-paris-2026",
-    "title": "Paris Tech Mixer and Social (Tech / AI / Data / IT)",
-    "date": "2026-12-18",
-    "time": "19:00–22:00",
-    "city": "Paris",
-    "venue": "O’Sullivans - Champs-Élysées",
-    "format": "Networking",
-    "topics": [
-      "Tech",
-      "AI",
-      "Data"
-    ],
-    "organiser": "Paris Tech Social",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.com/e/paris-tech-mixer-and-social-tech-ai-data-it-tickets-1986014617182",
-    "source": "Brief IA",
-    "blurb": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
-    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
-    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
-    "firstSeen": "2026-12-13"
-  },
-  {
     "id": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
     "title": "L'IA au service du droit : gagner du temps sans perdre en rigueur",
     "date": "2026-12-19",
@@ -144,6 +100,27 @@
     "blurb_en": "Year-end dinner on AI safety in Paris, organised by Nouvelle Machine.",
     "blurb_fr": "Dîner de fin d'année sur la sécurité de l'IA à Paris, organisé par Nouvelle Machine.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "comment-l-ia-transforme-t-elle-les-armees-paris-2026",
+    "title": "Comment l'IA transforme-t-elle les armées ?",
+    "date": "2026-12-22",
+    "time": "19:30–20:30",
+    "city": "Paris",
+    "venue": "45 Rue d'Ulm",
+    "format": "Conference",
+    "topics": [
+      "AI and defence",
+      "Public policy"
+    ],
+    "organiser": "Le Grand Continent",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-comment-lia-transforme-t-elle-les-armees-2005463543444",
+    "source": "Brief IA",
+    "blurb": "A Paris talk on how artificial intelligence is changing the armed forces, organised by Le Grand Continent.",
+    "blurb_en": "A Paris talk on how artificial intelligence is changing the armed forces, organised by Le Grand Continent.",
+    "blurb_fr": "Rencontre parisienne sur la transformation des armées par l'intelligence artificielle, organisée par Le Grand Continent.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-22",
@@ -353,6 +330,26 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "ai-unleashed-summit-online-fr-2026",
+    "title": "AI Unleashed Summit!",
+    "date": "2026-12-31",
+    "time": "10:00–16:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI",
+      "Business growth"
+    ],
+    "organiser": "Scale Up Business Growth Network Paris",
+    "cost": "Free",
+    "url": "https://www.meetup.com/scale-up-business-growth-paris/events/317786395/",
+    "source": "Meetup",
+    "blurb": "A free online AI summit run by Scale Up Business Growth Network Paris.",
+    "blurb_en": "A free online AI summit run by Scale Up Business Growth Network Paris.",
+    "blurb_fr": "Sommet en ligne gratuit sur l'intelligence artificielle, organisé par Scale Up Business Growth Network Paris.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "nerds-winter-of-code-paris-2026",
     "title": "Nerds Winter of Code",
     "date": "2026-12-31",
@@ -412,6 +409,26 @@
     "blurb_en": "New-year paper club evening in Paris on 3 January 2027, hosted by The AI Collective with its Delhi paper club.",
     "blurb_fr": "Soirée de lecture d'articles scientifiques à Paris le 3 janvier 2027, organisée par The AI Collective avec son club de lecture de Delhi.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "ai-seminar-cycle-justin-carpentier-inria-paris-2027",
+    "title": "AI Seminar Cycle: Justin Carpentier (Inria)",
+    "date": "2027-01-06",
+    "time": "16:00–17:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Robotics",
+      "Embodied AI"
+    ],
+    "organiser": "hi-paris.fr",
+    "cost": "Not listed",
+    "url": "https://hi-paris.fr/event/ai-seminar-cycle-justin-carpentier-inria/",
+    "source": "Hi! PARIS",
+    "blurb": "A talk by Justin Carpentier (Inria) on combining learning, physical modelling and optimisation in embodied AI, part of the Hi! PARIS × ELLIS seminar cycle.",
+    "blurb_en": "A talk by Justin Carpentier (Inria) on combining learning, physical modelling and optimisation in embodied AI, part of the Hi! PARIS × ELLIS seminar cycle.",
+    "blurb_fr": "Intervention de Justin Carpentier (Inria) sur l'IA et la robotique, dans le cycle de séminaires Hi! PARIS × ELLIS.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "become-an-ai-builder-in-2027-inside-the-odsc-ai-accelerator-online-fr-2027",
@@ -493,6 +510,26 @@
     "blurb_en": "Informal Thursday evening meetup in Nice for data enthusiasts to share projects, news and mutual help, held alongside the AI aperitif.",
     "blurb_fr": "Rencontre informelle le jeudi soir à Nice, entre passionnés de data, pour échanger sur les projets, l'actualité et l'entraide, en parallèle de l'Apéro de l'IA.",
     "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "strategie-participative-sp-rex-structurer-la-strategie-ia-online-fr-2027",
+    "title": "Stratégie Participative (SP) : REX \"Structurer la stratégie IA\"",
+    "date": "2027-01-07",
+    "time": "18:30–19:30",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI strategy",
+      "Business"
+    ],
+    "organiser": "La Boétie Partners - Evènements",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-strategie-participative-sp-rex-structurer-la-strategie-ia-2007163850107",
+    "source": "Brief IA",
+    "blurb": "An online experience-sharing session on structuring an AI strategy, presented by La Boétie Partners.",
+    "blurb_en": "An online experience-sharing session on structuring an AI strategy, presented by La Boétie Partners.",
+    "blurb_fr": "Retour d'expérience en ligne sur la structuration d'une stratégie d'IA, présenté par La Boétie Partners.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "ai-and-health-a-multidisciplinary-approach-from-robotics-to--paris-2027",
@@ -703,6 +740,27 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "les-soirees-immo-table-ronde-ia-et-immo-paris-2027",
+    "title": "Les soirées immo : Table ronde IA et immo",
+    "date": "2027-01-13",
+    "time": "19:00–23:30",
+    "city": "Paris",
+    "venue": "SOLIS Bar Restaurant",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Real estate"
+    ],
+    "organiser": "Le cercle des investisseurs",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-les-soirees-immo-table-ronde-ia-et-immo-2007378948472",
+    "source": "Brief IA",
+    "blurb": "A round-table evening in Paris on artificial intelligence and real estate, held at SOLIS Bar Restaurant.",
+    "blurb_en": "A round-table evening in Paris on artificial intelligence and real estate, held at SOLIS Bar Restaurant.",
+    "blurb_fr": "Soirée table ronde à Paris sur l'intelligence artificielle et l'immobilier, au SOLIS Bar Restaurant.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "masterclass-intelligence-artificielle-pour-le-droit-online-fr-2027",
     "title": "MasterClass Intelligence Artificielle pour le droit",
     "date": "2027-01-13",
@@ -763,6 +821,27 @@
     "blurb_en": "Webinar on anonymising and pseudonymising research data to share it while limiting re-identification risks.",
     "blurb_fr": "Webinaire sur l'anonymisation et la pseudonymisation des données de recherche pour les diffuser en limitant les risques de ré-identification.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "2-hours-to-freedom-build-a-job-hunt-ai-agent-with-claude-online-fr-2027",
+    "title": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude",
+    "date": "2027-01-14",
+    "endDate": "2027-01-15",
+    "time": "23:00",
+    "city": "Online (FR)",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Claude"
+    ],
+    "organiser": "Scale Up Business Growth Network Paris",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/scale-up-business-growth-paris/events/317871353/",
+    "source": "Meetup",
+    "blurb": "A hands-on online workshop on building a job-hunt AI agent with Claude, run by Scale Up Business Growth Network Paris.",
+    "blurb_en": "A hands-on online workshop on building a job-hunt AI agent with Claude, run by Scale Up Business Growth Network Paris.",
+    "blurb_fr": "Atelier pratique en ligne pour construire un agent IA de recherche d'emploi avec Claude, organisé par Scale Up Business Growth Network Paris.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "atelier-numerique-chatgpt-et-ia-les-bases-pour-tous-labouheyre-2027",
@@ -1033,6 +1112,27 @@
     "blurb_en": "Morning get-together in Stamford, Connecticut, run by The AI Collective and listed on Luma.",
     "blurb_fr": "Rencontre matinale à Stamford, dans le Connecticut, organisée par The AI Collective et annoncée sur Luma.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "l-ia-au-service-de-mon-intelligence-authentique-evreux-2027",
+    "title": "L’IA au service de mon Intelligence Authentique",
+    "date": "2027-01-15",
+    "time": "09:30–12:00",
+    "city": "Évreux",
+    "venue": "PEPITE",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Personal development"
+    ],
+    "organiser": "Citeslab / La Pépite",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/lia-au-service-de-mon-intelligence-authentique-tickets-2007147834203",
+    "source": "Brief IA",
+    "blurb": "A talk at PEPITE in Évreux on applying artificial intelligence to personal growth, organised by Citeslab and La Pépite.",
+    "blurb_en": "A talk at PEPITE in Évreux on applying artificial intelligence to personal growth, organised by Citeslab and La Pépite.",
+    "blurb_fr": "Intervention à PEPITE, à Évreux, sur l'usage de l'intelligence artificielle pour le développement personnel, organisée par Citeslab et La Pépite.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "applied-ai-hackathon-paris-2027",
@@ -1521,6 +1621,26 @@
     "blurb_en": "Evening at Leonard:Paris on the specifics of physical AI, part of a series with the Réseau Université de la Pluralité.",
     "blurb_fr": "Rencontre à Leonard:Paris sur les spécificités de l'IA physique, dans un cycle avec le Réseau Université de la Pluralité.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "marseille-stripe-community-online-launch-event-marseille-2027",
+    "title": "Marseille Stripe Community: Online Launch Event",
+    "date": "2027-01-23",
+    "time": "11:00–12:30",
+    "city": "Marseille",
+    "format": "Meetup",
+    "topics": [
+      "Payments",
+      "Entrepreneurship"
+    ],
+    "organiser": "Google Developer Group Aix-en-Provence",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/google-developer-group-aix-en-provence/events/317912810/",
+    "source": "Meetup",
+    "blurb": "Online launch event of a Marseille community for entrepreneurs and developers around Stripe, lasting about 1h30.",
+    "blurb_en": "Online launch event of a Marseille community for entrepreneurs and developers around Stripe, lasting about 1h30.",
+    "blurb_fr": "Lancement en ligne d'une communauté marseillaise autour de Stripe pour entrepreneurs et développeurs, d'une durée d'environ 1h30.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "atelier-exclusif-et-immersif-fais-ta-page-web-avec-l-ia-puis-paris-2027",
