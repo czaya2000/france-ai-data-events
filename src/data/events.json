@@ -21,26 +21,6 @@
     "firstSeen": "2026-11-21"
   },
   {
-    "id": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
-    "title": "L'IA au service du droit : gagner du temps sans perdre en rigueur",
-    "date": "2026-12-19",
-    "time": "16:00–17:30",
-    "city": "Online (FR)",
-    "format": "Webinar",
-    "topics": [
-      "Legal tech",
-      "Applied AI"
-    ],
-    "organiser": "www.abedi-tech.com",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.com/e/billets-lia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigueur-2005599794976",
-    "source": "Brief IA",
-    "blurb": "Online session on using AI in legal work to save time without sacrificing rigour.",
-    "blurb_en": "Online session on using AI in legal work to save time without sacrificing rigour.",
-    "blurb_fr": "Session en ligne sur l'usage de l'IA dans le travail juridique, pour gagner du temps sans négliger la rigueur.",
-    "firstSeen": "2026-12-07"
-  },
-  {
     "id": "build-with-codex-paris-2026",
     "title": "Build With Codex",
     "date": "2026-12-20",
@@ -328,6 +308,27 @@
     "blurb_en": "Paris session run by The AI Collective, the first Digital Tag event in the series.",
     "blurb_fr": "Rencontre parisienne organisée par The AI Collective, première édition de la série Digital Tag.",
     "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-29",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-29",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Productivity"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988978028826",
+    "source": "Brainberg",
+    "blurb": "Two-hour hands-on workshop in Paris 2e where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_en": "Two-hour hands-on workshop in Paris 2e where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_fr": "Atelier pratique de deux heures dans le 2e arrondissement de Paris pour configurer un assistant IA en direct. Vingt places seulement.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "ai-unleashed-summit-online-fr-2026",
@@ -1662,6 +1663,27 @@
     "blurb_en": "Hands-on workshop in Paris by Women in Code FR on building a web page with AI, followed by a meeting with women in tech.",
     "blurb_fr": "Atelier pratique à Paris, proposé par Women in Code FR, pour créer une page web avec l'IA, suivi d'une rencontre avec des femmes de la tech.",
     "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "l-impact-de-l-ia-dans-la-fonction-commerciale-paris-2027",
+    "title": "L’impact de l’IA dans la fonction commerciale",
+    "date": "2027-01-26",
+    "time": "18:30–22:00",
+    "city": "Paris",
+    "venue": "ESCP Business School - Campus Champerret",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Sales"
+    ],
+    "organiser": "Inéa Conseil",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/limpact-de-lia-dans-la-fonction-commerciale-tickets-2006067187961",
+    "source": "Brief IA",
+    "blurb": "Talk on how AI is changing the sales function, held at the Champerret campus of ESCP Business School and organised by Inéa Conseil.",
+    "blurb_en": "Talk on how AI is changing the sales function, held at the Champerret campus of ESCP Business School and organised by Inéa Conseil.",
+    "blurb_fr": "Présentation sur les effets de l'IA sur la fonction commerciale, organisée par Inéa Conseil au campus Champerret de l'ESCP Business School.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "ai-barcelona-community-virtual-gathering-2027-w-the-ai-colle-online-fr-2027",

@@ -6071,5 +6071,25 @@
     "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
     "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
     "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "l-ia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigu-online-fr-2026",
+    "title": "L'IA au service du droit : gagner du temps sans perdre en rigueur",
+    "date": "2026-12-19",
+    "time": "16:00–17:30",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "Legal tech",
+      "Applied AI"
+    ],
+    "organiser": "www.abedi-tech.com",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.com/e/billets-lia-au-service-du-droit-gagner-du-temps-sans-perdre-en-rigueur-2005599794976",
+    "source": "Brief IA",
+    "blurb": "Online session on using AI in legal work to save time without sacrificing rigour.",
+    "blurb_en": "Online session on using AI in legal work to save time without sacrificing rigour.",
+    "blurb_fr": "Session en ligne sur l'usage de l'IA dans le travail juridique, pour gagner du temps sans négliger la rigueur.",
+    "firstSeen": "2026-12-07"
   }
 ]
