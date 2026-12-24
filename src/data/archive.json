@@ -127,6 +127,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "soiree-pizz-ia-conference-debat-sur-l-ia-saint-sever-du-moustier-2026",
+    "title": "Soirée Pizz'IA - conférence/débat sur l'IA",
+    "date": "2026-11-22",
+    "endDate": "2026-12-20",
+    "city": "Saint-Sever-du-Moustier",
+    "venue": "Saint-Sever-du-Moustier",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Debate"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.briefia.fr/meetups/soiree-pizz-ia-conference-debat-sur-l-ia-saint-sever-du-moustier-2026-11-11",
+    "source": "Brief IA",
+    "blurb": "Pizz'IA evening with a conference and debate on AI in Saint-Sever-du-Moustier.",
+    "blurb_en": "Pizz'IA evening with a conference and debate on AI in Saint-Sever-du-Moustier.",
+    "blurb_fr": "Soirée Pizz'IA avec conférence et débat sur l'IA à Saint-Sever-du-Moustier.",
+    "firstSeen": "2026-11-21"
+  },
+  {
     "id": "ai-for-devs-tactical-ddd-paris-2026",
     "title": "AI FOR DEVS - Tactical DDD",
     "date": "2026-11-23",
@@ -6091,5 +6112,45 @@
     "blurb_en": "Online session on using AI in legal work to save time without sacrificing rigour.",
     "blurb_fr": "Session en ligne sur l'usage de l'IA dans le travail juridique, pour gagner du temps sans négliger la rigueur.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "build-with-codex-paris-2026",
+    "title": "Build With Codex",
+    "date": "2026-12-20",
+    "time": "15:00–16:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Coding agents",
+      "Generative AI"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/build-with-codex-by-nerds-room",
+    "source": "Luma",
+    "blurb": "Paris event by The AI Collective on building with Codex.",
+    "blurb_en": "Paris event by The AI Collective on building with Codex.",
+    "blurb_fr": "Rencontre à Paris organisée par The AI Collective autour de la création avec Codex.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "open-source-ai-contribution-clinic-reproduce-review-and-impr-online-fr-2026",
+    "title": "Open-source AI contribution clinic: reproduce, review and improve",
+    "date": "2026-12-20",
+    "time": "12:00–13:30",
+    "city": "Online (FR)",
+    "format": "Workshop",
+    "topics": [
+      "Open-source AI",
+      "Contribution"
+    ],
+    "organiser": "AI for Everyone Paris | Beginner to Expert · AumOS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/aumos-paris-ai-builders-open-source/events/317480874/",
+    "source": "Meetup",
+    "blurb": "A 90-minute live online clinic on reproducing and improving open-source AI work.",
+    "blurb_en": "A 90-minute live online clinic on reproducing and improving open-source AI work.",
+    "blurb_fr": "Atelier en ligne de 90 minutes pour reproduire, relire et améliorer des travaux d'IA en open source.",
+    "firstSeen": "2026-11-30"
   }
 ]
