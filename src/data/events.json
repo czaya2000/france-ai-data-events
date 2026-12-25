@@ -1,26 +1,5 @@
 [
   {
-    "id": "diner-machine-13-bye-bye-2026-ai-safety-paris-2026",
-    "title": "Dîner Machine, #13: Bye-bye 2026 (AI Safety)",
-    "date": "2026-12-21",
-    "time": "19:00–21:00",
-    "city": "Paris",
-    "venue": "77 Rue Saint-Martin, Paris",
-    "format": "Networking",
-    "topics": [
-      "AI safety",
-      "Networking"
-    ],
-    "organiser": "Nouvelle Machine",
-    "cost": "Not listed",
-    "url": "https://luma.com/drzfaoul",
-    "source": "Luma",
-    "blurb": "Year-end dinner on AI safety in Paris, organised by Nouvelle Machine.",
-    "blurb_en": "Year-end dinner on AI safety in Paris, organised by Nouvelle Machine.",
-    "blurb_fr": "Dîner de fin d'année sur la sécurité de l'IA à Paris, organisé par Nouvelle Machine.",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "id": "comment-l-ia-transforme-t-elle-les-armees-paris-2026",
     "title": "Comment l'IA transforme-t-elle les armées ?",
     "date": "2026-12-22",
@@ -229,6 +208,28 @@
     "firstSeen": "2026-12-13"
   },
   {
+    "id": "ai-meetup-paris-1-open-discussion-en-fr-paris-2026",
+    "title": "AI Meetup Paris #1: Open discussion (EN/FR)",
+    "date": "2026-12-27",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "Les Berthom, 35 Bd Voltaire, 75011 Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "LLM",
+      "Open-source models"
+    ],
+    "organiser": "AI meetup Paris",
+    "cost": "Free",
+    "url": "https://www.meetup.com/meetup-group-tetsfbbg/events/317930930/",
+    "source": "Meetup",
+    "blurb": "Informal open-discussion evening in Paris about AI, with no talk programme, covering recent language models and open-source models you can run locally.",
+    "blurb_en": "Informal open-discussion evening in Paris about AI, with no talk programme, covering recent language models and open-source models you can run locally.",
+    "blurb_fr": "Soirée de discussion ouverte sur l'IA à Paris, sans présentation ni programme, autour des modèles de langage récents et des modèles open source.",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "digital-tag-1-tag-you-re-it-w-the-ai-collective-paris-2026",
     "title": "Digital Tag #1: Tag, you're it (w/ The AI Collective)",
     "date": "2026-12-28",
@@ -433,6 +434,27 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "stamford-ai-meetup-demo-night-8-w-the-ai-collective-paris-2027",
+    "title": "Stamford AI Meetup - Demo Night 8 (w/ The AI Collective)",
+    "date": "2027-01-06",
+    "time": "00:00–02:30",
+    "city": "Paris",
+    "venue": "Point Cafè - 2200 Atlantic St., Stamford (Harbor Point)",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Demo night"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-st-1-5",
+    "source": "Luma",
+    "blurb": "Demo night of an AI meetup organised with The AI Collective, hosted by Darrell DeMakes at a café in Stamford.",
+    "blurb_en": "Demo night of an AI meetup organised with The AI Collective, hosted by Darrell DeMakes at a café in Stamford.",
+    "blurb_fr": "Soirée de démonstrations d'un meetup IA organisé avec The AI Collective, animée par Darrell DeMakes dans un café de Stamford.",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-p-bordeaux-2027",
     "title": "L’IA, votre alliée pour gagner du temps et développer votre projet",
     "date": "2027-01-07",
@@ -618,6 +640,28 @@
     "blurb_en": "A testimony from Sicame Group on scaling AI adoption across an organisation, held in Paris.",
     "blurb_fr": "Témoignage du groupe Sicame sur le déploiement de l'IA à l'échelle d'une organisation, à Paris.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "table-ronde-comment-l-ia-va-transformer-notre-quotidien-de-d-paris-2027",
+    "title": "Table ronde : Comment l'IA va transformer notre quotidien de designer ?",
+    "date": "2027-01-12",
+    "time": "20:00–21:40",
+    "city": "Paris",
+    "venue": "École Supérieure du Digital - ESD Paris, 18bis Avenue de la Motte-Picquet, 75007 Paris",
+    "format": "Conference",
+    "topics": [
+      "Generative AI",
+      "UX/UI design",
+      "AI at work"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/table-ronde-comment-lia-va-transformer-notre-quotidien-de-designer-tickets-2007680013967",
+    "source": "Brainberg",
+    "blurb": "Round table on how AI is changing the daily work of UX/UI designers, followed by an after-work gathering at ESD Paris.",
+    "blurb_en": "Round table on how AI is changing the daily work of UX/UI designers, followed by an after-work gathering at ESD Paris.",
+    "blurb_fr": "Table ronde sur les changements que l'IA apporte au quotidien des designers UX/UI, suivie d'un after work à l'École Supérieure du Digital.",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "ia-sante-la-societe-et-les-defis-de-l-ia-en-sante-paris-2027",

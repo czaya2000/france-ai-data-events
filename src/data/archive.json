@@ -6152,5 +6152,26 @@
     "blurb_en": "A 90-minute live online clinic on reproducing and improving open-source AI work.",
     "blurb_fr": "Atelier en ligne de 90 minutes pour reproduire, relire et améliorer des travaux d'IA en open source.",
     "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "diner-machine-13-bye-bye-2026-ai-safety-paris-2026",
+    "title": "Dîner Machine, #13: Bye-bye 2026 (AI Safety)",
+    "date": "2026-12-21",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "77 Rue Saint-Martin, Paris",
+    "format": "Networking",
+    "topics": [
+      "AI safety",
+      "Networking"
+    ],
+    "organiser": "Nouvelle Machine",
+    "cost": "Not listed",
+    "url": "https://luma.com/drzfaoul",
+    "source": "Luma",
+    "blurb": "Year-end dinner on AI safety in Paris, organised by Nouvelle Machine.",
+    "blurb_en": "Year-end dinner on AI safety in Paris, organised by Nouvelle Machine.",
+    "blurb_fr": "Dîner de fin d'année sur la sécurité de l'IA à Paris, organisé par Nouvelle Machine.",
+    "firstSeen": "2026-12-02"
   }
 ]

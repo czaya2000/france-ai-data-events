@@ -524,6 +524,20 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-23"
+		},
+		"meetup-group-tetsfbbg": {
+			"firstSeen": "2026-12-25",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-25"
+		},
+		"expats-in-toulouse": {
+			"firstSeen": "2026-12-25",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-25"
 		}
 	}
 }
