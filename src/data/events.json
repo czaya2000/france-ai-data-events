@@ -1,67 +1,5 @@
 [
   {
-    "id": "comment-l-ia-transforme-t-elle-les-armees-paris-2026",
-    "title": "Comment l'IA transforme-t-elle les armées ?",
-    "date": "2026-12-22",
-    "time": "19:30–20:30",
-    "city": "Paris",
-    "venue": "45 Rue d'Ulm",
-    "format": "Conference",
-    "topics": [
-      "AI and defence",
-      "Public policy"
-    ],
-    "organiser": "Le Grand Continent",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/billets-comment-lia-transforme-t-elle-les-armees-2005463543444",
-    "source": "Brief IA",
-    "blurb": "A Paris talk on how artificial intelligence is changing the armed forces, organised by Le Grand Continent.",
-    "blurb_en": "A Paris talk on how artificial intelligence is changing the armed forces, organised by Le Grand Continent.",
-    "blurb_fr": "Rencontre parisienne sur la transformation des armées par l'intelligence artificielle, organisée par Le Grand Continent.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-22",
-    "title": "Grafton IA : Atelier IA Pratique",
-    "date": "2026-12-22",
-    "time": "11:00–13:00",
-    "city": "Paris",
-    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
-    "format": "Workshop",
-    "topics": [
-      "AI assistants",
-      "Productivity"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988978027823",
-    "source": "Brainberg",
-    "blurb": "Two-hour in-person hands-on workshop in Paris's 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
-    "blurb_en": "Two-hour in-person hands-on workshop in Paris's 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
-    "blurb_fr": "Atelier pratique en présentiel de deux heures, dans le 2e arrondissement de Paris, pour configurer un assistant IA en direct. Vingt places seulement.",
-    "firstSeen": "2026-12-19"
-  },
-  {
-    "id": "paris-claude-meetup-paris-2026",
-    "title": "Paris | Claude Meetup",
-    "date": "2026-12-22",
-    "time": "18:30–20:30",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "Claude",
-      "LLM"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-3ard",
-    "source": "Luma",
-    "blurb": "Paris meetup of the Claude community, run by Claude Community Events and hosted by Sokhna Diarra Diouf.",
-    "blurb_en": "Paris meetup of the Claude community, run by Claude Community Events and hosted by Sokhna Diarra Diouf.",
-    "blurb_fr": "Rencontre communautaire autour de Claude à Paris, organisée par Claude Community Events, avec Sokhna Diarra Diouf comme hôte.",
-    "firstSeen": "2026-12-06"
-  },
-  {
     "id": "aichr-peninsula-builders-study-group-w-the-ai-collective-paris-2026",
     "title": "AICHR | Peninsula Builders Study Group (w/ The AI Collective)",
     "date": "2026-12-23",
@@ -1915,6 +1853,26 @@
     "firstSeen": "2026-12-02"
   },
   {
+    "id": "rencontre-avec-anne-alombert-l-ia-nous-deshumanise-t-elle-creteil-2027",
+    "title": "Rencontre avec Anne Alombert : « L’IA nous déshumanise-t-elle ? »",
+    "date": "2027-01-29",
+    "city": "Créteil",
+    "venue": "Médiathèque de l'Abbaye - Nelson Mandela, 3 Place de l'Abbaye",
+    "format": "Meetup",
+    "topics": [
+      "AI and society",
+      "Ethics"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-rencontre-avec-anne-alombert-lia-nous-deshumanise-t-elle-2007915984762",
+    "source": "Eventbrite",
+    "blurb": "A public talk at the Créteil media library with philosopher Anne Alombert on whether AI could dehumanise us.",
+    "blurb_en": "A public talk at the Créteil media library with philosopher Anne Alombert on whether AI could dehumanise us.",
+    "blurb_fr": "Rencontre publique à la médiathèque de Créteil avec la philosophe Anne Alombert, consacrée à l'impact de l'IA sur l'humain.",
+    "firstSeen": "2026-12-26"
+  },
+  {
     "id": "ciblage-les-bonnes-pratiques-autour-de-la-base-principale-du-paris-2027",
     "title": "Ciblage - Les bonnes pratiques autour de la base principale du SNDS",
     "date": "2027-02-01",
@@ -2577,6 +2535,26 @@
     "blurb_en": "Evening at Leonard:Paris on transmission and machine and human learning in a world of AI, part of a series with the Réseau Université de la Pluralité.",
     "blurb_fr": "Rencontre à Leonard:Paris sur la transmission et l'apprentissage, machine comme humain, dans un monde d'IA, au sein d'un cycle avec le Réseau Université de la Pluralité.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "international-women-s-day-2027-paris-human-centric-ai-transf-paris-2027",
+    "title": "International Women's Day 2027 | Paris: Human-centric AI Transformation",
+    "date": "2027-03-04",
+    "city": "Paris",
+    "venue": "Rennes School Of Business - Campus Paris, 9 Rue d'Athènes",
+    "format": "Meetup",
+    "topics": [
+      "AI transformation",
+      "Diversity in AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.co.uk/e/international-womens-day-2027-paris-human-centric-ai-transformation-tickets-2007754159739",
+    "source": "Eventbrite",
+    "blurb": "Launch of the Paris chapter of Women of AI at Rennes School of Business, ahead of International Women's Day 2027, on human-centric AI transformation.",
+    "blurb_en": "Launch of the Paris chapter of Women of AI at Rennes School of Business, ahead of International Women's Day 2027, on human-centric AI transformation.",
+    "blurb_fr": "Lancement du chapitre parisien de Women of AI à la Rennes School of Business, à l'occasion de la Journée internationale des femmes 2027, sur une IA centrée sur l'humain.",
+    "firstSeen": "2026-12-26"
   },
   {
     "id": "ieee-icprs-2027-bordeaux-2027",

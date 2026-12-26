@@ -6173,5 +6173,67 @@
     "blurb_en": "Year-end dinner on AI safety in Paris, organised by Nouvelle Machine.",
     "blurb_fr": "Dîner de fin d'année sur la sécurité de l'IA à Paris, organisé par Nouvelle Machine.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "comment-l-ia-transforme-t-elle-les-armees-paris-2026",
+    "title": "Comment l'IA transforme-t-elle les armées ?",
+    "date": "2026-12-22",
+    "time": "19:30–20:30",
+    "city": "Paris",
+    "venue": "45 Rue d'Ulm",
+    "format": "Conference",
+    "topics": [
+      "AI and defence",
+      "Public policy"
+    ],
+    "organiser": "Le Grand Continent",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-comment-lia-transforme-t-elle-les-armees-2005463543444",
+    "source": "Brief IA",
+    "blurb": "A Paris talk on how artificial intelligence is changing the armed forces, organised by Le Grand Continent.",
+    "blurb_en": "A Paris talk on how artificial intelligence is changing the armed forces, organised by Le Grand Continent.",
+    "blurb_fr": "Rencontre parisienne sur la transformation des armées par l'intelligence artificielle, organisée par Le Grand Continent.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-22",
+    "title": "Grafton IA : Atelier IA Pratique",
+    "date": "2026-12-22",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
+    "format": "Workshop",
+    "topics": [
+      "AI assistants",
+      "Productivity"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988978027823",
+    "source": "Brainberg",
+    "blurb": "Two-hour in-person hands-on workshop in Paris's 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_en": "Two-hour in-person hands-on workshop in Paris's 2nd arrondissement where participants set up an AI assistant live, limited to 20 places.",
+    "blurb_fr": "Atelier pratique en présentiel de deux heures, dans le 2e arrondissement de Paris, pour configurer un assistant IA en direct. Vingt places seulement.",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "paris-claude-meetup-paris-2026",
+    "title": "Paris | Claude Meetup",
+    "date": "2026-12-22",
+    "time": "18:30–20:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "Claude",
+      "LLM"
+    ],
+    "organiser": "Claude Community Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/claude-3ard",
+    "source": "Luma",
+    "blurb": "Paris meetup of the Claude community, run by Claude Community Events and hosted by Sokhna Diarra Diouf.",
+    "blurb_en": "Paris meetup of the Claude community, run by Claude Community Events and hosted by Sokhna Diarra Diouf.",
+    "blurb_fr": "Rencontre communautaire autour de Claude à Paris, organisée par Claude Community Events, avec Sokhna Diarra Diouf comme hôte.",
+    "firstSeen": "2026-12-06"
   }
 ]
