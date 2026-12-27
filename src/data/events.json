@@ -1,66 +1,5 @@
 [
   {
-    "id": "aichr-peninsula-builders-study-group-w-the-ai-collective-paris-2026",
-    "title": "AICHR | Peninsula Builders Study Group (w/ The AI Collective)",
-    "date": "2026-12-23",
-    "time": "00:00–01:30",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Study group"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aichr-peninsula-builders-12-22",
-    "source": "Luma",
-    "blurb": "A study group session in Paris on 23 December 2026, organised by The AI Collective.",
-    "blurb_en": "A study group session in Paris on 23 December 2026, organised by The AI Collective.",
-    "blurb_fr": "Session de groupe d'étude à Paris le 23 décembre 2026, organisée par The AI Collective.",
-    "firstSeen": "2026-12-10"
-  },
-  {
-    "id": "l-experience-mirokai-musee-robotique-et-ia-paris-2026-2026-12-23",
-    "title": "L'expérience Mirokaï - Musée Robotique et IA",
-    "date": "2026-12-23",
-    "time": "10:00–11:00",
-    "city": "Paris",
-    "venue": "18 Rue de la Fontaine au Roi",
-    "format": "Workshop",
-    "topics": [
-      "Robotics",
-      "AI"
-    ],
-    "organiser": "Enchanted Tools Paris",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.fr/e/lexperience-mirokai-musee-robotique-et-ia-tickets-2000576244401",
-    "source": "Brief IA",
-    "blurb": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
-    "blurb_en": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
-    "blurb_fr": "Visite d'un musée consacré à la robotique et à l'IA, organisée par Enchanted Tools à Paris.",
-    "firstSeen": "2026-12-13"
-  },
-  {
-    "id": "the-future-we-re-building-people-community-artificial-intell-paris-2026",
-    "title": "The Future We're Building People, Community & Artificial Intelligence (w/ The AI Collective)",
-    "date": "2026-12-23",
-    "time": "00:30–03:00",
-    "city": "Paris",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Community"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-mu-12-22",
-    "source": "Luma",
-    "blurb": "Paris event by The AI Collective on people, community and artificial intelligence.",
-    "blurb_en": "Paris event by The AI Collective on people, community and artificial intelligence.",
-    "blurb_fr": "Événement parisien de The AI Collective sur l'humain, la communauté et l'intelligence artificielle.",
-    "firstSeen": "2026-12-18"
-  },
-  {
     "id": "aidatatech-connect-global-virtual-networking-event-for-ai-da-online-fr-2026-2026-12-24",
     "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
     "date": "2026-12-24",
@@ -453,6 +392,26 @@
     "firstSeen": "2026-12-22"
   },
   {
+    "id": "ai-agent-builder-online-fr-2027",
+    "title": "AI Agent Builder",
+    "date": "2027-01-11",
+    "time": "18:00",
+    "city": "Online (FR)",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Generative AI"
+    ],
+    "organiser": "MyFreedom AI School",
+    "cost": "Not listed",
+    "url": "https://www.briefia.fr/meetups/ai-agent-builder-en-ligne-2027-01-11",
+    "source": "Brief IA",
+    "blurb": "Online session on building AI agents, organised by MyFreedom AI School, starting on 11 January 2027.",
+    "blurb_en": "Online session on building AI agents, organised by MyFreedom AI School, starting on 11 January 2027.",
+    "blurb_fr": "Session en ligne consacrée à la création d'agents d'IA, proposée par MyFreedom AI School à partir du 11 janvier 2027.",
+    "firstSeen": "2026-12-27"
+  },
+  {
     "id": "ai-and-health-a-multidisciplinary-approach-from-robotics-to--paris-2027",
     "title": "AI and Health: A Multidisciplinary Approach from Robotics to Neuroscience",
     "date": "2027-01-12",
@@ -578,6 +537,28 @@
     "blurb_en": "A testimony from Sicame Group on scaling AI adoption across an organisation, held in Paris.",
     "blurb_fr": "Témoignage du groupe Sicame sur le déploiement de l'IA à l'échelle d'une organisation, à Paris.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "prototypez-votre-propre-application-ou-site-web-avec-stitch-roubaix-2027",
+    "title": "Prototypez votre propre application ou site web avec Stitch",
+    "date": "2027-01-12",
+    "time": "11:30–13:30",
+    "city": "Roubaix",
+    "venue": "EuraTechnologies Blanchemaille - Incubateur et accélérateur startups Roubaix, 87 Rue du Fontenoy, 59100 Roubaix",
+    "format": "Workshop",
+    "topics": [
+      "Stitch",
+      "Prototyping",
+      "Generative AI"
+    ],
+    "organiser": "Le Wagon Lille | Formations Tech & IA",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/billets-prototypez-votre-propre-application-ou-site-web-avec-stitch-2006826743813",
+    "source": "Brainberg",
+    "blurb": "Hands-on session in which participants turn an idea into a web or mobile interface prototype with Google's AI tool Stitch, without coding.",
+    "blurb_en": "Hands-on session in which participants turn an idea into a web or mobile interface prototype with Google's AI tool Stitch, without coding.",
+    "blurb_fr": "Atelier pratique où les participants transforment une idée en prototype d'interface web ou mobile grâce à Stitch, l'outil d'IA de Google, sans programmation.",
+    "firstSeen": "2026-12-27"
   },
   {
     "id": "table-ronde-comment-l-ia-va-transformer-notre-quotidien-de-d-paris-2027",

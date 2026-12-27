@@ -6235,5 +6235,66 @@
     "blurb_en": "Paris meetup of the Claude community, run by Claude Community Events and hosted by Sokhna Diarra Diouf.",
     "blurb_fr": "Rencontre communautaire autour de Claude à Paris, organisée par Claude Community Events, avec Sokhna Diarra Diouf comme hôte.",
     "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "aichr-peninsula-builders-study-group-w-the-ai-collective-paris-2026",
+    "title": "AICHR | Peninsula Builders Study Group (w/ The AI Collective)",
+    "date": "2026-12-23",
+    "time": "00:00–01:30",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Study group"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aichr-peninsula-builders-12-22",
+    "source": "Luma",
+    "blurb": "A study group session in Paris on 23 December 2026, organised by The AI Collective.",
+    "blurb_en": "A study group session in Paris on 23 December 2026, organised by The AI Collective.",
+    "blurb_fr": "Session de groupe d'étude à Paris le 23 décembre 2026, organisée par The AI Collective.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "l-experience-mirokai-musee-robotique-et-ia-paris-2026-2026-12-23",
+    "title": "L'expérience Mirokaï - Musée Robotique et IA",
+    "date": "2026-12-23",
+    "time": "10:00–11:00",
+    "city": "Paris",
+    "venue": "18 Rue de la Fontaine au Roi",
+    "format": "Workshop",
+    "topics": [
+      "Robotics",
+      "AI"
+    ],
+    "organiser": "Enchanted Tools Paris",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/lexperience-mirokai-musee-robotique-et-ia-tickets-2000576244401",
+    "source": "Brief IA",
+    "blurb": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
+    "blurb_en": "Museum experience about robotics and AI, organised by Enchanted Tools in Paris.",
+    "blurb_fr": "Visite d'un musée consacré à la robotique et à l'IA, organisée par Enchanted Tools à Paris.",
+    "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "the-future-we-re-building-people-community-artificial-intell-paris-2026",
+    "title": "The Future We're Building People, Community & Artificial Intelligence (w/ The AI Collective)",
+    "date": "2026-12-23",
+    "time": "00:30–03:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-mu-12-22",
+    "source": "Luma",
+    "blurb": "Paris event by The AI Collective on people, community and artificial intelligence.",
+    "blurb_en": "Paris event by The AI Collective on people, community and artificial intelligence.",
+    "blurb_fr": "Événement parisien de The AI Collective sur l'humain, la communauté et l'intelligence artificielle.",
+    "firstSeen": "2026-12-18"
   }
 ]
