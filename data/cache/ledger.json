@@ -7560,7 +7560,8 @@
 			"end": "2027-01-27",
 			"sources": [
 				"luma-cal:bond-paris",
-				"luma-cal:educationfuturesai"
+				"luma-cal:educationfuturesai",
+				"luma-paris"
 			],
 			"missingDays": 0
 		},
