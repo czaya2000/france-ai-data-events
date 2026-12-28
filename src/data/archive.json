@@ -6296,5 +6296,46 @@
     "blurb_en": "Paris event by The AI Collective on people, community and artificial intelligence.",
     "blurb_fr": "Événement parisien de The AI Collective sur l'humain, la communauté et l'intelligence artificielle.",
     "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "aidatatech-connect-global-virtual-networking-event-for-ai-da-online-fr-2026-2026-12-24",
+    "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
+    "date": "2026-12-24",
+    "time": "17:00–19:00",
+    "city": "Online (FR)",
+    "format": "Networking",
+    "topics": [
+      "AI",
+      "Data science",
+      "Networking"
+    ],
+    "organiser": "Analytics.Club Paris",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ac-cdg/events/kvdnrtyjcqbgc/",
+    "source": "Meetup",
+    "blurb": "Global virtual networking event for AI, data and machine learning professionals on a chat-style platform.",
+    "blurb_en": "Global virtual networking event for AI, data and machine learning professionals on a chat-style platform.",
+    "blurb_fr": "Rencontre de réseautage en ligne, ouverte au monde entier, pour les professionnels de l'IA, de la data et du machine learning.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "rencontre-club-data-nice-nice-2026-2026-12-24",
+    "title": "Rencontre Club Data Nice",
+    "date": "2026-12-24",
+    "time": "18:30–20:30",
+    "city": "Nice",
+    "format": "Meetup",
+    "topics": [
+      "Data",
+      "Community"
+    ],
+    "organiser": "Club Data Nice",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/groupe-meetup-nice-data/events/qtczztyjcqbgc/",
+    "source": "Meetup",
+    "blurb": "Club Data Nice informal Thursday evening at a bar, alongside L'Apéro de l'IA, to chat about data projects and news.",
+    "blurb_en": "Club Data Nice informal Thursday evening at a bar, alongside L'Apéro de l'IA, to chat about data projects and news.",
+    "blurb_fr": "Rencontre informelle du Club Data Nice un jeudi soir dans un bar, avec L'Apéro de l'IA, pour parler projets et actualités data.",
+    "firstSeen": "2026-11-21"
   }
 ]

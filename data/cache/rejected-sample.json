@@ -145,6 +145,15 @@
 			]
 		},
 		{
+			"kept": "Stale Data Is a Risk: Build Real-Time Iceberg Tables in BigQuery",
+			"merged": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
+			"date": "2027-01-27",
+			"sources": [
+				"meetup:paris-data-science-odsc",
+				"briefia-meetups"
+			]
+		},
+		{
 			"kept": "Meetup Agents IA #2 — Ce qui marche (et ce qui coince) en production",
 			"merged": "AI Agents Meetup #2: What Works (and What Breaks) in Production",
 			"date": "2027-01-14",

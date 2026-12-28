@@ -519,6 +519,14 @@
 			"via": "luma-cal:bond-paris",
 			"firstSeen": "2026-12-21",
 			"trust": "noisy"
+		},
+		"cal-hQkYVnJW9N2azM7": {
+			"name": "Personal",
+			"slug": null,
+			"city": "Paris",
+			"via": "luma-paris",
+			"firstSeen": "2026-12-28",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -836,6 +844,9 @@
 		"clickh-oi28": "cal-gmMOid1Rsqc3Hih",
 		"yehvb0o8": "cal-tub6kla7iESXM8q",
 		"aic-st-1-5": "cal-E74MDlDKBaeAwXK",
-		"aic-at-1-15": "cal-E74MDlDKBaeAwXK"
+		"aic-at-1-15": "cal-E74MDlDKBaeAwXK",
+		"gexzynrs": "cal-hQkYVnJW9N2azM7",
+		"aic-gl-12-16": "cal-E74MDlDKBaeAwXK",
+		"seefutureai": "cal-E74MDlDKBaeAwXK"
 	}
 }

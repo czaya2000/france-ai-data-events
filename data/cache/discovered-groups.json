@@ -538,6 +538,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-25"
+		},
+		"flutter-nantes": {
+			"firstSeen": "2026-12-28",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-28"
 		}
 	}
 }
