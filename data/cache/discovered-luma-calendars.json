@@ -527,6 +527,14 @@
 			"via": "luma-paris",
 			"firstSeen": "2026-12-28",
 			"trust": "noisy"
+		},
+		"cal-fgYXom46nvveWyl": {
+			"name": "Genspark.ai",
+			"slug": "genspark",
+			"city": null,
+			"via": "luma-cal:genai-collective",
+			"firstSeen": "2026-12-29",
+			"trust": "noisy"
 		}
 	},
 	"slugs": {
@@ -847,6 +855,12 @@
 		"aic-at-1-15": "cal-E74MDlDKBaeAwXK",
 		"gexzynrs": "cal-hQkYVnJW9N2azM7",
 		"aic-gl-12-16": "cal-E74MDlDKBaeAwXK",
-		"seefutureai": "cal-E74MDlDKBaeAwXK"
+		"seefutureai": "cal-E74MDlDKBaeAwXK",
+		"aic-at-1-5": "cal-E74MDlDKBaeAwXK",
+		"aic-ab-1-11": "cal-E74MDlDKBaeAwXK",
+		"aic-sac-2027": "cal-E74MDlDKBaeAwXK",
+		"content-engine": "cal-E74MDlDKBaeAwXK",
+		"genspark-mgoh": "cal-fgYXom46nvveWyl",
+		"aic-at-2-5": "cal-E74MDlDKBaeAwXK"
 	}
 }

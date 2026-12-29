@@ -118,8 +118,8 @@
 			]
 		},
 		{
-			"kept": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
-			"merged": "Bootcamp 26 semaines pour apprendre l’IA",
+			"kept": "Bootcamp 26 semaines pour apprendre l’IA",
+			"merged": "Bootcamp 26 semaines pour apprendre l’IA et entreprendre",
 			"date": "2027-01-06",
 			"sources": [
 				"briefia-meetups",
@@ -141,15 +141,6 @@
 			"date": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
-				"briefia-meetups"
-			]
-		},
-		{
-			"kept": "Stale Data Is a Risk: Build Real-Time Iceberg Tables in BigQuery",
-			"merged": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
-			"date": "2027-01-27",
-			"sources": [
-				"meetup:paris-data-science-odsc",
 				"briefia-meetups"
 			]
 		},

@@ -1,49 +1,5 @@
 [
   {
-    "id": "marseille-tech-mixer-and-social-tech-ai-data-it-marseille-2026-2026-12-25",
-    "title": "Marseille Tech Mixer and Social (Tech / AI / Data / IT)",
-    "date": "2026-12-25",
-    "time": "18:00–21:00",
-    "city": "Marseille",
-    "venue": "LOCHNESS",
-    "format": "Networking",
-    "topics": [
-      "Tech",
-      "AI",
-      "Data"
-    ],
-    "organiser": "Marseille Tech Social",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.com/e/marseille-tech-mixer-and-social-tech-ai-data-it-tickets-1989646114087",
-    "source": "Brief IA",
-    "blurb": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
-    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Marseille, held at LOCHNESS.",
-    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Marseille, au LOCHNESS.",
-    "firstSeen": "2026-12-13"
-  },
-  {
-    "id": "paris-tech-mixer-and-social-tech-ai-data-it-paris-2026-2026-12-25",
-    "title": "Paris Tech Mixer and Social (Tech / AI / Data / IT)",
-    "date": "2026-12-25",
-    "time": "19:00–22:00",
-    "city": "Paris",
-    "venue": "O’Sullivans - Champs-Élysées",
-    "format": "Networking",
-    "topics": [
-      "Tech",
-      "AI",
-      "Data"
-    ],
-    "organiser": "Paris Tech Social",
-    "cost": "Not listed",
-    "url": "https://www.eventbrite.com/e/paris-tech-mixer-and-social-tech-ai-data-it-tickets-1986014618185",
-    "source": "Brief IA",
-    "blurb": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
-    "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
-    "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
-    "firstSeen": "2026-12-13"
-  },
-  {
     "id": "ai-meetup-paris-1-open-discussion-en-fr-paris-2026",
     "title": "AI Meetup Paris #1: Open discussion (EN/FR)",
     "date": "2026-12-27",
@@ -291,6 +247,27 @@
     "firstSeen": "2026-12-25"
   },
   {
+    "id": "kong-konnect-2027-platform-roadmap-vision-online-fr-2027",
+    "title": "Kong Konnect 2027: Platform Roadmap & Vision",
+    "date": "2027-01-07",
+    "time": "17:00–18:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI infrastructure",
+      "AI governance",
+      "API management"
+    ],
+    "organiser": "Kong/PARIS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/kong-paris/events/317749485/",
+    "source": "Meetup",
+    "blurb": "A Kong Konnect webinar where product leaders present the 2027 platform vision for connecting APIs, models and AI agents.",
+    "blurb_en": "A Kong Konnect webinar where product leaders present the 2027 platform vision for connecting APIs, models and AI agents.",
+    "blurb_fr": "Webinaire de l'équipe produit de Kong présentant la feuille de route 2027 pour relier API, modèles et agents IA.",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "l-ia-votre-alliee-pour-gagner-du-temps-et-developper-votre-p-bordeaux-2027",
     "title": "L’IA, votre alliée pour gagner du temps et développer votre projet",
     "date": "2027-01-07",
@@ -369,6 +346,26 @@
     "blurb_en": "Online session on building AI agents, organised by MyFreedom AI School, starting on 11 January 2027.",
     "blurb_fr": "Session en ligne consacrée à la création d'agents d'IA, proposée par MyFreedom AI School à partir du 11 janvier 2027.",
     "firstSeen": "2026-12-27"
+  },
+  {
+    "id": "digital-tag-2-tag-you-re-it-w-the-ai-collective-paris-2027",
+    "title": "Digital Tag #2: Tag, you're it (w/ The AI Collective)",
+    "date": "2027-01-11",
+    "time": "16:00–17:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-ab-1-11",
+    "source": "Luma",
+    "blurb": "Digital Tag #2 is a Paris session hosted by The AI Collective on 11 January 2027.",
+    "blurb_en": "Digital Tag #2 is a Paris session hosted by The AI Collective on 11 January 2027.",
+    "blurb_fr": "Deuxième édition de Digital Tag, organisée par The AI Collective à Paris le 11 janvier 2027.",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "ai-and-health-a-multidisciplinary-approach-from-robotics-to--paris-2027",
@@ -581,6 +578,27 @@
     "firstSeen": "2026-12-09"
   },
   {
+    "id": "jusqu-ou-peut-on-faire-confiance-a-l-ia-bordeaux-2027",
+    "title": "Jusqu’où peut-on faire confiance à l’IA ?",
+    "date": "2027-01-13",
+    "time": "19:30–22:30",
+    "city": "Bordeaux",
+    "venue": "Lieu à annoncer",
+    "format": "Meetup",
+    "topics": [
+      "AI ethics",
+      "Trust in AI"
+    ],
+    "organiser": "Le Briefing",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/jusquou-peut-on-faire-confiance-a-lia-tickets-2007901352998",
+    "source": "Brief IA",
+    "blurb": "A Le Briefing event in Bordeaux on 13 January 2027 about how far AI can be trusted, venue to be announced.",
+    "blurb_en": "A Le Briefing event in Bordeaux on 13 January 2027 about how far AI can be trusted, venue to be announced.",
+    "blurb_fr": "Rencontre Le Briefing à Bordeaux le 13 janvier 2027 sur le niveau de confiance que l'on peut accorder à l'IA, lieu à annoncer.",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "les-cercles-de-l-ia-ton-equipe-d-agents-en-direct-avec-cromb-paris-2027",
     "title": "Les Cercles de l'IA : Ton équipe d'agents en direct avec Crombec",
     "date": "2027-01-13",
@@ -790,6 +808,26 @@
     "firstSeen": "2026-12-06"
   },
   {
+    "id": "conference-ia-adrien-sifre-panajou-bordeaux-bordeaux-2027",
+    "title": "CONFÉRENCE IA // ADRIEN SIFRE // PANAJOU BORDEAUX",
+    "date": "2027-01-14",
+    "time": "17:15–18:45",
+    "city": "Bordeaux",
+    "venue": "Panajou",
+    "format": "Conference",
+    "topics": [
+      "Artificial intelligence"
+    ],
+    "organiser": "Panajou Bordeaux",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-conference-ia-adrien-sifre-panajou-bordeaux-2007566495430",
+    "source": "Brief IA",
+    "blurb": "An AI conference with speaker Adrien Sifre at Panajou in Bordeaux on 14 January 2027.",
+    "blurb_en": "An AI conference with speaker Adrien Sifre at Panajou in Bordeaux on 14 January 2027.",
+    "blurb_fr": "Conférence sur l'IA avec Adrien Sifre au Panajou à Bordeaux, le 14 janvier 2027.",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "google-cto-breakfast-next-gen-agentic-coding-with-antigravit-paris-2027",
     "title": "Google CTO Breakfast: Next-Gen Agentic Coding with Antigravity & Gemini 4",
     "date": "2027-01-14",
@@ -935,6 +973,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "simplifying-and-securing-agent-identity-with-an-ai-gateway-online-fr-2027",
+    "title": "Simplifying and securing Agent Identity with an AI Gateway",
+    "date": "2027-01-14",
+    "time": "17:00–18:00",
+    "city": "Online (FR)",
+    "format": "Webinar",
+    "topics": [
+      "AI agents",
+      "AI gateway",
+      "Security"
+    ],
+    "organiser": "Kong/PARIS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/kong-paris/events/317834927/",
+    "source": "Meetup",
+    "blurb": "A Kong webinar on giving AI agents scoped, short-lived and auditable credentials through an AI gateway.",
+    "blurb_en": "A Kong webinar on giving AI agents scoped, short-lived and auditable credentials through an AI gateway.",
+    "blurb_fr": "Webinaire de Kong sur des identifiants d'agents IA aux droits restreints, de courte durée et traçables, via une passerelle IA.",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "souverain-ou-dependant-l-europe-a-l-heure-de-l-ia-paris-2027",
     "title": "Souverain ou dépendant ? L'Europe à l'heure de l'IA",
     "date": "2027-01-14",
@@ -1036,6 +1095,26 @@
     "blurb_en": "Applied AI hackathon in Paris, organised by Mistral Events and hosted by Mistral.",
     "blurb_fr": "Hackathon d'IA appliquée à Paris, organisé par Mistral Events et accueilli par Mistral.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "build-your-own-ai-content-engine-paris-2027",
+    "title": "Build Your Own AI Content Engine",
+    "date": "2027-01-16",
+    "time": "08:30–12:00",
+    "city": "Paris",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Content creation"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/content-engine",
+    "source": "Luma",
+    "blurb": "A session by The AI Collective in Paris on 16 January 2027 on building an AI-powered content engine.",
+    "blurb_en": "A session by The AI Collective in Paris on 16 January 2027 on building an AI-powered content engine.",
+    "blurb_fr": "Session de The AI Collective à Paris, le 16 janvier 2027, consacrée à la création d'un moteur de contenu fondé sur l'IA.",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "who-gets-included-a-community-conversation-on-ai-and-disabil-paris-2027",
@@ -1203,6 +1282,27 @@
     "firstSeen": "2026-12-19"
   },
   {
+    "id": "conference-du-cerveau-naturel-a-l-intelligence-artificielle--toulouse-2027",
+    "title": "conférence : Du cerveau naturel à l'intelligence artificielle - gratuit",
+    "date": "2027-01-19",
+    "time": "18:45–20:45",
+    "city": "Toulouse",
+    "venue": "espace Job",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Cognitive science"
+    ],
+    "organiser": "Expats in Toulouse Language Café Free Events in Toulouse",
+    "cost": "Free",
+    "url": "https://www.meetup.com/expats-in-toulouse/events/317761037/",
+    "source": "Brief IA",
+    "blurb": "A free talk in Toulouse on 19 January 2027 on the path from the natural brain to artificial intelligence.",
+    "blurb_en": "A free talk in Toulouse on 19 January 2027 on the path from the natural brain to artificial intelligence.",
+    "blurb_fr": "Conférence gratuite à Toulouse, le 19 janvier 2027, sur le passage du cerveau naturel à l'intelligence artificielle.",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "l-ia-et-la-cybersecurite-quand-vos-modeles-deviennent-la-sur-lille-2027",
     "title": "L'IA et la cybersécurité : quand vos modèles deviennent la surface d'attaque",
     "date": "2027-01-19",
@@ -1262,6 +1362,27 @@
     "blurb_en": "One-hour online workshop on text data mining with the tools of the Istex TDM Factory.",
     "blurb_fr": "Atelier en ligne d'une heure sur la fouille de texte avec les outils de la TDM Factory d'Istex.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "de-la-hype-ia-a-la-valeur-prouvee-adoption-roi-et-le-csm-for-paris-2027",
+    "title": "De la hype IA à la valeur prouvée : adoption, ROI et le CSM « forward-deployed »",
+    "date": "2027-01-20",
+    "time": "18:00–22:00",
+    "city": "Paris",
+    "venue": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI adoption",
+      "Customer success"
+    ],
+    "organiser": "Customer - Success - Chain - Paris",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/meetup-group-nowkyhnm/events/317929826/",
+    "source": "Brief IA",
+    "blurb": "A Paris event on 20 January 2027 about turning AI hype into proven value through adoption, ROI and the forward-deployed customer success role.",
+    "blurb_en": "A Paris event on 20 January 2027 about turning AI hype into proven value through adoption, ROI and the forward-deployed customer success role.",
+    "blurb_fr": "Rencontre à Paris le 20 janvier 2027 sur la manière de passer du discours sur l'IA à une valeur démontrée : adoption, retour sur investissement et rôle du CSM « forward-deployed ».",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "make-ai-deliver-w-the-ai-collective-paris-2027",
@@ -1381,6 +1502,27 @@
     "blurb_en": "A hands-on workshop run by Le Wagon Lille on building a first website with AI, without any coding experience.",
     "blurb_fr": "Atelier pratique proposé par Le Wagon Lille pour créer un premier site web avec l'IA, sans savoir coder.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "crossing-the-divide-how-agents-authenticate-beyond-the-enter-paris-2027",
+    "title": "Crossing the Divide: How Agents Authenticate Beyond the Enterprise",
+    "date": "2027-01-21",
+    "time": "17:00–18:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Authentication",
+      "Identity"
+    ],
+    "organiser": "Kong/PARIS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/kong-paris/events/317835070/",
+    "source": "Meetup",
+    "blurb": "A Kong/PARIS session in Paris on 21 January 2027 on how AI agents authenticate across organisational boundaries.",
+    "blurb_en": "A Kong/PARIS session in Paris on 21 January 2027 on how AI agents authenticate across organisational boundaries.",
+    "blurb_fr": "Rencontre Kong/PARIS à Paris le 21 janvier 2027 sur l'authentification des agents IA au-delà des frontières d'une organisation.",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "dlt-paris-meetup-data-ingestion-for-the-ai-era-paris-2027",
@@ -1751,6 +1893,26 @@
     "blurb_en": "Networking evening in Paris at Café des Arts for AI builders, founders and operators to compare product ideas and discuss practical AI use.",
     "blurb_fr": "Soirée de réseautage au Café des Arts à Paris, pour rencontrer des créateurs d'IA, des fondateurs et des responsables et échanger sur les usages concrets.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "ai-is-reaching-production-faster-than-the-governance-around--paris-2027",
+    "title": "AI is Reaching Production Faster than the Governance Around it",
+    "date": "2027-01-28",
+    "time": "17:00–18:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "Production AI"
+    ],
+    "organiser": "Kong/PARIS",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/kong-paris/events/317835379/",
+    "source": "Meetup",
+    "blurb": "A Kong/PARIS session in Paris on 28 January 2027 on governing AI as it moves from experiments to production.",
+    "blurb_en": "A Kong/PARIS session in Paris on 28 January 2027 on governing AI as it moves from experiments to production.",
+    "blurb_fr": "Rencontre Kong/PARIS à Paris le 28 janvier 2027 sur la gouvernance de l'IA à mesure qu'elle passe de l'expérimentation à la production.",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "comment-bien-utiliser-l-ia-pour-un-usage-professionnel-lille-2027",

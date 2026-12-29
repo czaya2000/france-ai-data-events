@@ -545,6 +545,27 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-28"
+		},
+		"kong-paris": {
+			"firstSeen": "2026-12-29",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-29"
+		},
+		"meetup-group-nowkyhnm": {
+			"firstSeen": "2026-12-29",
+			"via": "briefia-meetups",
+			"trust": "noisy",
+			"icsOk": false,
+			"checked": "2026-12-29"
+		},
+		"hike-oholics-hub": {
+			"firstSeen": "2026-12-29",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": false,
+			"checked": "2026-12-29"
 		}
 	}
 }
