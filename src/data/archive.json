@@ -6381,5 +6381,27 @@
     "blurb_en": "Networking evening for tech, AI, data and IT professionals in Paris, held at O’Sullivans - Champs-Élysées.",
     "blurb_fr": "Soirée de réseautage pour les professionnels de la tech, de l'IA, de la data et de l'IT à Paris, chez O’Sullivans - Champs-Élysées.",
     "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "ai-meetup-paris-1-open-discussion-en-fr-paris-2026",
+    "title": "AI Meetup Paris #1: Open discussion (EN/FR)",
+    "date": "2026-12-27",
+    "time": "19:00–21:00",
+    "city": "Paris",
+    "venue": "Les Berthom, 35 Bd Voltaire, 75011 Paris, France",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "LLM",
+      "Open-source models"
+    ],
+    "organiser": "AI meetup Paris",
+    "cost": "Free",
+    "url": "https://www.meetup.com/meetup-group-tetsfbbg/events/317930930/",
+    "source": "Meetup",
+    "blurb": "Informal open-discussion evening in Paris about AI, with no talk programme, covering recent language models and open-source models you can run locally.",
+    "blurb_en": "Informal open-discussion evening in Paris about AI, with no talk programme, covering recent language models and open-source models you can run locally.",
+    "blurb_fr": "Soirée de discussion ouverte sur l'IA à Paris, sans présentation ni programme, autour des modèles de langage récents et des modèles open source.",
+    "firstSeen": "2026-12-25"
   }
 ]

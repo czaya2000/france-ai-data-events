@@ -566,6 +566,20 @@
 			"trust": "noisy",
 			"icsOk": false,
 			"checked": "2026-12-29"
+		},
+		"producttank-paris": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg-fr",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
+		},
+		"dubusiness-dudigital": {
+			"firstSeen": "2026-12-31",
+			"via": "meetup-city-pages",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
 		}
 	}
 }
