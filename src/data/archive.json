@@ -6403,5 +6403,25 @@
     "blurb_en": "Informal open-discussion evening in Paris about AI, with no talk programme, covering recent language models and open-source models you can run locally.",
     "blurb_fr": "Soirée de discussion ouverte sur l'IA à Paris, sans présentation ni programme, autour des modèles de langage récents et des modèles open source.",
     "firstSeen": "2026-12-25"
+  },
+  {
+    "id": "digital-tag-1-tag-you-re-it-w-the-ai-collective-paris-2026",
+    "title": "Digital Tag #1: Tag, you're it (w/ The AI Collective)",
+    "date": "2026-12-28",
+    "time": "16:00–17:00",
+    "city": "Paris",
+    "format": "Meetup",
+    "topics": [
+      "AI community",
+      "Paris meetup"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-ab-12-28",
+    "source": "Luma",
+    "blurb": "Paris session run by The AI Collective, the first Digital Tag event in the series.",
+    "blurb_en": "Paris session run by The AI Collective, the first Digital Tag event in the series.",
+    "blurb_fr": "Rencontre parisienne organisée par The AI Collective, première édition de la série Digital Tag.",
+    "firstSeen": "2026-12-14"
   }
 ]
