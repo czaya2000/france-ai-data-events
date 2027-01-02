@@ -1,26 +1,5 @@
 [
   {
-    "id": "grafton-ia-atelier-ia-pratique-paris-2026-2026-12-29",
-    "title": "Grafton IA : Atelier IA Pratique",
-    "date": "2026-12-29",
-    "time": "11:00–13:00",
-    "city": "Paris",
-    "venue": "Spaces Paris 2e - 124 Rue Reaumur, 124 Rue Réaumur, 75002 Paris",
-    "format": "Workshop",
-    "topics": [
-      "Generative AI",
-      "Productivity"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.fr/e/grafton-ia-atelier-ia-pratique-tickets-1988978028826",
-    "source": "Brainberg",
-    "blurb": "Two-hour hands-on workshop in Paris 2e where participants set up an AI assistant live, limited to 20 places.",
-    "blurb_en": "Two-hour hands-on workshop in Paris 2e where participants set up an AI assistant live, limited to 20 places.",
-    "blurb_fr": "Atelier pratique de deux heures dans le 2e arrondissement de Paris pour configurer un assistant IA en direct. Vingt places seulement.",
-    "firstSeen": "2026-12-23"
-  },
-  {
     "id": "ai-unleashed-summit-online-fr-2026",
     "title": "AI Unleashed Summit!",
     "date": "2026-12-31",
@@ -516,6 +495,27 @@
     "blurb_en": "Round table on how AI is changing the daily work of UX/UI designers, followed by an after-work gathering at ESD Paris.",
     "blurb_fr": "Table ronde sur les changements que l'IA apporte au quotidien des designers UX/UI, suivie d'un after work à l'École Supérieure du Digital.",
     "firstSeen": "2026-12-25"
+  },
+  {
+    "id": "creez-votre-premiere-video-de-vente-avec-l-ia-sans-vous-film-paris-2027",
+    "title": "Créez votre première vidéo de vente avec l’IA, sans vous filmer",
+    "date": "2027-01-13",
+    "city": "Paris",
+    "venue": "Le Cargo, 157 Boulevard Macdonald",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Video",
+      "Sales"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/creez-votre-premiere-video-de-vente-avec-lia-sans-vous-filmer-tickets-2005031962574",
+    "source": "Eventbrite",
+    "blurb": "Free two-hour workshop in Paris on writing a script and creating a sales video with HeyGen, without filming yourself; beginners welcome.",
+    "blurb_en": "Free two-hour workshop in Paris on writing a script and creating a sales video with HeyGen, without filming yourself; beginners welcome.",
+    "blurb_fr": "Atelier gratuit de deux heures à Paris pour écrire un script et réaliser une vidéo de vente avec HeyGen, sans avoir à se filmer. Débutants acceptés.",
+    "firstSeen": "2027-01-02"
   },
   {
     "id": "ia-sante-la-societe-et-les-defis-de-l-ia-en-sante-paris-2027",
@@ -1709,6 +1709,28 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "ai-demystified-from-your-first-prompt-to-your-first-app-paris-2027",
+    "title": "AI Demystified: From Your First Prompt to Your First App",
+    "date": "2027-01-23",
+    "time": "11:00–13:00",
+    "city": "Paris",
+    "venue": "Salle de réunion - ACDE Publi Provence, 21 Rue le Sueur",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Claude Code",
+      "Beginners"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/ai-demystified-from-your-first-prompt-to-your-first-app-registration-2008304947159",
+    "source": "Eventbrite",
+    "blurb": "Small-group masterclass in Paris 16e on how AI works and building a first app with Claude Code or ChatGPT Codex; no experience needed.",
+    "blurb_en": "Small-group masterclass in Paris 16e on how AI works and building a first app with Claude Code or ChatGPT Codex; no experience needed.",
+    "blurb_fr": "Masterclass en petit groupe à Paris (16e) pour comprendre le fonctionnement de l'IA et construire une première application avec Claude Code ou ChatGPT Codex, sans expérience requise.",
+    "firstSeen": "2027-01-02"
+  },
+  {
     "id": "marseille-stripe-community-online-launch-event-marseille-2027",
     "title": "Marseille Stripe Community: Online Launch Event",
     "date": "2027-01-23",
@@ -1809,6 +1831,27 @@
     "blurb_en": "Virtual community gathering on AI organised by The AI Collective, listed with a Paris organiser.",
     "blurb_fr": "Rencontre communautaire en ligne sur l'IA, organisée par The AI Collective, avec un organisateur parisien.",
     "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "creez-un-porte-parole-ia-pour-votre-entreprise-paris-2027-2027-01-27",
+    "title": "Créez un porte-parole IA pour votre entreprise",
+    "date": "2027-01-27",
+    "city": "Paris",
+    "venue": "Le Cargo, 157 Boulevard Macdonald",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "AI avatars",
+      "Video"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.fr/e/creez-un-porte-parole-ia-pour-votre-entreprise-tickets-2006489091887",
+    "source": "Eventbrite",
+    "blurb": "Free two-hour workshop in Paris on creating a fictional AI spokesperson with HeyGen to present a business; beginners welcome.",
+    "blurb_en": "Free two-hour workshop in Paris on creating a fictional AI spokesperson with HeyGen to present a business; beginners welcome.",
+    "blurb_fr": "Atelier gratuit de deux heures à Paris pour créer un porte-parole fictif généré par IA avec HeyGen et présenter une activité. Débutants acceptés.",
+    "firstSeen": "2027-01-02"
   },
   {
     "id": "deleguez-la-video-a-un-e-presentateur-rice-ia-pour-vous-prom-paris-2027",
@@ -3257,5 +3300,26 @@
     "blurb_en": "Community talks on making AI workloads faster, from CUDA kernels to PyTorch training and inference, followed by Q&A; speaker details are still to be confirmed.",
     "blurb_fr": "Présentations sur l'accélération des charges de travail IA, des noyaux CUDA à l'entraînement et à l'inférence avec PyTorch, suivies de questions-réponses. Les intervenants restent à confirmer.",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "fresque-de-l-ia-en-sante-by-future4care-paris-2027",
+    "title": "Fresque de l'IA en santé by Future4care",
+    "date": "2027-04-22",
+    "city": "Paris",
+    "venue": "Future4care, 8 Rue Jean Antoine de Baïf",
+    "format": "Workshop",
+    "topics": [
+      "AI in health",
+      "Regulation",
+      "Collective intelligence"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.fr/e/billets-fresque-de-lia-en-sante-by-future4care-2004112350991",
+    "source": "Eventbrite",
+    "blurb": "Collective-intelligence workshop in Paris on AI across the health value chain, covering technology, use cases and regulation.",
+    "blurb_en": "Collective-intelligence workshop in Paris on AI across the health value chain, covering technology, use cases and regulation.",
+    "blurb_fr": "Atelier d'intelligence collective à Paris sur l'IA dans la chaîne de valeur de la santé : technologies, cas d'usage et cadre réglementaire.",
+    "firstSeen": "2027-01-02"
   }
 ]

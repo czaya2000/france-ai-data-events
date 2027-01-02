@@ -10,6 +10,15 @@
 			]
 		},
 		{
+			"kept": "AI Tech & Startup Night - Paris",
+			"merged": "Startup Tech & AI Networking in Paris",
+			"date": "2027-01-28",
+			"sources": [
+				"meetup:nomad-founders-investorsamsterdam",
+				"eventbrite-paris"
+			]
+		},
+		{
 			"kept": "ROBOT ROCK ALIVE",
 			"merged": "Robot Rock Alive - Daft Punk Tribute",
 			"date": "2027-01-22",
@@ -100,20 +109,20 @@
 			]
 		},
 		{
-			"kept": "Startup Tech & AI Networking in Paris",
-			"merged": "AI Tech & Startup Night I Paris",
+			"kept": "AI Tech & Startup Night - Paris",
+			"merged": "Startup Tech & AI Networking in Paris",
 			"date": "2027-01-28",
 			"sources": [
-				"brainberg-fr",
+				"meetup:nomad-founders-investorsamsterdam",
 				"brainberg-fr"
 			]
 		},
 		{
-			"kept": "Startup Tech & AI Networking in Paris",
-			"merged": "Copy of AI TECH Startup Pitch & Investor Networking I Paris",
+			"kept": "AI Tech & Startup Night - Paris",
+			"merged": "AI Tech & Startup Night I Paris",
 			"date": "2027-01-28",
 			"sources": [
-				"brainberg-fr",
+				"meetup:nomad-founders-investorsamsterdam",
 				"brainberg-fr"
 			]
 		},
@@ -141,6 +150,15 @@
 			"date": "2027-01-18",
 			"sources": [
 				"aitinkerers-paris",
+				"briefia-meetups"
+			]
+		},
+		{
+			"kept": "Créez votre influenceur·euse IA : publier en vidéo sans se filmer",
+			"merged": "Publier en vidéo sans se filmer : créez votre influenceur·euse IA",
+			"date": "2027-01-27",
+			"sources": [
+				"meetup:dubusiness-dudigital",
 				"briefia-meetups"
 			]
 		},
